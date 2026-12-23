@@ -1,1392 +1,1897 @@
 song_id,title,reading,difficulty,level,constant
-sayonara_hatsukoi,Sayonara Hatsukoi,,PST,1,1.5
-sayonara_hatsukoi,Sayonara Hatsukoi,,PRS,4,4.5
-sayonara_hatsukoi,Sayonara Hatsukoi,,FTR,7,7
-sayonara_hatsukoi,Sayonara Hatsukoi,,ETR,8,8.5
-fairytale,Fairytale,,PST,1,1
-fairytale,Fairytale,,PRS,3,3.5
-fairytale,Fairytale,,FTR,7,7
-fairytale,Fairytale,,BYD,9,9.5
-vexaria,Vexaria,,PST,2,2.5
-vexaria,Vexaria,,PRS,5,5
-vexaria,Vexaria,,FTR,7,7
-vexaria,Vexaria,,BYD,9,9
-rise,Rise,,PST,2,2.5
-rise,Rise,,PRS,4,4
-rise,Rise,,FTR,7+,7.8
-lucifer,Lucifer,,PST,3,3.5
-lucifer,Lucifer,,PRS,5,5.5
-lucifer,Lucifer,,FTR,8,8.2
-snow_white,Snow White,,PST,2,2.5
-snow_white,Snow White,,PRS,5,5
-snow_white,Snow White,,FTR,8,8.4
-snow_white,Snow White,,BYD,9+,9.7
-shades_of_light_in_a_transcendent_realm,Shades of Light in a Transcendent Realm,,PST,3,3
-shades_of_light_in_a_transcendent_realm,Shades of Light in a Transcendent Realm,,PRS,6,6
-shades_of_light_in_a_transcendent_realm,Shades of Light in a Transcendent Realm,,ETR,8,8.3
-shades_of_light_in_a_transcendent_realm,Shades of Light in a Transcendent Realm,,BYD,9,9.1
-babaroque,Babaroque,,PST,3,3
-babaroque,Babaroque,,PRS,6,6.5
-babaroque,Babaroque,,FTR,8,8.5
-lost_civilization,Lost Civilization,,PST,4,4
-lost_civilization,Lost Civilization,,PRS,7,7
-lost_civilization,Lost Civilization,,FTR,9,9.2
-lost_civilization,Lost Civilization,,BYD,9+,9.8
-goodtek_arcaea_edit,GOODTEK(Arcaea Edit),,PST,4,4
-goodtek_arcaea_edit,GOODTEK(Arcaea Edit),,PRS,6,6.5
-goodtek_arcaea_edit,GOODTEK(Arcaea Edit),,FTR,9,9.3
-goodtek_arcaea_edit,GOODTEK(Arcaea Edit),,BYD,9+,9.8
-qualia_ideaesthesia,qualia -ideaesthesia-,,PST,4,4.5
-qualia_ideaesthesia,qualia -ideaesthesia-,,PRS,7,7
-qualia_ideaesthesia,qualia -ideaesthesia-,,FTR,9,9.1
-qualia_ideaesthesia,qualia -ideaesthesia-,,BYD,9+,9.8
-dement_after_legend,Dement ~after legend~,,PST,3,3.5
-dement_after_legend,Dement ~after legend~,,PRS,6,6
-dement_after_legend,Dement ~after legend~,,FTR,7+,7.8
-dement_after_legend,Dement ~after legend~,,BYD,9+,9.9
-dandelion,Dandelion,,PST,2,2.5
-dandelion,Dandelion,,PRS,6,6
-dandelion,Dandelion,,FTR,8,8.5
-infinity_heaven,Infinity Heaven,,PST,1,1.5
-infinity_heaven,Infinity Heaven,,PRS,5,5.5
-infinity_heaven,Infinity Heaven,,FTR,7+,7.8
-infinity_heaven,Infinity Heaven,,BYD,9,9.6
-anokumene,Anökumene,,PST,2,2.5
-anokumene,Anökumene,,PRS,6,6.5
-anokumene,Anökumene,,FTR,9,9.2
-anokumene,Anökumene,,BYD,9+,9.9
-brand_new_world,Brand new world,,PST,2,2
-brand_new_world,Brand new world,,PRS,4,4
-brand_new_world,Brand new world,,FTR,7+,7.8
-chronostasis,Chronostasis,,PST,3,3.5
-chronostasis,Chronostasis,,PRS,7,7.5
-chronostasis,Chronostasis,,FTR,8+,8.9
-song_1hkk81z,神奈川電脳暗渠,,PST,1,1
-song_1hkk81z,神奈川電脳暗渠,,PRS,5,5.5
-song_1hkk81z,神奈川電脳暗渠,,FTR,9,9
-song_1hkk81z,神奈川電脳暗渠,,BYD,9+,9.8
-song_17mlbui,クロートーと星の観測者,,PST,2,2
-song_17mlbui,クロートーと星の観測者,,PRS,5,5
-song_17mlbui,クロートーと星の観測者,,FTR,7+,7.8
-song_17mlbui,クロートーと星の観測者,,ETR,8+,8.8
-utopia_of_spring,ハルトピア ~Utopia of Spring~,,PST,1,1
-utopia_of_spring,ハルトピア ~Utopia of Spring~,,PRS,4,4.5
-utopia_of_spring,ハルトピア ~Utopia of Spring~,,FTR,8,8.5
-rabbit_in_the_black_room,Rabbit In The Black Room,,PST,2,2.5
-rabbit_in_the_black_room,Rabbit In The Black Room,,PRS,5,5.5
-rabbit_in_the_black_room,Rabbit In The Black Room,,FTR,8,8.4
-one_last_drive,One Last Drive,,PST,2,2.5
-one_last_drive,One Last Drive,,PRS,5,5.5
-one_last_drive,One Last Drive,,FTR,8,8.2
-dreamin_attraction,Dreamin' Attraction!!,,PST,4,4.5
-dreamin_attraction,Dreamin' Attraction!!,,PRS,7,7
-dreamin_attraction,Dreamin' Attraction!!,,FTR,9,9.4
-reinvent,Reinvent,,PST,2,2.5
-reinvent,Reinvent,,PRS,6,6.5
-reinvent,Reinvent,,FTR,8,8.5
-purgatorium,Purgatorium,,PST,2,2.5
-purgatorium,Purgatorium,,PRS,6,6
-purgatorium,Purgatorium,,FTR,8,8.4
-purgatorium,Purgatorium,,BYD,9,9.6
-monochrome_princess,Monochrome Princess,,PST,4,4.5
-monochrome_princess,Monochrome Princess,,PRS,7+,7.8
-monochrome_princess,Monochrome Princess,,FTR,9+,9.7
-senkyou,Senkyou,,PST,3,3
-senkyou,Senkyou,,PRS,5,5.5
-senkyou,Senkyou,,FTR,8+,8.7
-world_execute_me,world.execute(me);,,PST,3,3.5
-world_execute_me,world.execute(me);,,PRS,5,5
-world_execute_me,world.execute(me);,,FTR,8,8
-rugie,Rugie,,PST,3,3
-rugie,Rugie,,PRS,6,6
-rugie,Rugie,,FTR,9,9.2
-grimheart,Grimheart,,PST,2,2.5
-grimheart,Grimheart,,PRS,5,5
-grimheart,Grimheart,,FTR,8+,8.7
-blaster,Blaster,,PST,4,4
-blaster,Blaster,,PRS,7,7
-blaster,Blaster,,FTR,9,9.3
-cybernecia_catharsis,Cybernecia Catharsis,,PST,4,4
-cybernecia_catharsis,Cybernecia Catharsis,,PRS,7,7
-cybernecia_catharsis,Cybernecia Catharsis,,FTR,9,9.5
-cybernecia_catharsis,Cybernecia Catharsis,,BYD,9+,9.8
-inkar_usi,inkar-usi,,PST,2,2
-inkar_usi,inkar-usi,,PRS,4,4
-inkar_usi,inkar-usi,,FTR,7+,7.8
-inkar_usi,inkar-usi,,BYD,9,9.4
-suomi,Suomi,,PST,2,2
-suomi,Suomi,,PRS,5,5
-suomi,Suomi,,FTR,7+,7.8
-suomi,Suomi,,ETR,8+,8.9
-bookmaker_2d_version,Bookmaker (2D Version),,PST,4,4.5
-bookmaker_2d_version,Bookmaker (2D Version),,PRS,6,6.5
-bookmaker_2d_version,Bookmaker (2D Version),,FTR,8,8.3
-bookmaker_2d_version,Bookmaker (2D Version),,BYD,10,10
-song_uz6r57,堕楽の園,,PST,2,2
-song_uz6r57,堕楽の園,,PRS,7,7
-song_uz6r57,堕楽の園,,FTR,9,9.5
-nhelv,Nhelv,,PST,3,3
-nhelv,Nhelv,,PRS,6,6.5
-nhelv,Nhelv,,FTR,9+,9.9
-nhelv,Nhelv,,BYD,10+,10.9
-song_h6tugl,白道、多希望羊と信じありく。,,PST,3,3.5
-song_h6tugl,白道、多希望羊と信じありく。,,PRS,6,6
-song_h6tugl,白道、多希望羊と信じありく。,,FTR,9,9.6
-revixy,ReviXy,,PST,3,3
-revixy,ReviXy,,PRS,7,7
-revixy,ReviXy,,FTR,9,9.1
-vecto,VECTOЯ,,PST,3,3
-vecto,VECTOЯ,,PRS,7,7
-vecto,VECTOЯ,,FTR,9,9.4
-supernova,SUPERNOVA,,PST,3,3
-supernova,SUPERNOVA,,PRS,6,6
-supernova,SUPERNOVA,,FTR,9+,9.7
-diode,Diode,,PST,2,2.5
-diode,Diode,,PRS,5,5.5
-diode,Diode,,FTR,8,8.1
-freef4ll,FREEF4LL,,PST,4,4
-freef4ll,FREEF4LL,,PRS,7,7
-freef4ll,FREEF4LL,,FTR,8,8.6
-freef4ll,FREEF4LL,,BYD,9+,9.8
-oblivia,Oblivia,,PST,3,3.5
-oblivia,Oblivia,,PRS,5,5
-oblivia,Oblivia,,FTR,8,8.3
-oblivia,Oblivia,,BYD,9+,9.7
-avril_flicka_i_krans,Ävril -Flicka i krans-,,PST,3,3
-avril_flicka_i_krans,Ävril -Flicka i krans-,,PRS,6,6
-avril_flicka_i_krans,Ävril -Flicka i krans-,,FTR,8,8.3
-sakura_fubuki,Sakura Fubuki,,PST,3,3.5
-sakura_fubuki,Sakura Fubuki,,PRS,6,6.5
-sakura_fubuki,Sakura Fubuki,,FTR,9,9.4
-nulctrl,NULCTRL,,PST,3,3
-nulctrl,NULCTRL,,PRS,7,7.5
-nulctrl,NULCTRL,,FTR,9,9.5
-ddd,DDD,,PST,2,2.5
-ddd,DDD,,PRS,6,6.5
-ddd,DDD,,FTR,8,8.5
-song_lrozjt,ネコノテ・カリタガール,,PST,3,3
-song_lrozjt,ネコノテ・カリタガール,,PRS,6,6
-song_lrozjt,ネコノテ・カリタガール,,FTR,9,9.2
-san_skia,san skia,,PST,3,3.5
-san_skia,san skia,,PRS,6,6
-san_skia,san skia,,FTR,8,8.3
-altair_feat_spila,Altair (feat. *spiLa*),,PST,2,2.5
-altair_feat_spila,Altair (feat. *spiLa*),,PRS,6,6
-altair_feat_spila,Altair (feat. *spiLa*),,FTR,8,8.5
-song_1lomedf,無機質世界に彩を,,PST,4,4
-song_1lomedf,無機質世界に彩を,,PRS,6,6.5
-song_1lomedf,無機質世界に彩を,,FTR,9,9.4
-trap_crow,Trap Crow,,PST,4,4.5
-trap_crow,Trap Crow,,PRS,7+,7.8
-trap_crow,Trap Crow,,FTR,9+,9.9
-song_h5n058,だいあるのーと,,PST,3,3
-song_h5n058,だいあるのーと,,PRS,6,6
-song_h5n058,だいあるのーと,,FTR,8+,8.8
-remind_the_souls_short_version,Remind the Souls (Short Version),,PST,3,3.5
-remind_the_souls_short_version,Remind the Souls (Short Version),,PRS,7,7
-remind_the_souls_short_version,Remind the Souls (Short Version),,FTR,9,9.6
-the_formula,The Formula,,PST,3,3
-the_formula,The Formula,,PRS,6,6
-the_formula,The Formula,,FTR,9,9.3
-jingle,Jingle,,PST,2,2.5
-jingle,Jingle,,PRS,5,5.5
-jingle,Jingle,,FTR,7+,7.8
-jingle,Jingle,,ETR,9,9.5
-song_ca134r,エピクロスの虹はもう見えない,,PST,2,2.5
-song_ca134r,エピクロスの虹はもう見えない,,PRS,5,5.5
-song_ca134r,エピクロスの虹はもう見えない,,FTR,7,7.5
-song_ca134r,エピクロスの虹はもう見えない,,ETR,8+,8.8
-satisfaction,SATISFACTION,,PST,3,3.5
-satisfaction,SATISFACTION,,PRS,6,6.5
-satisfaction,SATISFACTION,,FTR,8,8.5
-satisfaction,SATISFACTION,,ETR,9,9.5
-dematerialized,Dematerialized,,PST,1,1.5
-dematerialized,Dematerialized,,PRS,4,4.5
-dematerialized,Dematerialized,,FTR,7,7.5
-dematerialized,Dematerialized,,ETR,8,8.3
-song_8opy3m,キャラメルポップコーンたべたいよ～,,PST,2,2.5
-song_8opy3m,キャラメルポップコーンたべたいよ～,,PRS,5,5.5
-song_8opy3m,キャラメルポップコーンたべたいよ～,,FTR,8,8.1
-song_8opy3m,キャラメルポップコーンたべたいよ～,,ETR,9,9.1
-syro,Syro,,PST,3,3.5
-syro,Syro,,PRS,6,6.5
-syro,Syro,,FTR,9,9.3
-testify,Testify,,PST,7+,7.8
-testify,Testify,,PRS,9,9.4
-testify,Testify,,FTR,10+,10.9
-testify,Testify,,BYD,12,12
-designant,Designant.,,PST,7,7.5
-designant,Designant.,,PRS,9,9.6
-designant,Designant.,,FTR,10+,10.9
-designant,Designant.,,BYD,11+,11.9
-song_spf6xk,魔王,,PST,4,4
-song_spf6xk,魔王,,PRS,7+,7.8
-song_spf6xk,魔王,,FTR,10,10
-song_spf6xk,魔王,,BYD,11,11.1
-tempestissimo,Tempestissimo,,PST,7,7
-tempestissimo,Tempestissimo,,PRS,9,9.5
-tempestissimo,Tempestissimo,,FTR,10+,10.7
-tempestissimo,Tempestissimo,,BYD,11,11.7
-pentiment,Pentiment,,PST,7,7
-pentiment,Pentiment,,PRS,8+,8.7
-pentiment,Pentiment,,FTR,10,10.4
-pentiment,Pentiment,,BYD,11,11.5
-lament_rain,Lament Rain,,PST,6,6.5
-lament_rain,Lament Rain,,PRS,8+,8.8
-lament_rain,Lament Rain,,FTR,10,10.6
-lament_rain,Lament Rain,,BYD,11,11.4
-arcana_eden,Arcana Eden,,PST,5,5.5
-arcana_eden,Arcana Eden,,PRS,8+,8.7
-arcana_eden,Arcana Eden,,FTR,10,10.5
-arcana_eden,Arcana Eden,,BYD,11,11.6
-undying_macula,Undying Macula,,PST,5,5.5
-undying_macula,Undying Macula,,PRS,8+,8.7
-undying_macula,Undying Macula,,FTR,10,10.1
-undying_macula,Undying Macula,,ETR,11,11
-song_1o895ey,多次元宇宙融合論,,PST,6,6.5
-song_1o895ey,多次元宇宙融合論,,PRS,8+,8.8
-song_1o895ey,多次元宇宙融合論,,FTR,10,10.6
-song_1o895ey,多次元宇宙融合論,,ETR,11,11.3
-alter_ego,ALTER EGO,,PST,6,6.5
-alter_ego,ALTER EGO,,PRS,9,9.2
-alter_ego,ALTER EGO,,FTR,10,10.5
-alter_ego,ALTER EGO,,ETR,11,11.3
-aether_crest_astral,Aether Crest: Astral,,PST,6,6
-aether_crest_astral,Aether Crest: Astral,,PRS,8+,8.9
-aether_crest_astral,Aether Crest: Astral,,FTR,10,10.6
-aether_crest_astral,Aether Crest: Astral,,ETR,11,11.5
-stronger,最強STRONGER,,PST,5,5.5
-stronger,最強STRONGER,,PRS,9,9.4
-stronger,最強STRONGER,,FTR,11,11
-lamia,LAMIA,,PST,5,5
-lamia,LAMIA,,PRS,8,8.5
-lamia,LAMIA,,FTR,11,11
-grievous_lady,Grievous Lady,,PST,6,6.5
-grievous_lady,Grievous Lady,,PRS,9,9.3
-grievous_lady,Grievous Lady,,FTR,11,11.1
-fracture_ray,Fracture Ray,,PST,6,6
-fracture_ray,Fracture Ray,,PRS,9,9.5
-fracture_ray,Fracture Ray,,FTR,11,11.1
-arghena,Arghena,,PST,7,7.5
-arghena,Arghena,,PRS,9,9.6
-arghena,Arghena,,FTR,11,11.3
-aegleseeker,Aegleseeker,,PST,5,5.5
-aegleseeker,Aegleseeker,,PRS,9,9.1
-aegleseeker,Aegleseeker,,FTR,11,11.2
-abstruse_dilemma,Abstruse Dilemma,,PST,5,5.5
-abstruse_dilemma,Abstruse Dilemma,,PRS,8+,8.9
-abstruse_dilemma,Abstruse Dilemma,,FTR,11,11.3
+sayonara_hatsukoi,Sayonara Hatsukoi,さよならはつこい,PST,1,1.5
+sayonara_hatsukoi,Sayonara Hatsukoi,さよならはつこい,PRS,4,4.5
+sayonara_hatsukoi,Sayonara Hatsukoi,さよならはつこい,FTR,7,7.0
+sayonara_hatsukoi,Sayonara Hatsukoi,さよならはつこい,ETR,8,8.5
+fairytale,Fairytale,ふぇありーている,PST,1,1.0
+fairytale,Fairytale,ふぇありーている,PRS,3,3.5
+fairytale,Fairytale,ふぇありーている,FTR,7,7.0
+fairytale,Fairytale,ふぇありーている,BYD,9,9.5
+vexaria,Vexaria,うぇくさりあ,PST,2,2.5
+vexaria,Vexaria,うぇくさりあ,PRS,5,5.0
+vexaria,Vexaria,うぇくさりあ,FTR,7,7.0
+vexaria,Vexaria,うぇくさりあ,BYD,9,9.0
+rise,Rise,らいず,PST,2,2.5
+rise,Rise,らいず,PRS,4,4.0
+rise,Rise,らいず,FTR,7+,7.8
+lucifer,Lucifer,るしふぁー,PST,3,3.5
+lucifer,Lucifer,るしふぁー,PRS,5,5.5
+lucifer,Lucifer,るしふぁー,FTR,8,8.2
+snow_white,Snow White,すのーほわいと,PST,2,2.5
+snow_white,Snow White,すのーほわいと,PRS,5,5.0
+snow_white,Snow White,すのーほわいと,FTR,8,8.4
+snow_white,Snow White,すのーほわいと,BYD,9+,9.7
+shades_of_light_in_a_transcendent_realm,Shades of Light in a Transcendent Realm,しぇーずおぶらいといんあとらんせんだんとれるむ,PST,3,3.0
+shades_of_light_in_a_transcendent_realm,Shades of Light in a Transcendent Realm,しぇーずおぶらいといんあとらんせんだんとれるむ,PRS,6,6.0
+shades_of_light_in_a_transcendent_realm,Shades of Light in a Transcendent Realm,しぇーずおぶらいといんあとらんせんだんとれるむ,FTR,8,8.3
+shades_of_light_in_a_transcendent_realm,Shades of Light in a Transcendent Realm,しぇーずおぶらいといんあとらんせんだんとれるむ,BYD,9,9.1
+babaroque,Babaroque,ばばろっく,PST,3,3.0
+babaroque,Babaroque,ばばろっく,PRS,6,6.5
+babaroque,Babaroque,ばばろっく,FTR,8,8.5
+lost_civilization,Lost Civilization,ろすとしびらいぜーしょん,PST,4,4.0
+lost_civilization,Lost Civilization,ろすとしびらいぜーしょん,PRS,7,7.0
+lost_civilization,Lost Civilization,ろすとしびらいぜーしょん,FTR,9,9.2
+lost_civilization,Lost Civilization,ろすとしびらいぜーしょん,BYD,9+,9.8
+goodtek_arcaea_edit,GOODTEK (Arcaea Edit),ぐっどてっく,PST,4,4.0
+goodtek_arcaea_edit,GOODTEK (Arcaea Edit),ぐっどてっく,PRS,6,6.5
+goodtek_arcaea_edit,GOODTEK (Arcaea Edit),ぐっどてっく,FTR,9,9.3
+goodtek_arcaea_edit,GOODTEK (Arcaea Edit),ぐっどてっく,BYD,9+,9.8
+qualia_ideaesthesia,qualia -ideaesthesia-,くおりあ,PST,4,4.5
+qualia_ideaesthesia,qualia -ideaesthesia-,くおりあ,PRS,7,7.0
+qualia_ideaesthesia,qualia -ideaesthesia-,くおりあ,FTR,9,9.1
+qualia_ideaesthesia,qualia -ideaesthesia-,くおりあ,BYD,9+,9.8
+dement_after_legend,Dement ~after legend~,でめんとあふたーれじぇんど,PST,3,3.5
+dement_after_legend,Dement ~after legend~,でめんとあふたーれじぇんど,PRS,6,6.0
+dement_after_legend,Dement ~after legend~,でめんとあふたーれじぇんど,FTR,7+,7.8
+dement_after_legend,Dement ~after legend~,でめんとあふたーれじぇんど,BYD,9+,9.9
+dandelion,Dandelion,だんでらいおん,PST,2,2.5
+dandelion,Dandelion,だんでらいおん,PRS,6,6.0
+dandelion,Dandelion,だんでらいおん,FTR,8,8.5
+infinity_heaven,Infinity Heaven,いんふぃにてぃへぶん,PST,1,1.5
+infinity_heaven,Infinity Heaven,いんふぃにてぃへぶん,PRS,5,5.5
+infinity_heaven,Infinity Heaven,いんふぃにてぃへぶん,FTR,7+,7.8
+infinity_heaven,Infinity Heaven,いんふぃにてぃへぶん,BYD,9,9.6
+anokumene,Anökumene,あねくめーね / anokumene,PST,2,2.5
+anokumene,Anökumene,あねくめーね / anokumene,PRS,6,6.5
+anokumene,Anökumene,あねくめーね / anokumene,FTR,9,9.2
+anokumene,Anökumene,あねくめーね / anokumene,BYD,9+,9.9
+brand_new_world,Brand new world,ぶらんどにゅーわーるど,PST,2,2.0
+brand_new_world,Brand new world,ぶらんどにゅーわーるど,PRS,4,4.0
+brand_new_world,Brand new world,ぶらんどにゅーわーるど,FTR,7+,7.8
+chronostasis,Chronostasis,くろのすたしす,PST,3,3.5
+chronostasis,Chronostasis,くろのすたしす,PRS,7,7.5
+chronostasis,Chronostasis,くろのすたしす,FTR,8+,8.9
+song_1hkk81z,神奈川電脳暗渠,かながわでんのうあんきょ / Kanagawa Cyber Culvert,PST,1,1.0
+song_1hkk81z,神奈川電脳暗渠,かながわでんのうあんきょ / Kanagawa Cyber Culvert,PRS,5,5.5
+song_1hkk81z,神奈川電脳暗渠,かながわでんのうあんきょ / Kanagawa Cyber Culvert,FTR,9,9.0
+song_1hkk81z,神奈川電脳暗渠,かながわでんのうあんきょ / Kanagawa Cyber Culvert,BYD,9+,9.8
+song_17mlbui,クロートーと星の観測者,くろーとーとほしのかんそくしゃ / Clotho and the stargazer,PST,2,2.0
+song_17mlbui,クロートーと星の観測者,くろーとーとほしのかんそくしゃ / Clotho and the stargazer,PRS,5,5.0
+song_17mlbui,クロートーと星の観測者,くろーとーとほしのかんそくしゃ / Clotho and the stargazer,FTR,7+,7.8
+song_17mlbui,クロートーと星の観測者,くろーとーとほしのかんそくしゃ / Clotho and the stargazer,ETR,8+,8.8
+utopia_of_spring,ハルトピア ~Utopia of Spring~,はるとぴあゆーとぴあおぶすぷりんぐ / Harutopia ~Utopia of Spring~,PST,1,1.0
+utopia_of_spring,ハルトピア ~Utopia of Spring~,はるとぴあゆーとぴあおぶすぷりんぐ / Harutopia ~Utopia of Spring~,PRS,4,4.5
+utopia_of_spring,ハルトピア ~Utopia of Spring~,はるとぴあゆーとぴあおぶすぷりんぐ / Harutopia ~Utopia of Spring~,FTR,8,8.5
+rabbit_in_the_black_room,Rabbit In The Black Room,らびっといんざぶらっくるーむ,PST,2,2.5
+rabbit_in_the_black_room,Rabbit In The Black Room,らびっといんざぶらっくるーむ,PRS,5,5.5
+rabbit_in_the_black_room,Rabbit In The Black Room,らびっといんざぶらっくるーむ,FTR,8,8.4
+one_last_drive,One Last Drive,わんらすとどらいぶ,PST,2,2.5
+one_last_drive,One Last Drive,わんらすとどらいぶ,PRS,5,5.5
+one_last_drive,One Last Drive,わんらすとどらいぶ,FTR,8,8.2
+dreamin_attraction,Dreamin' Attraction!!,どりーみんあとらくしょん,PST,4,4.5
+dreamin_attraction,Dreamin' Attraction!!,どりーみんあとらくしょん,PRS,7,7.0
+dreamin_attraction,Dreamin' Attraction!!,どりーみんあとらくしょん,FTR,9,9.4
+reinvent,Reinvent,りいんべんと,PST,2,2.5
+reinvent,Reinvent,りいんべんと,PRS,6,6.5
+reinvent,Reinvent,りいんべんと,FTR,8,8.5
+purgatorium,Purgatorium,ぷるがとりうむ,PST,2,2.5
+purgatorium,Purgatorium,ぷるがとりうむ,PRS,6,6.0
+purgatorium,Purgatorium,ぷるがとりうむ,FTR,8,8.4
+purgatorium,Purgatorium,ぷるがとりうむ,BYD,9,9.6
+monochrome_princess,Monochrome Princess,ものくろーむぷりんせす,PST,4,4.5
+monochrome_princess,Monochrome Princess,ものくろーむぷりんせす,PRS,7+,7.8
+monochrome_princess,Monochrome Princess,ものくろーむぷりんせす,FTR,9+,9.7
+senkyou,Senkyou,せんきょう,PST,3,3.0
+senkyou,Senkyou,せんきょう,PRS,5,5.5
+senkyou,Senkyou,せんきょう,FTR,8+,8.7
+world_execute_me,world.execute(me);,わーるどえくぜきゅーとみー,PST,3,3.5
+world_execute_me,world.execute(me);,わーるどえくぜきゅーとみー,PRS,5,5.0
+world_execute_me,world.execute(me);,わーるどえくぜきゅーとみー,FTR,8,8.0
+rugie,Rugie,るぎあ,PST,3,3.0
+rugie,Rugie,るぎあ,PRS,6,6.0
+rugie,Rugie,るぎあ,FTR,9,9.2
+grimheart,Grimheart,ぐりむはーと,PST,2,2.5
+grimheart,Grimheart,ぐりむはーと,PRS,5,5.0
+grimheart,Grimheart,ぐりむはーと,FTR,8+,8.7
+blaster,Blaster,ぶらすたー,PST,4,4.0
+blaster,Blaster,ぶらすたー,PRS,7,7.0
+blaster,Blaster,ぶらすたー,FTR,9,9.3
+cybernecia_catharsis,Cybernecia Catharsis,さいばーねしあかたるしす,PST,4,4.0
+cybernecia_catharsis,Cybernecia Catharsis,さいばーねしあかたるしす,PRS,7,7.0
+cybernecia_catharsis,Cybernecia Catharsis,さいばーねしあかたるしす,FTR,9,9.5
+cybernecia_catharsis,Cybernecia Catharsis,さいばーねしあかたるしす,BYD,9+,9.8
+inkar_usi,inkar-usi,いんかるし,PST,2,2.0
+inkar_usi,inkar-usi,いんかるし,PRS,4,4.0
+inkar_usi,inkar-usi,いんかるし,FTR,7+,7.8
+inkar_usi,inkar-usi,いんかるし,BYD,9,9.4
+suomi,Suomi,すおみ,PST,2,2.0
+suomi,Suomi,すおみ,PRS,5,5.0
+suomi,Suomi,すおみ,FTR,7+,7.8
+suomi,Suomi,すおみ,ETR,8+,8.9
+bookmaker_2d_version,Bookmaker (2D Version),ぶっくめーかーつーでぃーばーじょん,PST,4,4.5
+bookmaker_2d_version,Bookmaker (2D Version),ぶっくめーかーつーでぃーばーじょん,PRS,6,6.5
+bookmaker_2d_version,Bookmaker (2D Version),ぶっくめーかーつーでぃーばーじょん,FTR,8,8.3
+bookmaker_2d_version,Bookmaker (2D Version),ぶっくめーかーつーでぃーばーじょん,BYD,10,10.0
+song_uz6r57,堕楽の園,だらくのその / Illegal Paradise,PST,2,2.0
+song_uz6r57,堕楽の園,だらくのその / Illegal Paradise,PRS,7,7.0
+song_uz6r57,堕楽の園,だらくのその / Illegal Paradise,FTR,9,9.5
+nhelv,Nhelv,ねるふ,PST,3,3.0
+nhelv,Nhelv,ねるふ,PRS,6,6.5
+nhelv,Nhelv,ねるふ,FTR,9+,9.9
+nhelv,Nhelv,ねるふ,BYD,10+,10.9
+song_h6tugl,白道、多希望羊と信じありく。,びゃくどうたきぼうようとしんじありく / LunarOrbit -believe in the Espebranch road-,PST,3,3.5
+song_h6tugl,白道、多希望羊と信じありく。,びゃくどうたきぼうようとしんじありく / LunarOrbit -believe in the Espebranch road-,PRS,6,6.0
+song_h6tugl,白道、多希望羊と信じありく。,びゃくどうたきぼうようとしんじありく / LunarOrbit -believe in the Espebranch road-,FTR,9,9.6
+revixy,ReviXy,りびじー,PST,3,3.0
+revixy,ReviXy,りびじー,PRS,7,7.0
+revixy,ReviXy,りびじー,FTR,9,9.1
+vecto,VECTOЯ,べくたー / vector,PST,3,3.0
+vecto,VECTOЯ,べくたー / vector,PRS,7,7.0
+vecto,VECTOЯ,べくたー / vector,FTR,9,9.4
+supernova,SUPERNOVA,すーぱーのゔぁ,PST,3,3.0
+supernova,SUPERNOVA,すーぱーのゔぁ,PRS,6,6.0
+supernova,SUPERNOVA,すーぱーのゔぁ,FTR,9+,9.7
+diode,Diode,だいおーど,PST,2,2.5
+diode,Diode,だいおーど,PRS,5,5.5
+diode,Diode,だいおーど,FTR,8,8.1
+freef4ll,FREEF4LL,ふりーふぉーる / freefall,PST,4,4.0
+freef4ll,FREEF4LL,ふりーふぉーる / freefall,PRS,7,7.0
+freef4ll,FREEF4LL,ふりーふぉーる / freefall,FTR,8,8.6
+freef4ll,FREEF4LL,ふりーふぉーる / freefall,BYD,9+,9.8
+oblivia,Oblivia,おぶりびあ,PST,3,3.5
+oblivia,Oblivia,おぶりびあ,PRS,5,5.0
+oblivia,Oblivia,おぶりびあ,FTR,8,8.3
+oblivia,Oblivia,おぶりびあ,BYD,9+,9.7
+avril_flicka_i_krans,Ävril -Flicka i krans-,アエヴリルフリッカイクランス / avril,PST,3,3.0
+avril_flicka_i_krans,Ävril -Flicka i krans-,アエヴリルフリッカイクランス / avril,PRS,6,6.0
+avril_flicka_i_krans,Ävril -Flicka i krans-,アエヴリルフリッカイクランス / avril,FTR,8,8.3
+sakura_fubuki,Sakura Fubuki,さくらふぶき,PST,3,3.5
+sakura_fubuki,Sakura Fubuki,さくらふぶき,PRS,6,6.5
+sakura_fubuki,Sakura Fubuki,さくらふぶき,FTR,9,9.4
+nulctrl,NULCTRL,ぬるこんとろーる,PST,3,3.0
+nulctrl,NULCTRL,ぬるこんとろーる,PRS,7,7.5
+nulctrl,NULCTRL,ぬるこんとろーる,FTR,9,9.5
+ddd,DDD,でぃーでぃーでぃー,PST,2,2.5
+ddd,DDD,でぃーでぃーでぃー,PRS,6,6.5
+ddd,DDD,でぃーでぃーでぃー,FTR,8,8.5
+song_lrozjt,ネコノテ・カリタガール,Dancin' on a Cat's Paw,PST,3,3.0
+song_lrozjt,ネコノテ・カリタガール,Dancin' on a Cat's Paw,PRS,6,6.0
+song_lrozjt,ネコノテ・カリタガール,Dancin' on a Cat's Paw,FTR,9,9.2
+san_skia,san skia,さんすきあ,PST,3,3.5
+san_skia,san skia,さんすきあ,PRS,6,6.0
+san_skia,san skia,さんすきあ,FTR,8,8.3
+altair_feat_spila,Altair (feat. *spiLa*),あるたいる,PST,2,2.5
+altair_feat_spila,Altair (feat. *spiLa*),あるたいる,PRS,6,6.0
+altair_feat_spila,Altair (feat. *spiLa*),あるたいる,FTR,8,8.5
+song_1lomedf,無機質世界に彩を,むきしつせかいにいろどりを / Redraw the Colorless World,PST,4,4.0
+song_1lomedf,無機質世界に彩を,むきしつせかいにいろどりを / Redraw the Colorless World,PRS,6,6.5
+song_1lomedf,無機質世界に彩を,むきしつせかいにいろどりを / Redraw the Colorless World,FTR,9,9.4
+trap_crow,Trap Crow,とらっぷくろー,PST,4,4.5
+trap_crow,Trap Crow,とらっぷくろー,PRS,7+,7.8
+trap_crow,Trap Crow,とらっぷくろー,FTR,9+,9.9
+song_h5n058,だいあるのーと,Dialnote,PST,3,3.0
+song_h5n058,だいあるのーと,Dialnote,PRS,6,6.0
+song_h5n058,だいあるのーと,Dialnote,FTR,8+,8.8
+remind_the_souls_short_version,Remind the Souls (Short Version),りまいんどざそうるす,PST,3,3.5
+remind_the_souls_short_version,Remind the Souls (Short Version),りまいんどざそうるす,PRS,7,7.0
+remind_the_souls_short_version,Remind the Souls (Short Version),りまいんどざそうるす,FTR,9,9.6
+the_formula,The Formula,ざふぉーみゅら,PST,3,3.0
+the_formula,The Formula,ざふぉーみゅら,PRS,6,6.0
+the_formula,The Formula,ざふぉーみゅら,FTR,9,9.3
+jingle,Jingle,じんぐる,PST,2,2.5
+jingle,Jingle,じんぐる,PRS,5,5.5
+jingle,Jingle,じんぐる,FTR,7+,7.8
+jingle,Jingle,じんぐる,ETR,9,9.5
+song_ca134r,エピクロスの虹はもう見えない,えぴくろすのにじはもうみえない / Hidden Rainbows of Epicurus,PST,2,2.5
+song_ca134r,エピクロスの虹はもう見えない,えぴくろすのにじはもうみえない / Hidden Rainbows of Epicurus,PRS,5,5.5
+song_ca134r,エピクロスの虹はもう見えない,えぴくろすのにじはもうみえない / Hidden Rainbows of Epicurus,FTR,7,7.5
+song_ca134r,エピクロスの虹はもう見えない,えぴくろすのにじはもうみえない / Hidden Rainbows of Epicurus,ETR,8+,8.8
+satisfaction,SATISFACTION,さてぃすふぁくしょん,PST,3,3.5
+satisfaction,SATISFACTION,さてぃすふぁくしょん,PRS,6,6.5
+satisfaction,SATISFACTION,さてぃすふぁくしょん,FTR,8,8.5
+satisfaction,SATISFACTION,さてぃすふぁくしょん,ETR,9,9.5
+dematerialized,Dematerialized,でまてりあらいずど,PST,1,1.5
+dematerialized,Dematerialized,でまてりあらいずど,PRS,4,4.5
+dematerialized,Dematerialized,でまてりあらいずど,FTR,7,7.5
+dematerialized,Dematerialized,でまてりあらいずど,ETR,8,8.3
+song_8opy3m,キャラメルポップコーンたべたいよ〜,Gimme Caramel Popcorn!,PST,2,2.5
+song_8opy3m,キャラメルポップコーンたべたいよ〜,Gimme Caramel Popcorn!,PRS,5,5.5
+song_8opy3m,キャラメルポップコーンたべたいよ〜,Gimme Caramel Popcorn!,FTR,8,8.1
+song_8opy3m,キャラメルポップコーンたべたいよ〜,Gimme Caramel Popcorn!,ETR,9,9.1
+syro,Syro,さいろ,PST,3,3.5
+syro,Syro,さいろ,PRS,6,6.5
+syro,Syro,さいろ,FTR,9,9.3
+testify,Testify,てすてぃふぁい,PST,7+,7.8
+testify,Testify,てすてぃふぁい,PRS,9,9.4
+testify,Testify,てすてぃふぁい,FTR,10+,10.9
+testify,Testify,てすてぃふぁい,BYD,12,12.0
+designant,Designant.,でじぐなんと,PST,7,7.5
+designant,Designant.,でじぐなんと,PRS,9,9.6
+designant,Designant.,でじぐなんと,FTR,10+,10.9
+designant,Designant.,でじぐなんと,BYD,11+,11.9
+song_spf6xk,魔王,まおう / World Ender,PST,4,4.0
+song_spf6xk,魔王,まおう / World Ender,PRS,7+,7.8
+song_spf6xk,魔王,まおう / World Ender,FTR,10,10.0
+song_spf6xk,魔王,まおう / World Ender,BYD,11,11.1
+tempestissimo,Tempestissimo,てんぺすてぃっしも,PST,7,7.0
+tempestissimo,Tempestissimo,てんぺすてぃっしも,PRS,9,9.5
+tempestissimo,Tempestissimo,てんぺすてぃっしも,FTR,10+,10.7
+tempestissimo,Tempestissimo,てんぺすてぃっしも,BYD,11,11.7
+pentiment,Pentiment,ぺんてぃめんと,PST,7,7.0
+pentiment,Pentiment,ぺんてぃめんと,PRS,8+,8.7
+pentiment,Pentiment,ぺんてぃめんと,FTR,10,10.4
+pentiment,Pentiment,ぺんてぃめんと,BYD,11,11.5
+lament_rain,Lament Rain,らめんとれいん,PST,6,6.5
+lament_rain,Lament Rain,らめんとれいん,PRS,8+,8.8
+lament_rain,Lament Rain,らめんとれいん,FTR,10,10.6
+lament_rain,Lament Rain,らめんとれいん,BYD,11,11.4
+arcana_eden,Arcana Eden,あるかなえでん,PST,5,5.5
+arcana_eden,Arcana Eden,あるかなえでん,PRS,8+,8.7
+arcana_eden,Arcana Eden,あるかなえでん,FTR,10,10.5
+arcana_eden,Arcana Eden,あるかなえでん,BYD,11,11.6
+undying_macula,Undying Macula,あんだいんぐまーきゅら,PST,5,5.5
+undying_macula,Undying Macula,あんだいんぐまーきゅら,PRS,8+,8.7
+undying_macula,Undying Macula,あんだいんぐまーきゅら,FTR,10,10.1
+undying_macula,Undying Macula,あんだいんぐまーきゅら,ETR,11,11.0
+song_1o895ey,多次元宇宙融合論,たじげんうちゅうゆうごうろん / Extradimensional Cosmic Phenomenon,PST,6,6.5
+song_1o895ey,多次元宇宙融合論,たじげんうちゅうゆうごうろん / Extradimensional Cosmic Phenomenon,PRS,8+,8.8
+song_1o895ey,多次元宇宙融合論,たじげんうちゅうゆうごうろん / Extradimensional Cosmic Phenomenon,FTR,10,10.6
+song_1o895ey,多次元宇宙融合論,たじげんうちゅうゆうごうろん / Extradimensional Cosmic Phenomenon,ETR,11,11.3
+alter_ego,ALTER EGO,おるたーえご,PST,6,6.5
+alter_ego,ALTER EGO,おるたーえご,PRS,9,9.2
+alter_ego,ALTER EGO,おるたーえご,FTR,10,10.5
+alter_ego,ALTER EGO,おるたーえご,ETR,11,11.3
+aether_crest_astral,Aether Crest: Astral,えーてるくれすとあすとらる,PST,6,6.0
+aether_crest_astral,Aether Crest: Astral,えーてるくれすとあすとらる,PRS,8+,8.9
+aether_crest_astral,Aether Crest: Astral,えーてるくれすとあすとらる,FTR,10,10.6
+aether_crest_astral,Aether Crest: Astral,えーてるくれすとあすとらる,ETR,11,11.5
+stronger,最強STRONGER,さいきょうすとろんがー / SAIKYO STRONGER,PST,5,5.5
+stronger,最強STRONGER,さいきょうすとろんがー / SAIKYO STRONGER,PRS,9,9.4
+stronger,最強STRONGER,さいきょうすとろんがー / SAIKYO STRONGER,FTR,11,11.0
+lamia,LAMIA,らみあ,PST,5,5.0
+lamia,LAMIA,らみあ,PRS,8,8.5
+lamia,LAMIA,らみあ,FTR,11,11.0
+grievous_lady,Grievous Lady,ぐりーゔぁすでれぃー,PST,6,6.5
+grievous_lady,Grievous Lady,ぐりーゔぁすでれぃー,PRS,9,9.3
+grievous_lady,Grievous Lady,ぐりーゔぁすでれぃー,FTR,11,11.1
+fracture_ray,Fracture Ray,ふらくちゃーれい,PST,6,6.0
+fracture_ray,Fracture Ray,ふらくちゃーれい,PRS,9,9.5
+fracture_ray,Fracture Ray,ふらくちゃーれい,FTR,11,11.1
+arghena,Arghena,あーげな,PST,7,7.5
+arghena,Arghena,あーげな,PRS,9,9.6
+arghena,Arghena,あーげな,FTR,11,11.3
+aegleseeker,Aegleseeker,あいぐれしーかー,PST,5,5.5
+aegleseeker,Aegleseeker,あいぐれしーかー,PRS,9,9.1
+aegleseeker,Aegleseeker,あいぐれしーかー,FTR,11,11.2
+abstruse_dilemma,Abstruse Dilemma,あぶすとぅるすじれんま,PST,5,5.5
+abstruse_dilemma,Abstruse Dilemma,あぶすとぅるすじれんま,PRS,8+,8.9
+abstruse_dilemma,Abstruse Dilemma,あぶすとぅるすじれんま,FTR,11,11.3
 1f1e33,#1f1e33,,PST,5,5.5
 1f1e33,#1f1e33,,PRS,9,9.2
 1f1e33,#1f1e33,,FTR,11,11.1
-infinite_strife,"Infinite Strife,",,PST,4,4
-infinite_strife,"Infinite Strife,",,PRS,7,7.5
-infinite_strife,"Infinite Strife,",,FTR,9+,9.9
-infinite_strife,"Infinite Strife,",,BYD,10+,10.9
-heavensdoor,Heavensdoor,,PST,4,4.5
-heavensdoor,Heavensdoor,,PRS,7,7.5
-heavensdoor,Heavensdoor,,FTR,9+,9.9
-heavensdoor,Heavensdoor,,BYD,10+,10.8
-heavenly_caress,Heavenly caress,,PST,3,3.5
-heavenly_caress,Heavenly caress,,PRS,7,7.5
-heavenly_caress,Heavenly caress,,FTR,9+,9.8
-heavenly_caress,Heavenly caress,,BYD,10+,10.9
-einherjar_joker,Einherjar Joker,,PST,4,4
-einherjar_joker,Einherjar Joker,,PRS,7,7
-einherjar_joker,Einherjar Joker,,FTR,9+,9.8
-einherjar_joker,Einherjar Joker,,BYD,10+,10.9
-breach_of_faith,Breach of Faith,,PST,5,5.5
-breach_of_faith,Breach of Faith,,PRS,8,8.4
-breach_of_faith,Breach of Faith,,FTR,10,10.3
-breach_of_faith,Breach of Faith,,BYD,10+,10.9
-xterfusion,Xterfusion,,PST,4,4.5
-xterfusion,Xterfusion,,PRS,8,8.3
-xterfusion,Xterfusion,,FTR,9+,9.8
-xterfusion,Xterfusion,,ETR,10+,10.7
-welcome_queen_of_fiction,"Welcome, Queen of Fiction.",,PST,5,5
-welcome_queen_of_fiction,"Welcome, Queen of Fiction.",,PRS,8,8.5
-welcome_queen_of_fiction,"Welcome, Queen of Fiction.",,FTR,10,10.1
-welcome_queen_of_fiction,"Welcome, Queen of Fiction.",,ETR,10+,10.9
-we_re_all_gonna_die,We're All Gonna Die,,PST,5,5.5
-we_re_all_gonna_die,We're All Gonna Die,,PRS,8,8
-we_re_all_gonna_die,We're All Gonna Die,,FTR,10,10.1
-we_re_all_gonna_die,We're All Gonna Die,,ETR,10+,10.9
-virtus,ViRTUS,,PST,5,5.5
-virtus,ViRTUS,,PRS,8,8.6
-virtus,ViRTUS,,FTR,9+,9.9
-virtus,ViRTUS,,ETR,10+,10.9
-signal,Signal,,PST,4,4
-signal,Signal,,PRS,7+,7.8
-signal,Signal,,FTR,9+,9.8
-signal,Signal,,ETR,10+,10.7
-nightmare,Nightmare,,PST,4,4.5
-nightmare,Nightmare,,PRS,7,7.8
-nightmare,Nightmare,,FTR,9+,9.8
-nightmare,Nightmare,,ETR,10+,10.8
-megalovania_camellia_remix,MEGALOVANIA (Camellia Remix),,PST,5,5.5
-megalovania_camellia_remix,MEGALOVANIA (Camellia Remix),,PRS,8,8.4
-megalovania_camellia_remix,MEGALOVANIA (Camellia Remix),,FTR,9+,9.8
-megalovania_camellia_remix,MEGALOVANIA (Camellia Remix),,ETR,10+,10.9
-marenyx,MARENYX,,PST,4,4.5
-marenyx,MARENYX,,PRS,7+,7.8
-marenyx,MARENYX,,FTR,9,9.5
-marenyx,MARENYX,,ETR,10+,10.8
-lilly,Lilly,,PST,5,5
-lilly,Lilly,,PRS,8,8.4
-lilly,Lilly,,FTR,9+,9.9
-lilly,Lilly,,ETR,10+,10.8
-inverted_world,Inverted World,,PST,3,3
-inverted_world,Inverted World,,PRS,7,7
-inverted_world,Inverted World,,FTR,9,9.5
-inverted_world,Inverted World,,ETR,10+,10.7
-desive,Désive,,PST,5,5
-desive,Désive,,PRS,8,8
-desive,Désive,,FTR,9+,9.9
-desive,Désive,,ETR,10+,10.8
-don_t_fight_the_music,Don't Fight The Music,,PST,4,4.5
-don_t_fight_the_music,Don't Fight The Music,,PRS,7+,7.8
-don_t_fight_the_music,Don't Fight The Music,,FTR,9,9.3
-don_t_fight_the_music,Don't Fight The Music,,ETR,10+,10.7
-distorted_fate,Distorted Fate,,PST,4,4.5
-distorted_fate,Distorted Fate,,PRS,7+,7.8
-distorted_fate,Distorted Fate,,FTR,9,9.6
-distorted_fate,Distorted Fate,,ETR,10+,10.8
-code_oblivion,Code: Oblivion,,PST,5,5.5
-code_oblivion,Code: Oblivion,,PRS,8,8.3
-code_oblivion,Code: Oblivion,,FTR,9+,9.9
-code_oblivion,Code: Oblivion,,ETR,10+,10.9
-chronologia,chronologia,,PST,4,4.5
-chronologia,chronologia,,PRS,7+,7.8
-chronologia,chronologia,,FTR,9+,9.8
-chronologia,chronologia,,ETR,10+,10.8
-andorxor,ANDORXOR,,PST,4,4.5
-andorxor,ANDORXOR,,PRS,7+,7.8
-andorxor,ANDORXOR,,FTR,9+,9.9
-andorxor,ANDORXOR,,ETR,10+,10.8
-acid_god,Acid God,,PST,4,4.5
-acid_god,Acid God,,PRS,7+,7.8
-acid_god,Acid God,,FTR,9+,9.9
-acid_god,Acid God,,ETR,10+,10.9
-4,ω4,,PST,3,3.5
-4,ω4,,PRS,7+,7.8
-4,ω4,,FTR,10+,10.8
-world_vanquisher,World Vanquisher,,PST,2,2.5
-world_vanquisher,World Vanquisher,,PRS,5,5.5
-world_vanquisher,World Vanquisher,,FTR,10+,10.7
-vulcanus,Vulcānus,,PST,5,5.5
-vulcanus,Vulcānus,,PRS,8,8.5
-vulcanus,Vulcānus,,FTR,10+,10.9
-teravolt,TeraVolt,,PST,5,5
-teravolt,TeraVolt,,PRS,8+,8.9
-teravolt,TeraVolt,,FTR,10+,10.8
-temptation,TEmPTaTiON,,PST,5,5
-temptation,TEmPTaTiON,,PRS,8,8.2
-temptation,TEmPTaTiON,,FTR,10+,10.9
-stasis,Stasis,,PST,4,4.5
-stasis,Stasis,,PRS,7,7
-stasis,Stasis,,FTR,10+,10.8
-song_gtzuea,蜘蛛の糸,,PST,4,4.5
-song_gtzuea,蜘蛛の糸,,PRS,7+,7.8
-song_gtzuea,蜘蛛の糸,,FTR,10+,10.8
-ringed_genesis,Ringed Genesis,,PST,5,5.5
-ringed_genesis,Ringed Genesis,,PRS,8,8.4
-ringed_genesis,Ringed Genesis,,FTR,10+,10.8
-resonance,烈華RESONANCE,,PST,5,5
-resonance,烈華RESONANCE,,PRS,8+,8.9
-resonance,烈華RESONANCE,,FTR,10+,10.7
-primitive_lights,PRIMITIVE LIGHTS,,PST,5,5.5
-primitive_lights,PRIMITIVE LIGHTS,,PRS,8+,8.8
-primitive_lights,PRIMITIVE LIGHTS,,FTR,10+,10.8
-ouroboros_twin_stroke_of_the_end,ouroboros -twin stroke of the end-,,PST,4,4.5
-ouroboros_twin_stroke_of_the_end,ouroboros -twin stroke of the end-,,PRS,7,7.5
-ouroboros_twin_stroke_of_the_end,ouroboros -twin stroke of the end-,,FTR,10+,10.7
-null_apophenia,NULL APOPHENIA,,PST,4,4.5
-null_apophenia,NULL APOPHENIA,,PRS,8+,8.8
-null_apophenia,NULL APOPHENIA,,FTR,10+,10.7
-song_1fg22iz,業 -善なる神とこの世の悪について-,,PST,5,5.5
-song_1fg22iz,業 -善なる神とこの世の悪について-,,PRS,8,8.5
-song_1fg22iz,業 -善なる神とこの世の悪について-,,FTR,10+,10.9
-meta_mysteria,Meta-Mysteria,,PST,5,5
-meta_mysteria,Meta-Mysteria,,PRS,7+,7.8
-meta_mysteria,Meta-Mysteria,,FTR,10+,10.8
-romance,狂恋ROMANCE,,PST,4,4
-romance,狂恋ROMANCE,,PRS,7+,7.8
-romance,狂恋ROMANCE,,FTR,10+,10.7
-genocider,GENOCIDER,,PST,4,4.5
-genocider,GENOCIDER,,PRS,8+,8.9
-genocider,GENOCIDER,,FTR,10+,10.8
-divine_light_of_myriad,光速神授説 - Divine Light of Myriad -,,PST,4,4.5
-divine_light_of_myriad,光速神授説 - Divine Light of Myriad -,,PRS,7+,7.8
-divine_light_of_myriad,光速神授説 - Divine Light of Myriad -,,FTR,10+,10.8
-dantalion,Dantalion,,PST,5,5
-dantalion,Dantalion,,PRS,8,8.2
-dantalion,Dantalion,,FTR,10+,10.8
-da_at_the_first_seeker_of_souls,DA'AT -The First Seeker of Souls-,,PST,5,5.5
-da_at_the_first_seeker_of_souls,DA'AT -The First Seeker of Souls-,,PRS,8,8.4
-da_at_the_first_seeker_of_souls,DA'AT -The First Seeker of Souls-,,FTR,10+,10.9
-cyaegha,Cyaegha,,PST,5,5.5
-cyaegha,Cyaegha,,PRS,8,8.4
-cyaegha,Cyaegha,,FTR,10+,10.7
-chaos,CHAOS,,PST,5,5.5
-chaos,CHAOS,,PRS,7,7.5
-chaos,CHAOS,,FTR,10+,10.9
-buchigire_berserker,BUCHiGiRE Berserker,,PST,5,5
-buchigire_berserker,BUCHiGiRE Berserker,,PRS,8,8.6
-buchigire_berserker,BUCHiGiRE Berserker,,FTR,10+,10.8
-black_mind,Black MInD,,PST,5,5
-black_mind,Black MInD,,PRS,8,8
-black_mind,Black MInD,,FTR,10+,10.8
-and_revive_the_melody,And Revive The Melody,,PST,5,5.5
-and_revive_the_melody,And Revive The Melody,,PRS,8,8.5
-and_revive_the_melody,And Revive The Melody,,FTR,10+,10.9
-amazing_mightyyyy,AMAZING MIGHTYYYY!!!!,,PST,4,4.5
-amazing_mightyyyy,AMAZING MIGHTYYYY!!!!,,PRS,7+,7.8
-amazing_mightyyyy,AMAZING MIGHTYYYY!!!!,,FTR,10+,10.7
-altergate,AlterGate,,PST,5,5.5
-altergate,AlterGate,,PRS,8+,8.7
-altergate,AlterGate,,FTR,10+,10.7
-ii,͟͝͞Ⅱ́̕,,PST,5,5
-ii,͟͝͞Ⅱ́̕,,PRS,8+,8.9
-ii,͟͝͞Ⅱ́̕,,FTR,10+,10.8
-song_80lswp,最高の悪夢,,PST,3,3.5
-song_80lswp,最高の悪夢,,PRS,6,6.5
-song_80lswp,最高の悪夢,,FTR,8+,8.9
-song_80lswp,最高の悪夢,,BYD,10,10.2
-trappola_bewitching,妖艶魔女 -trappola bewitching-,,PST,3,3
-trappola_bewitching,妖艶魔女 -trappola bewitching-,,PRS,6,6
-trappola_bewitching,妖艶魔女 -trappola bewitching-,,FTR,9+,9.9
-trappola_bewitching,妖艶魔女 -trappola bewitching-,,BYD,10,10.6
-small_cloud_sugar_candy,Small Cloud Sugar Candy,,PST,3,3
-small_cloud_sugar_candy,Small Cloud Sugar Candy,,PRS,6,6.5
-small_cloud_sugar_candy,Small Cloud Sugar Candy,,FTR,9,9.3
-small_cloud_sugar_candy,Small Cloud Sugar Candy,,BYD,10,10.3
-saint_or_sinner,Saint or Sinner,,PST,3,3
-saint_or_sinner,Saint or Sinner,,PRS,6,6
-saint_or_sinner,Saint or Sinner,,FTR,8+,8.8
-saint_or_sinner,Saint or Sinner,,BYD,10,10.4
-renegade,Renegade,,PST,4,4.5
-renegade,Renegade,,PRS,7+,7.8
-renegade,Renegade,,FTR,9,9.6
-renegade,Renegade,,BYD,10,10.2
-rays_of_remnant,Rays of Remnant,,PST,4,4.5
-rays_of_remnant,Rays of Remnant,,PRS,7,7.5
-rays_of_remnant,Rays of Remnant,,FTR,9+,9.7
-rays_of_remnant,Rays of Remnant,,BYD,10,10.4
-quon,Quon,,PST,2,2.5
-quon,Quon,,PRS,6,6
-quon,Quon,,FTR,8+,8.7
-quon,Quon,,BYD,10,10.2
-purple_verse,Purple Verse,,PST,4,4
-purple_verse,Purple Verse,,PRS,7,7.5
-purple_verse,Purple Verse,,FTR,9,9.6
-purple_verse,Purple Verse,,BYD,10,10.6
-party_vinyl,Party Vinyl,,PST,4,4
-party_vinyl,Party Vinyl,,PRS,7+,7.8
-party_vinyl,Party Vinyl,,FTR,9,9.4
-party_vinyl,Party Vinyl,,BYD,10,10.3
-omakeno_stroke,OMAKENO Stroke,,PST,3,3
-omakeno_stroke,OMAKENO Stroke,,PRS,6,6.5
-omakeno_stroke,OMAKENO Stroke,,FTR,9,9.5
-omakeno_stroke,OMAKENO Stroke,,BYD,10,10.3
-libertas,Libertas,,PST,3,3.5
-libertas,Libertas,,PRS,5,5.5
-libertas,Libertas,,FTR,9,9.2
-libertas,Libertas,,BYD,10,10.5
-lastendconductor,lastendconductor,,PST,3,3.5
-lastendconductor,lastendconductor,,PRS,7,7.5
-lastendconductor,lastendconductor,,FTR,9,9.4
-lastendconductor,lastendconductor,,BYD,10,10.2
-la_qryma_of_the_wasteland,La'qryma of the Wasteland,,PST,3,3.5
-la_qryma_of_the_wasteland,La'qryma of the Wasteland,,PRS,6,6.5
-la_qryma_of_the_wasteland,La'qryma of the Wasteland,,FTR,9,9.1
-la_qryma_of_the_wasteland,La'qryma of the Wasteland,,BYD,10,10
-impact,IMPACT,,PST,3,3.5
-impact,IMPACT,,PRS,7+,7.8
-impact,IMPACT,,FTR,9,9.6
-impact,IMPACT,,BYD,10,10.4
-energy_synergy_matrix,ENERGY SYNERGY MATRIX,,PST,3,3.5
-energy_synergy_matrix,ENERGY SYNERGY MATRIX,,PRS,7,7
-energy_synergy_matrix,ENERGY SYNERGY MATRIX,,FTR,9,9.6
-energy_synergy_matrix,ENERGY SYNERGY MATRIX,,BYD,10,10.3
-be_there,Be There,,PST,4,4
-be_there,Be There,,PRS,7,7.5
-be_there,Be There,,FTR,9,9.4
-be_there,Be There,,BYD,10,10.5
-altale,Altale,,PST,2,2.5
-altale,Altale,,PRS,5,5.5
-altale,Altale,,FTR,9+,9.8
-altale,Altale,,BYD,10,10
-z_le,ΛZΛLEΛ,,PST,4,4
-z_le,ΛZΛLEΛ,,PRS,7,7
-z_le,ΛZΛLEΛ,,FTR,9,9.4
-z_le,ΛZΛLEΛ,,ETR,10,10
-zephyrlasting,zephyrlasting,,PST,3,3.5
-zephyrlasting,zephyrlasting,,PRS,7,7.5
-zephyrlasting,zephyrlasting,,FTR,9,9.5
-zephyrlasting,zephyrlasting,,ETR,10,10.3
-xxium_and_purple_haze,Xxium and Purple haze,,PST,2,2.5
-xxium_and_purple_haze,Xxium and Purple haze,,PRS,7+,7.8
-xxium_and_purple_haze,Xxium and Purple haze,,FTR,9+,9.9
-xxium_and_purple_haze,Xxium and Purple haze,,ETR,10,10.5
-song_169eyxf,黄昏の協奏曲,,PST,4,4.5
-song_169eyxf,黄昏の協奏曲,,PRS,7+,7.8
-song_169eyxf,黄昏の協奏曲,,FTR,9,9.5
-song_169eyxf,黄昏の協奏曲,,ETR,10,10.5
-third_sun,Third Sun,,PST,3,3.5
-third_sun,Third Sun,,PRS,7,7
-third_sun,Third Sun,,FTR,9,9.4
-third_sun,Third Sun,,ETR,10,10
-song_1xnvruw,［筏］は云う。幾ら漂流すれど不撓の心さえ有れば軈て行到ると。,,PST,4,4.5
-song_1xnvruw,［筏］は云う。幾ら漂流すれど不撓の心さえ有れば軈て行到ると。,,PRS,7,7.5
-song_1xnvruw,［筏］は云う。幾ら漂流すれど不撓の心さえ有れば軈て行到ると。,,FTR,9,9.5
-song_1xnvruw,［筏］は云う。幾ら漂流すれど不撓の心さえ有れば軈て行到ると。,,ETR,10,10.4
-song_1fz4hkn,テレパシ,,PST,4,4.5
-song_1fz4hkn,テレパシ,,PRS,7+,7.8
-song_1fz4hkn,テレパシ,,FTR,9,9.6
-song_1fz4hkn,テレパシ,,ETR,10,10.4
-synthesis,Synthesis.,,PST,4,4
-synthesis,Synthesis.,,PRS,8,8.2
-synthesis,Synthesis.,,FTR,9+,9.7
-synthesis,Synthesis.,,ETR,10,10.5
-song_1w9pm50,ザラメノキワミ,,PST,3,3
-song_1w9pm50,ザラメノキワミ,,PRS,6,6.5
-song_1w9pm50,ザラメノキワミ,,FTR,9,9.1
-song_1w9pm50,ザラメノキワミ,,ETR,10,10.1
-song_1f4so7w,羽化する亜球体,,PST,5,5
-song_1f4so7w,羽化する亜球体,,PRS,8,8.1
-song_1f4so7w,羽化する亜球体,,FTR,9,9.6
-song_1f4so7w,羽化する亜球体,,ETR,10,10.6
-straight_into_the_lights,Straight into the lights,,PST,4,4
-straight_into_the_lights,Straight into the lights,,PRS,7,7.5
-straight_into_the_lights,Straight into the lights,,FTR,9,9.5
-straight_into_the_lights,Straight into the lights,,ETR,10,10.5
-riot_in_the_system,Riot in the System,,PST,4,4.5
-riot_in_the_system,Riot in the System,,PRS,7,7.5
-riot_in_the_system,Riot in the System,,FTR,9,9.5
-riot_in_the_system,Riot in the System,,ETR,10,10.1
-rain_of_conflict_in_a_radiant_abyss,Rain of Conflict in a Radiant Abyss,,PST,5,5
-rain_of_conflict_in_a_radiant_abyss,Rain of Conflict in a Radiant Abyss,,PRS,7+,7.8
-rain_of_conflict_in_a_radiant_abyss,Rain of Conflict in a Radiant Abyss,,FTR,9,9.5
-rain_of_conflict_in_a_radiant_abyss,Rain of Conflict in a Radiant Abyss,,ETR,10,10.5
-paranoid_arc,Paranoid Arc,,PST,4,4.5
-paranoid_arc,Paranoid Arc,,PRS,7+,7.8
-paranoid_arc,Paranoid Arc,,FTR,9,9.6
-paranoid_arc,Paranoid Arc,,ETR,10,10.5
-song_h0m2p,オーバーライド,,PST,4,4
-song_h0m2p,オーバーライド,,PRS,7,7.5
-song_h0m2p,オーバーライド,,FTR,9,9.5
-song_h0m2p,オーバーライド,,ETR,10,10.2
-oblivion,OBLIVION,,PST,4,4
-oblivion,OBLIVION,,PRS,7,7
-oblivion,OBLIVION,,FTR,9,9.5
-oblivion,OBLIVION,,ETR,10,10.1
-no_way_back,No Way Back,,PST,4,4.5
-no_way_back,No Way Back,,PRS,7,7.5
-no_way_back,No Way Back,,FTR,8+,8.9
-no_way_back,No Way Back,,ETR,10,10.4
-my_life_is_mine_alone,My life is mine alone!,,PST,2,2.5
-my_life_is_mine_alone,My life is mine alone!,,PRS,5,5.5
-my_life_is_mine_alone,My life is mine alone!,,FTR,8+,8.8
-my_life_is_mine_alone,My life is mine alone!,,ETR,10,10.1
-song_1gsxsr9,メルティーラプソディー,,PST,3,3.5
-song_1gsxsr9,メルティーラプソディー,,PRS,7,7.5
-song_1gsxsr9,メルティーラプソディー,,FTR,9,9.6
-song_1gsxsr9,メルティーラプソディー,,ETR,10,10.4
-megalovania,MEGALOVANIA,,PST,4,4.5
-megalovania,MEGALOVANIA,,PRS,7,7.5
-megalovania,MEGALOVANIA,,FTR,9,9.5
-megalovania,MEGALOVANIA,,ETR,10,10.5
-song_tgow7r,愛して愛して愛して,,PST,3,3.5
-song_tgow7r,愛して愛して愛して,,PRS,7,6.5
-song_tgow7r,愛して愛して愛して,,FTR,8+,8.7
-song_tgow7r,愛して愛して愛して,,ETR,10,10.5
-infinite_dimension,INFINITE DIMENSION,,PST,2,2.5
-infinite_dimension,INFINITE DIMENSION,,PRS,6,6
-infinite_dimension,INFINITE DIMENSION,,FTR,8,8.6
-infinite_dimension,INFINITE DIMENSION,,ETR,10,10.1
-incarnator00,INCARNATOR₀₀,,PST,3,3.5
-incarnator00,INCARNATOR₀₀,,PRS,6,6.5
-incarnator00,INCARNATOR₀₀,,FTR,8+,8.9
-incarnator00,INCARNATOR₀₀,,ETR,10,10.4
-goodrage,GOODRAGE,,PST,4,4.5
-goodrage,GOODRAGE,,PRS,7+,7.8
-goodrage,GOODRAGE,,FTR,9,9.3
-goodrage,GOODRAGE,,ETR,10,10.2
-song_4b30wf,神っぽいな,,PST,4,3.5
-song_4b30wf,神っぽいな,,PRS,7,7
-song_4b30wf,神っぽいな,,FTR,9,9.3
-song_4b30wf,神っぽいな,,ETR,10,10
-song_f05b3b,幻想のサテライト,,PST,2,2.5
-song_f05b3b,幻想のサテライト,,PRS,6,6.5
-song_f05b3b,幻想のサテライト,,FTR,8+,8.7
-song_f05b3b,幻想のサテライト,,ETR,10,10.1
-eternity_break,Eternity Break,,PST,3,3.5
-eternity_break,Eternity Break,,PRS,7,7.5
-eternity_break,Eternity Break,,FTR,9,9.6
-eternity_break,Eternity Break,,ETR,10,10.4
-dual_doom_deathmatch,Dual Doom Deathmatch,,PST,3,3.5
-dual_doom_deathmatch,Dual Doom Deathmatch,,PRS,6,6.5
-dual_doom_deathmatch,Dual Doom Deathmatch,,FTR,8+,8.9
-dual_doom_deathmatch,Dual Doom Deathmatch,,ETR,10,10.3
-dual_dependency,Dual Dependency,,PST,4,4.5
-dual_dependency,Dual Dependency,,PRS,7+,7.8
-dual_dependency,Dual Dependency,,FTR,9,9.5
-dual_dependency,Dual Dependency,,ETR,10,10.4
-don_t_die,Don't Die,,PST,3,3.5
-don_t_die,Don't Die,,PRS,7,7
-don_t_die,Don't Die,,FTR,9,9.4
-don_t_die,Don't Die,,ETR,10,10.1
-dies_irae,Dies irae,,PST,4,4.5
-dies_irae,Dies irae,,PRS,7,7.5
-dies_irae,Dies irae,,FTR,9,9.5
-dies_irae,Dies irae,,ETR,10,10.6
-cryogenic,Cryogenic,,PST,5,5
-cryogenic,Cryogenic,,PRS,7,7.5
-cryogenic,Cryogenic,,FTR,9,9.2
-cryogenic,Cryogenic,,ETR,10,10.1
-chaosblast,CHAOSBLAST,,PST,4,4.5
-chaosblast,CHAOSBLAST,,PRS,7+,7.8
-chaosblast,CHAOSBLAST,,FTR,9,9.6
-chaosblast,CHAOSBLAST,,ETR,10,10.5
-c_s_q_n,c.s.q.n.,,PST,4,4
-c_s_q_n,c.s.q.n.,,PRS,7,7.5
-c_s_q_n,c.s.q.n.,,FTR,9,9.6
-c_s_q_n,c.s.q.n.,,ETR,10,10.3
-break_break_break,BREaK! BREaK! BREaK!,,PST,3,3.5
-break_break_break,BREaK! BREaK! BREaK!,,PRS,6,6.5
-break_break_break,BREaK! BREaK! BREaK!,,FTR,8+,8.8
-break_break_break,BREaK! BREaK! BREaK!,,ETR,10,10.3
-blythe,BlythE,,PST,3,3
-blythe,BlythE,,PRS,7,7.5
-blythe,BlythE,,FTR,9,9.4
-blythe,BlythE,,ETR,10,10.5
-blazing_air,BlazinG AIR,,PST,3,3.5
-blazing_air,BlazinG AIR,,PRS,6,6.5
-blazing_air,BlazinG AIR,,FTR,8+,8.9
-blazing_air,BlazinG AIR,,ETR,10,10.1
-song_6kvvob,アズゴア,,PST,4,4.5
-song_6kvvob,アズゴア,,PRS,7,7.5
-song_6kvvob,アズゴア,,FTR,8+,8.8
-song_6kvvob,アズゴア,,ETR,10,10.2
-8_em,8-EM,,PST,4,4.5
-8_em,8-EM,,PRS,7+,7.8
-8_em,8-EM,,FTR,9,9.5
-8_em,8-EM,,ETR,10,10.3
-10pt8ion,10pt8ion,,PST,4,4
-10pt8ion,10pt8ion,,PRS,7+,7.8
-10pt8ion,10pt8ion,,FTR,9+,9.8
-10pt8ion,10pt8ion,,ETR,10,10.5
-uar_ina,γuarδina,,PST,4,4
-uar_ina,γuarδina,,PRS,8,8
-uar_ina,γuarδina,,FTR,10,10.4
-terl_us,αterlβus,,PST,4,4
-terl_us,αterlβus,,PRS,7,7.5
-terl_us,αterlβus,,FTR,10,10.2
-xtreme,XTREME,,PST,4,4.5
-xtreme,XTREME,,PRS,7+,7.8
-xtreme,XTREME,,FTR,10,10.5
-xanatos,Xanatos,,PST,4,4
-xanatos,Xanatos,,PRS,7,7.5
-xanatos,Xanatos,,FTR,10,10
-wish_upon_a_snow,Wish Upon a Snow,,PST,4,4.5
-wish_upon_a_snow,Wish Upon a Snow,,PRS,7,7.5
-wish_upon_a_snow,Wish Upon a Snow,,FTR,10,10.5
-viyella_s_tears,Viyella's Tears,,PST,4,4
-viyella_s_tears,Viyella's Tears,,PRS,7+,7.8
-viyella_s_tears,Viyella's Tears,,FTR,10,10.3
-valhalla_0,Valhalla:0,,PST,4,4.5
-valhalla_0,Valhalla:0,,PRS,7,7.5
-valhalla_0,Valhalla:0,,FTR,10,10.2
-unknown_levels,UNKNOWN LEVELS,,PST,4,4
-unknown_levels,UNKNOWN LEVELS,,PRS,8,8.1
-unknown_levels,UNKNOWN LEVELS,,FTR,10,10.6
-ultradiaxon_n3,ultradiaxon-N3,,PST,4,4.5
-ultradiaxon_n3,ultradiaxon-N3,,PRS,8,8.5
-ultradiaxon_n3,ultradiaxon-N3,,FTR,10,10.3
-trrricksters,Trrricksters!!,,PST,4,4.5
-trrricksters,Trrricksters!!,,PRS,7,7.5
-trrricksters,Trrricksters!!,,FTR,10,10.1
-trpno,TRPNO,,PST,4,4.5
-trpno,TRPNO,,PRS,7+,7.8
-trpno,TRPNO,,FTR,10,10
-song_1y6w6xf,アリス・リデルに捧ぐ,,PST,4,4
-song_1y6w6xf,アリス・リデルに捧ぐ,,PRS,7,7.5
-song_1y6w6xf,アリス・リデルに捧ぐ,,FTR,10,10.3
-to_the_milky_way,To the Milky Way,,PST,5,5
-to_the_milky_way,To the Milky Way,,PRS,8+,8.9
-to_the_milky_way,To the Milky Way,,FTR,10,10.4
-tiferet,Tiferet,,PST,4,4.5
-tiferet,Tiferet,,PRS,7+,7.8
-tiferet,Tiferet,,FTR,10,10.3
-super_ambulance,SUPER AMBULANCE,,PST,4,4.5
-super_ambulance,SUPER AMBULANCE,,PRS,7,7.5
-super_ambulance,SUPER AMBULANCE,,FTR,10,10.3
-spirit_of_the_dauntless,Spirit of the Dauntless,,PST,4,4.5
-spirit_of_the_dauntless,Spirit of the Dauntless,,PRS,7+,7.8
-spirit_of_the_dauntless,Spirit of the Dauntless,,FTR,10,10.5
-sheriruth_laur_remix,Sheriruth (Laur Remix),,PST,4,4
-sheriruth_laur_remix,Sheriruth (Laur Remix),,PRS,7+,7.8
-sheriruth_laur_remix,Sheriruth (Laur Remix),,FTR,10,10.5
-sheriruth,Sheriruth,,PST,5,5.5
-sheriruth,Sheriruth,,PRS,7,7.5
-sheriruth,Sheriruth,,FTR,10,10
-seclusion,Seclusion,,PST,4,4
-seclusion,Seclusion,,PRS,7,7.5
-seclusion,Seclusion,,FTR,10,10.6
-scarlet_lance,Scarlet Lance,,PST,4,4
-scarlet_lance,Scarlet Lance,,PRS,7,7
-scarlet_lance,Scarlet Lance,,FTR,10,10
-rost_page_gene,ROST PAGE GENE,,PST,5,5
-rost_page_gene,ROST PAGE GENE,,PRS,8,8.2
-rost_page_gene,ROST PAGE GENE,,FTR,10,10.3
-rise_of_the_world,Rise of the World,,PST,4,4.5
-rise_of_the_world,Rise of the World,,PRS,8,8.1
-rise_of_the_world,Rise of the World,,FTR,10,10.5
-redolent_shape,Redolent Shape,,PST,4,4.5
-redolent_shape,Redolent Shape,,PRS,7,7.5
-redolent_shape,Redolent Shape,,FTR,10,10.2
-qovat,Qovat,,PST,4,4.5
-qovat,Qovat,,PRS,8,8.2
-qovat,Qovat,,FTR,10,10.4
-pupa,PUPA,,PST,4,4
-pupa,PUPA,,PRS,7+,7.8
-pupa,PUPA,,FTR,10,10.4
-song_qmah0,プラシイボ♥バトラー,,PST,5,5.5
-song_qmah0,プラシイボ♥バトラー,,PRS,8,8.3
-song_qmah0,プラシイボ♥バトラー,,FTR,10,10.4
-overwhelm,Overwhelm,,PST,5,5
-overwhelm,Overwhelm,,PRS,8,8.5
-overwhelm,Overwhelm,,FTR,10,10.6
-oshama_scramble,Oshama Scramble!,,PST,3,3.5
-oshama_scramble,Oshama Scramble!,,PRS,6,6.5
-oshama_scramble,Oshama Scramble!,,FTR,10,10
-nirv_luce,Nirv lucE,,PST,2,2.5
-nirv_luce,Nirv lucE,,PRS,7,7
-nirv_luce,Nirv lucE,,FTR,10,10.2
-neo_wings,NEO WINGS,,PST,4,4
-neo_wings,NEO WINGS,,PRS,7,7.5
-neo_wings,NEO WINGS,,FTR,10,10.2
-mvurbd,MVURBD,,PST,4,4.5
-mvurbd,MVURBD,,PRS,7+,7.8
-mvurbd,MVURBD,,FTR,10,10.6
-mirinae,MIRINAE,,PST,4,4.5
-mirinae,MIRINAE,,PRS,8,8.3
-mirinae,MIRINAE,,FTR,10,10.4
-metallic_punisher,Metallic Punisher,,PST,3,3
-metallic_punisher,Metallic Punisher,,PRS,7,7
-metallic_punisher,Metallic Punisher,,FTR,10,10.3
-medusa,Medusa,,PST,4,4.5
-medusa,Medusa,,PRS,7,7
-medusa,Medusa,,FTR,10,10.1
-masquerade_legion,Masquerade Legion,,PST,3,3.5
-masquerade_legion,Masquerade Legion,,PRS,6,6.5
-masquerade_legion,Masquerade Legion,,FTR,10,10
-manic_jeer,Manic Jeer,,PST,4,4
-manic_jeer,Manic Jeer,,PRS,7+,7.8
-manic_jeer,Manic Jeer,,FTR,10,10.6
-malicious_mischance,Malicious Mischance,,PST,4,4
-malicious_mischance,Malicious Mischance,,PRS,7+,7.8
-malicious_mischance,Malicious Mischance,,FTR,10,10.2
-magnolia,Magnolia,,PST,4,4.5
-magnolia,Magnolia,,PRS,7+,7.8
-magnolia,Magnolia,,FTR,10,10.2
-loschen,Löschen,,PST,3,3.5
-loschen,Löschen,,PRS,7,7
-loschen,Löschen,,FTR,10,10.2
-lucid_traveler,Lucid Traveler,,PST,4,4.5
-lucid_traveler,Lucid Traveler,,PRS,8+,8.9
-lucid_traveler,Lucid Traveler,,FTR,10,10.5
-logos,Logos,,PST,4,4
-logos,Logos,,PRS,7+,7.8
-logos,Logos,,FTR,10,10.2
-live_fast_die_young,Live Fast Die Young,,PST,4,4.5
-live_fast_die_young,Live Fast Die Young,,PRS,8,8.5
-live_fast_die_young,Live Fast Die Young,,FTR,10,10.6
-lightning_screw,Lightning Screw,,PST,4,4.5
-lightning_screw,Lightning Screw,,PRS,7+,7.8
-lightning_screw,Lightning Screw,,FTR,10,10.5
-liar,Liar,,PST,4,4.5
-liar,Liar,,PRS,7+,7.8
-liar,Liar,,FTR,10,10
-lethal_voltage,Lethal Voltage,,PST,4,4.5
-lethal_voltage,Lethal Voltage,,PRS,7+,7.8
-lethal_voltage,Lethal Voltage,,FTR,10,10.4
-last_celebration,Last Celebration,,PST,3,3.5
-last_celebration,Last Celebration,,PRS,6,6.5
-last_celebration,Last Celebration,,FTR,10,10.4
-kissing_lucifer,Kissing Lucifer,,PST,4,4.5
-kissing_lucifer,Kissing Lucifer,,PRS,7+,7.8
-kissing_lucifer,Kissing Lucifer,,FTR,10,10.4
-song_1qyirc0,患部で止まってすぐ溶ける ～ 狂気の優曇華院,,PST,4,4
-song_1qyirc0,患部で止まってすぐ溶ける ～ 狂気の優曇華院,,PRS,7,7.5
-song_1qyirc0,患部で止まってすぐ溶ける ～ 狂気の優曇華院,,FTR,10,10.1
-judgement,Judgement,,PST,5,5.5
-judgement,Judgement,,PRS,8,8.6
-judgement,Judgement,,FTR,10,10.5
-izana,IZANA,,PST,5,5
-izana,IZANA,,PRS,8,8.3
-izana,IZANA,,FTR,10,10.3
-internet_yamero,INTERNET YAMERO,,PST,4,4.5
-internet_yamero,INTERNET YAMERO,,PRS,7+,7.8
-internet_yamero,INTERNET YAMERO,,FTR,10,9.9
-song_1um2kor,怒槌,,PST,3,3.5
-song_1um2kor,怒槌,,PRS,7,7.5
-song_1um2kor,怒槌,,FTR,10,10.3
-hivemind,HIVEMIND,,PST,4,4
-hivemind,HIVEMIND,,PRS,8,8.6
-hivemind,HIVEMIND,,FTR,10,10
-nayuta_2017_ver,緋色月下、狂咲ノ絶 (nayuta 2017 ver.),,PST,3,3.5
-nayuta_2017_ver,緋色月下、狂咲ノ絶 (nayuta 2017 ver.),,PRS,6,6.5
-nayuta_2017_ver,緋色月下、狂咲ノ絶 (nayuta 2017 ver.),,FTR,10,10.3
-halcyon,Halcyon,,PST,5,5.5
-halcyon,Halcyon,,PRS,8,8.2
-halcyon,Halcyon,,FTR,10,10.5
-grandspell,Grandspell,,PST,4,4.5
-grandspell,Grandspell,,PRS,8,8.4
-grandspell,Grandspell,,FTR,10,10.2
-good_bye_merry_go_round,"Good bye, Merry-Go-Round.",,PST,4,4.5
-good_bye_merry_go_round,"Good bye, Merry-Go-Round.",,PRS,7,7.5
-good_bye_merry_go_round,"Good bye, Merry-Go-Round.",,FTR,10,10.6
-glory_road,GLORY：ROAD,,PST,4,4.5
-glory_road,GLORY：ROAD,,PRS,7,7
-glory_road,GLORY：ROAD,,FTR,10,10.5
-gimme_da_blood,GIMME DA BLOOD,,PST,3,3.5
-gimme_da_blood,GIMME DA BLOOD,,PRS,7,7.5
-gimme_da_blood,GIMME DA BLOOD,,FTR,10,10.5
-garakuta_doll_play,Garakuta Doll Play,,PST,4,4.5
-garakuta_doll_play,Garakuta Doll Play,,PRS,6,6.5
-garakuta_doll_play,Garakuta Doll Play,,FTR,10,10.4
-g_e_n_g_a_o_z_o,G e n g a o z o,,PST,4,4
-g_e_n_g_a_o_z_o,G e n g a o z o,,PRS,8,8.1
-g_e_n_g_a_o_z_o,G e n g a o z o,,FTR,10,10.1
-free_myself,Free Myself,,PST,4,4.5
-free_myself,Free Myself,,PRS,7,7.5
-free_myself,Free Myself,,FTR,10,10
-felis,Felis,,PST,4,4
-felis,Felis,,PRS,7,7.5
-felis,Felis,,FTR,10,10.4
-ether_strike,Ether Strike,,PST,5,5.5
-ether_strike,Ether Strike,,PRS,8,8.3
-ether_strike,Ether Strike,,FTR,10,10.3
-ego_eimi,Ego Eimi,,PST,5,5.5
-ego_eimi,Ego Eimi,,PRS,8,8.6
-ego_eimi,Ego Eimi,,FTR,10,10.5
-eden,eden,,PST,4,4.5
-eden,eden,,PRS,8,8.2
-eden,eden,,FTR,10,10.5
-dull_blade,Dull Blade,,PST,4,4.5
-dull_blade,Dull Blade,,PRS,8,8
-dull_blade,Dull Blade,,FTR,10,10.5
-desertrealm,Desertrealm,,PST,4,4.5
-desertrealm,Desertrealm,,PRS,8,8.5
-desertrealm,Desertrealm,,FTR,10,10.6
-cyanine,cyanine,,PST,4,4
-cyanine,cyanine,,PRS,7+,7.8
-cyanine,cyanine,,FTR,10,10.6
-crimson_throne,Crimson Throne,,PST,4,4
-crimson_throne,Crimson Throne,,PRS,8,8
-crimson_throne,Crimson Throne,,FTR,10,10.6
-corps_sans_organes,corps-sans-organes,,PST,4,4.5
-corps_sans_organes,corps-sans-organes,,PRS,7+,7.8
-corps_sans_organes,corps-sans-organes,,FTR,10,10.6
-conflict,conflict,,PST,4,4.5
-conflict,conflict,,PRS,7,7.5
-conflict,conflict,,FTR,10,10.2
-climax,Climax,,PST,4,4.5
-climax,Climax,,PRS,7+,7.8
-climax,Climax,,FTR,10,10.4
-chronicle,Chronicle,,PST,5,5
-chronicle,Chronicle,,PRS,8+,8.9
-chronicle,Chronicle,,FTR,10,10.5
-chromafill,Chromafill,,PST,4,4
-chromafill,Chromafill,,PRS,7,7
-chromafill,Chromafill,,FTR,10,10
-capella,Capella,,PST,4,4.5
-capella,Capella,,PRS,7+,7.8
-capella,Capella,,FTR,10,10.2
-song_yjlgtw,竹,,PST,3,3
-song_yjlgtw,竹,,PRS,6,6.5
-song_yjlgtw,竹,,FTR,10,10
-back_to_basics,Back to Basics,,PST,5,5
-back_to_basics,Back to Basics,,PRS,8+,8.7
-back_to_basics,Back to Basics,,FTR,10,10.6
-aurgelmir,Aurgelmir,,PST,4,4.5
-aurgelmir,Aurgelmir,,PRS,8,8.5
-aurgelmir,Aurgelmir,,FTR,10,10.5
-attraqtia,AttraqtiA,,PST,4,4
-attraqtia,AttraqtiA,,PRS,8,8.3
-attraqtia,AttraqtiA,,FTR,10,10.6
-astral_quantization,Astral Quantization,,PST,5,5
-astral_quantization,Astral Quantization,,PRS,8,8.1
-astral_quantization,Astral Quantization,,FTR,10,10.6
-angel_s_boundary,Angel's Boundary,,PST,5,5
-angel_s_boundary,Angel's Boundary,,PRS,8,8.5
-angel_s_boundary,Angel's Boundary,,FTR,10,10.2
-alexandrite,Alexandrite,,PST,4,4.5
-alexandrite,Alexandrite,,PRS,7,7.5
-alexandrite,Alexandrite,,FTR,10,10
-aleph_0,Aleph-0,,PST,5,5.5
-aleph_0,Aleph-0,,PRS,8+,8.8
-aleph_0,Aleph-0,,FTR,10,10.5
-x,[X],,PST,4,4.5
-x,[X],,PRS,7+,7.8
-x,[X],,FTR,10,10.6
-99_glooms,99 Glooms,,PST,4,4
-99_glooms,99 Glooms,,PRS,7+,7.8
-99_glooms,99 Glooms,,FTR,10,10.3
-teriqma,Teriqma,,PST,3,3
-teriqma,Teriqma,,PRS,6,6.5
-teriqma,Teriqma,,FTR,9,9.4
-teriqma,Teriqma,,BYD,9+,9.7
-moonheart,Moonheart,,PST,2,2.5
-moonheart,Moonheart,,PRS,5,5.5
-moonheart,Moonheart,,FTR,8,8.4
-moonheart,Moonheart,,BYD,9+,9.7
-song_je3qur,狂言綺語,,PST,3,3.5
-song_je3qur,狂言綺語,,PRS,6,6.5
-song_je3qur,狂言綺語,,FTR,9,9.3
-song_je3qur,狂言綺語,,BYD,9+,9.9
-eccentric_tale,Eccentric Tale,,PST,2,2
-eccentric_tale,Eccentric Tale,,PRS,5,5.5
-eccentric_tale,Eccentric Tale,,FTR,8,8.4
-eccentric_tale,Eccentric Tale,,BYD,9+,9.9
-waltz_for_lorelei,Waltz for Lorelei,,PST,2,2.5
-waltz_for_lorelei,Waltz for Lorelei,,PRS,5,5.5
-waltz_for_lorelei,Waltz for Lorelei,,FTR,8+,8.8
-waltz_for_lorelei,Waltz for Lorelei,,ETR,9+,9.8
-vainspire,Vainspire,,PST,3,3.5
-vainspire,Vainspire,,PRS,7,7
-vainspire,Vainspire,,FTR,8,8.4
-vainspire,Vainspire,,ETR,9+,9.9
-u_a_d,U.A.D,,PST,3,3.5
-u_a_d,U.A.D,,PRS,6,6.5
-u_a_d,U.A.D,,FTR,8+,8.7
-u_a_d,U.A.D,,ETR,9+,9.8
-tic_tac_toe,Tic! Tac! Toe!,,PST,3,3.5
-tic_tac_toe,Tic! Tac! Toe!,,PRS,7,7.5
-tic_tac_toe,Tic! Tac! Toe!,,FTR,8+,8.8
-tic_tac_toe,Tic! Tac! Toe!,,ETR,9+,9.9
-taboo_tears_you_up_2017,taboo tears you up 2017,,PST,3,3
-taboo_tears_you_up_2017,taboo tears you up 2017,,PRS,6,6.5
-taboo_tears_you_up_2017,taboo tears you up 2017,,FTR,8,8.4
-taboo_tears_you_up_2017,taboo tears you up 2017,,ETR,9+,9.8
-stargate_extreme,STARGATE EXTREME,,PST,4,4
-stargate_extreme,STARGATE EXTREME,,PRS,6,6
-stargate_extreme,STARGATE EXTREME,,FTR,9,9.3
-stargate_extreme,STARGATE EXTREME,,ETR,9+,9.9
-song_12h8ofk,正義の槍,,PST,3,3.5
-song_12h8ofk,正義の槍,,PRS,6,6.5
-song_12h8ofk,正義の槍,,FTR,8,8.8
-song_12h8ofk,正義の槍,,ETR,9+,9.9
-song_1ozseyr,進捗どうですか?,,PST,3,3.5
-song_1ozseyr,進捗どうですか?,,PRS,7,7.5
-song_1ozseyr,進捗どうですか?,,FTR,8+,8.8
-song_1ozseyr,進捗どうですか?,,ETR,9+,9.9
-particle,Particle,,PST,3,3.5
-particle,Particle,,PRS,6,6
-particle,Particle,,FTR,9,9.5
-particle,Particle,,ETR,9+,9.7
-paradox_palette,Paradox Palette,,PST,4,4
-paradox_palette,Paradox Palette,,PRS,7,7.5
-paradox_palette,Paradox Palette,,FTR,8+,8.8
-paradox_palette,Paradox Palette,,ETR,9+,9.9
-morningloom,MORNINGLOOM,,PST,3,3
-morningloom,MORNINGLOOM,,PRS,6,6.5
-morningloom,MORNINGLOOM,,FTR,8+,8.8
-morningloom,MORNINGLOOM,,ETR,9+,9.8
-miles,Miles,,PST,3,3.5
-miles,Miles,,PRS,6,6.5
-miles,Miles,,FTR,8,8.2
-miles,Miles,,ETR,9+,9.8
-liftoff,LiftOff,,PST,3,3
-liftoff,LiftOff,,PRS,6,6.5
-liftoff,LiftOff,,FTR,8,8.2
-liftoff,LiftOff,,ETR,9+,9.8
-song_1v3fkjt,ラヴィ,,PST,3,3.5
-song_1v3fkjt,ラヴィ,,PRS,6,6
-song_1v3fkjt,ラヴィ,,FTR,8+,8.8
-song_1v3fkjt,ラヴィ,,ETR,9+,9.9
-song_d6pdp4,これでホントにサヨナラ,,PST,2,2.5
-song_d6pdp4,これでホントにサヨナラ,,PRS,6,6.5
-song_d6pdp4,これでホントにサヨナラ,,FTR,8,8.2
-song_d6pdp4,これでホントにサヨナラ,,ETR,9+,9.7
-ionostream,IONOSTREAM,,PST,3,3.5
-ionostream,IONOSTREAM,,PRS,6,6
-ionostream,IONOSTREAM,,FTR,8+,8.7
-ionostream,IONOSTREAM,,ETR,9+,9.7
-innocence,Innocence,,PST,3,3
-innocence,Innocence,,PRS,6,6.5
-innocence,Innocence,,FTR,8,8.5
-innocence,Innocence,,ETR,9+,9.7
-incomplete_the_one,incomplete the one,,PST,3,3.5
-incomplete_the_one,incomplete the one,,PRS,7,7.5
-incomplete_the_one,incomplete the one,,FTR,8+,8.8
-incomplete_the_one,incomplete the one,,ETR,9+,9.9
-hypnotize,Hypnotize,,PST,3,3.5
-hypnotize,Hypnotize,,PRS,7,7
-hypnotize,Hypnotize,,FTR,8+,8.9
-hypnotize,Hypnotize,,ETR,9+,9.9
-disintegration,disintegration,,PST,4,4
-disintegration,disintegration,,PRS,6,6.5
-disintegration,disintegration,,FTR,8,8.3
-disintegration,disintegration,,ETR,9+,9.8
-crimson_quartz,Crimson Quartz,,PST,3,3
-crimson_quartz,Crimson Quartz,,PRS,6,6
-crimson_quartz,Crimson Quartz,,FTR,8+,8.8
-crimson_quartz,Crimson Quartz,,ETR,9+,9.8
-cosmogyral,Cosmogyral,,PST,2,2.5
-cosmogyral,Cosmogyral,,PRS,5,5.5
-cosmogyral,Cosmogyral,,FTR,8,8.6
-cosmogyral,Cosmogyral,,ETR,9+,9.8
-chain2nite,CHAIN2NITE,,PST,4,4
-chain2nite,CHAIN2NITE,,PRS,6,6.5
-chain2nite,CHAIN2NITE,,FTR,8,8.6
-chain2nite,CHAIN2NITE,,ETR,9+,9.9
-black_mirror_on_the_wall,Black Mirror on the Wall,,PST,3,3.5
-black_mirror_on_the_wall,Black Mirror on the Wall,,PRS,6,6.5
-black_mirror_on_the_wall,Black Mirror on the Wall,,FTR,8,8.6
-black_mirror_on_the_wall,Black Mirror on the Wall,,ETR,9+,9.7
-altersist,Altersist,,PST,2,2.5
-altersist,Altersist,,PRS,6,6
-altersist,Altersist,,FTR,8,8.4
-altersist,Altersist,,ETR,9+,9.8
-tau,τ (tau),,PST,4,4.5
-tau,τ (tau),,PRS,7+,7.8
-tau,τ (tau),,FTR,9+,9.7
-song_1fcfszf,μ,,PST,3,3.5
-song_1fcfszf,μ,,PRS,7,7.5
-song_1fcfszf,μ,,FTR,9+,9.7
-song_1fpb7ab,~_+,,PST,4,4.5
-song_1fpb7ab,~_+,,PRS,8,8
-song_1fpb7ab,~_+,,FTR,9+,9.9
-song_oxdk47,ヨミビトシラズ,,PST,4,4.5
-song_oxdk47,ヨミビトシラズ,,PRS,8,8
-song_oxdk47,ヨミビトシラズ,,FTR,9+,9.8
-xeraphinite,Xeraphinite,,PST,3,3
-xeraphinite,Xeraphinite,,PRS,7,7.5
-xeraphinite,Xeraphinite,,FTR,9+,9.8
-world_fragments_iii_radio_edit,World Fragments III(radio edit),,PST,3,3.5
-world_fragments_iii_radio_edit,World Fragments III(radio edit),,PRS,7,7
-world_fragments_iii_radio_edit,World Fragments III(radio edit),,FTR,9+,9.8
-won_t_back_down,Won't Back Down,,PST,3,3.5
-won_t_back_down,Won't Back Down,,PRS,6,6.5
-won_t_back_down,Won't Back Down,,FTR,9+,9.8
-vandalism,Vandalism,,PST,3,3.5
-vandalism,Vandalism,,PRS,7,7
-vandalism,Vandalism,,FTR,9+,9.7
-vallista,Vallista,,PST,4,4.5
-vallista,Vallista,,PRS,7+,7.8
-vallista,Vallista,,FTR,9+,9.7
-ultimate_taste,Ultimate taste,,PST,3,3.5
-ultimate_taste,Ultimate taste,,PRS,6,6.5
-ultimate_taste,Ultimate taste,,FTR,9+,9.9
-song_13kif4u,彼方の夢へと,,PST,4,4.5
-song_13kif4u,彼方の夢へと,,PRS,8,8.5
-song_13kif4u,彼方の夢へと,,FTR,9+,9.8
-the_ultimacy,THE ULTIMACY,,PST,3,3
-the_ultimacy,THE ULTIMACY,,PRS,7,7
-the_ultimacy,THE ULTIMACY,,FTR,9+,9.8
-the_survivor_game_edit,The Survivor (Game Edit),,PST,3,3.5
-the_survivor_game_edit,The Survivor (Game Edit),,PRS,6,6.5
-the_survivor_game_edit,The Survivor (Game Edit),,FTR,9+,9.9
-the_message,The Message,,PST,3,3
-the_message,The Message,,PRS,6,6.5
-the_message,The Message,,FTR,9+,9.7
-song_d6i6ix,森奥虚跡,,PST,3,3.5
-song_d6i6ix,森奥虚跡,,PRS,6,6.5
-song_d6i6ix,森奥虚跡,,FTR,9+,9.7
-technicolour,Technicolour,,PST,3,3.5
-technicolour,Technicolour,,PRS,7,7
-technicolour,Technicolour,,FTR,9+,9.8
-syriana,Syriana,,PST,4,4.5
-syriana,Syriana,,PRS,7,7.5
-syriana,Syriana,,FTR,9+,9.9
-swan_song,Swan Song,,PST,3,3
-swan_song,Swan Song,,PRS,7,7.5
-swan_song,Swan Song,,FTR,9+,9.9
-song_1qcosq1,彩る夏の恋花火,,PST,3,3
-song_1qcosq1,彩る夏の恋花火,,PRS,6,6.5
-song_1qcosq1,彩る夏の恋花火,,FTR,9+,9.9
-sulfur,Sulfur,,PST,4,4
-sulfur,Sulfur,,PRS,6,6
-sulfur,Sulfur,,FTR,9+,9.7
-soundwitch,SOUNDWiTCH,,PST,3,3.5
-soundwitch,SOUNDWiTCH,,PRS,6,6.5
-soundwitch,SOUNDWiTCH,,FTR,9+,9.8
-shrink,shrink,,PST,3,3.5
-shrink,shrink,,PRS,7,7
-shrink,shrink,,FTR,9+,9.8
-song_19pxv53,朱月ノ姫,,PST,3,3.5
-song_19pxv53,朱月ノ姫,,PRS,7,7
-song_19pxv53,朱月ノ姫,,FTR,9+,9.8
-scarlet_cage,Scarlet Cage,,PST,4,4
-scarlet_cage,Scarlet Cage,,PRS,7,7.5
-scarlet_cage,Scarlet Cage,,FTR,9+,9.8
-sacrifice_feat_ayame,SACRIFICE feat. ayame,,PST,3,3.5
-sacrifice_feat_ayame,SACRIFICE feat. ayame,,PRS,7,7.5
-sacrifice_feat_ayame,SACRIFICE feat. ayame,,FTR,9+,9.7
-rgb,RGB,,PST,4,4
-rgb,RGB,,PRS,7+,7.8
-rgb,RGB,,FTR,9+,9.8
-protoflicker,Protoflicker,,PST,3,3
-protoflicker,Protoflicker,,PRS,7,7
-protoflicker,Protoflicker,,FTR,9+,9.8
-ouverture,Ouvertüre,,PST,2,2.5
-ouverture,Ouvertüre,,PRS,7,7.5
-ouverture,Ouvertüre,,FTR,9+,9.8
-old_school_salvage,Old School Salvage,,PST,4,4
-old_school_salvage,Old School Salvage,,PRS,7+,7.8
-old_school_salvage,Old School Salvage,,FTR,9+,9.8
-n_smo,nέο κόsmo,,PST,4,4
-n_smo,nέο κόsmo,,PRS,7+,7.8
-n_smo,nέο κόsmo,,FTR,9+,9.7
-new_york_back_raise,New York Back Raise,,PST,4,4.5
-new_york_back_raise,New York Back Raise,,PRS,7,7
-new_york_back_raise,New York Back Raise,,FTR,9+,9.9
-nameless_passion,Nameless Passion,,PST,3,3
-nameless_passion,Nameless Passion,,PRS,7,7
-nameless_passion,Nameless Passion,,FTR,9+,9.8
-modelista,Modelista,,PST,3,3.5
-modelista,Modelista,,PRS,7,7.5
-modelista,Modelista,,FTR,9+*1,9.9
-mirzam,Mirzam,,PST,4,4
-mirzam,Mirzam,,PRS,7,7.5
-mirzam,Mirzam,,FTR,9+,9.9
-mirror_kamome_sano_remix,MIRROR - kamome sano remix,,PST,4,4
-mirror_kamome_sano_remix,MIRROR - kamome sano remix,,PRS,7,7
-mirror_kamome_sano_remix,MIRROR - kamome sano remix,,FTR,9+,9.9
-memory_forest,Memory Forest,,PST,3,3.5
-memory_forest,Memory Forest,,PRS,6,6
-memory_forest,Memory Forest,,FTR,9+,9.8
-mazy_metroplex,Mazy Metroplex,,PST,3,3
-mazy_metroplex,Mazy Metroplex,,PRS,7+,7.8
-mazy_metroplex,Mazy Metroplex,,FTR,9+,9.8
-maxrage,MAXRAGE,,PST,3,3.5
-maxrage,MAXRAGE,,PRS,6,6.5
-maxrage,MAXRAGE,,FTR,9+,9.9
-macrocosmic_modulation,Macrocosmic Modulation,,PST,4,4
-macrocosmic_modulation,Macrocosmic Modulation,,PRS,7+,7.8
-macrocosmic_modulation,Macrocosmic Modulation,,FTR,9+,9.8
-luna_rossa,Luna Rossa,,PST,3,3
-luna_rossa,Luna Rossa,,PRS,6,6
-luna_rossa,Luna Rossa,,FTR,9+,9.7
-loveless_dress,Loveless Dress,,PST,3,3.5
-loveless_dress,Loveless Dress,,PRS,6,6.5
-loveless_dress,Loveless Dress,,FTR,9+,9.7
-lost_in_the_abyss,Lost in the Abyss,,PST,3,3.5
-lost_in_the_abyss,Lost in the Abyss,,PRS,6,6.5
-lost_in_the_abyss,Lost in the Abyss,,FTR,9+,9.7
-lost_desire,Lost Desire,,PST,4,4
-lost_desire,Lost Desire,,PRS,7+,7.8
-lost_desire,Lost Desire,,FTR,9+,9.8
-livht_my_w_y,LIVHT MY W​Δ​Y,,PST,4,4.5
-livht_my_w_y,LIVHT MY W​Δ​Y,,PRS,7,7.5
-livht_my_w_y,LIVHT MY W​Δ​Y,,FTR,9+,9.8
-linear_accelerator,Linear Accelerator,,PST,2,2.5
-linear_accelerator,Linear Accelerator,,PRS,6,6.5
-linear_accelerator,Linear Accelerator,,FTR,9+,9.8
-lethaeus,Lethaeus,,PST,3,3.5
-lethaeus,Lethaeus,,PRS,6,6.5
-lethaeus,Lethaeus,,FTR,9+,9.7
-let_s_rock_arcaea_mix,Let's Rock (Arcaea mix),,PST,3,3
-let_s_rock_arcaea_mix,Let's Rock (Arcaea mix),,PRS,7,7
-let_s_rock_arcaea_mix,Let's Rock (Arcaea mix),,FTR,9+,9.7
-arr_demetori,感情の摩天楼 ～Arr.Demetori,,PST,3,3.5
-arr_demetori,感情の摩天楼 ～Arr.Demetori,,PRS,6,6.5
-arr_demetori,感情の摩天楼 ～Arr.Demetori,,FTR,9+,9.8
-init,init(),,PST,4,4
-init,init(),,PRS,7,7.5
-init,init(),,FTR,9+,9.8
-ignition,Ignition,,PST,3,3.5
-ignition,Ignition,,PRS,6,6
-ignition,Ignition,,FTR,9+,9.8
-hyper_vision,HYPER VISION,,PST,4,4.5
-hyper_vision,HYPER VISION,,PRS,7,7.5
-hyper_vision,HYPER VISION,,FTR,9+,9.8
-song_18ah544,ヒュブリスの頂に聳えるのは,,PST,4,4.5
-song_18ah544,ヒュブリスの頂に聳えるのは,,PRS,7+,7.8
-song_18ah544,ヒュブリスの頂に聳えるのは,,FTR,9+,9.8
-song_12z331,蛍火の雪,,PST,3,3.5
-song_12z331,蛍火の雪,,PRS,7,7
-song_12z331,蛍火の雪,,FTR,9+,9.7
-heart_jackin,Heart Jackin',,PST,3,3
-heart_jackin,Heart Jackin',,PRS,5,5.5
-heart_jackin,Heart Jackin',,FTR,9+,9.7
-song_1hsrupj,秋の陽炎,,PST,3,3.5
-song_1hsrupj,秋の陽炎,,PRS,7,7
-song_1hsrupj,秋の陽炎,,FTR,9+,9.8
-hailstone,Hailstone,,PST,3,3.5
-hailstone,Hailstone,,PRS,7,7
-hailstone,Hailstone,,FTR,9+,9.7
-got_hive_of_ra,Got hive of Ra,,PST,3,3
-got_hive_of_ra,Got hive of Ra,,PRS,6,6.5
-got_hive_of_ra,Got hive of Ra,,FTR,9+,9.8
-goldenslaughterer,goldenslaughterer,,PST,4,4
-goldenslaughterer,goldenslaughterer,,PRS,6,6.5
-goldenslaughterer,goldenslaughterer,,FTR,9+,9.7
-genesis,Genesis,,PST,4,4
-genesis,Genesis,,PRS,7,7
-genesis,Genesis,,FTR,9+,9.8
-galaxy_friends,Galaxy Friends,,PST,3,3.5
-galaxy_friends,Galaxy Friends,,PRS,6,6
-galaxy_friends,Galaxy Friends,,FTR,9+,9.9
-fluffy_flash,FLUFFY FLASH,,PST,3,3.5
-fluffy_flash,FLUFFY FLASH,,PRS,6,6.5
-fluffy_flash,FLUFFY FLASH,,FTR,9+,9.8
-flexidefine,flexidefine,,PST,2,2
-flexidefine,flexidefine,,PRS,6,6
-flexidefine,flexidefine,,FTR,9+,9.9
-filament,Filament,,PST,4,4.5
-filament,Filament,,PRS,7+,7.8
-filament,Filament,,FTR,9+,9.7
-far_away_light,Far Away Light,,PST,4,4.5
-far_away_light,Far Away Light,,PRS,7+,7.8
-far_away_light,Far Away Light,,FTR,9+,9.8
-fallensquare,Fallensquare,,PST,3,3
-fallensquare,Fallensquare,,PRS,7,7.5
-fallensquare,Fallensquare,,FTR,9+,9.7
-dx,DX超性能フルメタル少女,,PST,3,3
-dx,DX超性能フルメタル少女,,PRS,6,6
-dx,DX超性能フルメタル少女,,FTR,9+,9.7
-dreadnought,Dreadnought,,PST,4,4
-dreadnought,Dreadnought,,PRS,7,7
-dreadnought,Dreadnought,,FTR,9+,9.7
-song_1o2bn07,ディストーション・ニンゲン,,PST,3,3
-song_1o2bn07,ディストーション・ニンゲン,,PRS,6,6.5
-song_1o2bn07,ディストーション・ニンゲン,,FTR,9+,9.9
-devillic_sphere,Devillic Sphere,,PST,4,4
-devillic_sphere,Devillic Sphere,,PRS,7+,7.8
-devillic_sphere,Devillic Sphere,,FTR,9+,9.9
-defection,Defection,,PST,3,3.5
-defection,Defection,,PRS,6,6.5
-defection,Defection,,FTR,9+,9.8
-dazzle_hop,Dazzle hop,,PST,3,3.5
-dazzle_hop,Dazzle hop,,PRS,6,6.5
-dazzle_hop,Dazzle hop,,FTR,9+,9.7
-corruption,Corruption,,PST,3,3
-corruption,Corruption,,PRS,6,6.5
-corruption,Corruption,,FTR,9+,9.8
-callima_karma,Callima Karma,,PST,3,3.5
-callima_karma,Callima Karma,,PRS,7,7.5
-callima_karma,Callima Karma,,FTR,9+,9.8
-blrink,BLRINK,,PST,3,3.5
-blrink,BLRINK,,PRS,7+,7.8
-blrink,BLRINK,,FTR,9+,9.7
-black_territory,Black Territory,,PST,3,3
-black_territory,Black Territory,,PRS,7,7.5
-black_territory,Black Territory,,FTR,9+,9.8
-black_lotus,Black Lotus,,PST,3,3
-black_lotus,Black Lotus,,PRS,6,6.5
-black_lotus,Black Lotus,,FTR,9+,9.7
-beautiful_dreamer,Beautiful Dreamer,,PST,4,4
-beautiful_dreamer,Beautiful Dreamer,,PRS,7+,7.8
-beautiful_dreamer,Beautiful Dreamer,,FTR,9+,9.9
-battle_no_1,BATTLE NO.1,,PST,3,3.5
-battle_no_1,BATTLE NO.1,,PRS,6,6.5
-battle_no_1,BATTLE NO.1,,FTR,9+,9.7
-badtek,BADTEK,,PST,4,4
-badtek,BADTEK,,PRS,7,7
-badtek,BADTEK,,FTR,9+,9.7
-b_b_k_k_b_k_k,B.B.K.K.B.K.K.,,PST,4,4.5
-b_b_k_k_b_k_k,B.B.K.K.B.K.K.,,PRS,7,7
-b_b_k_k_b_k_k,B.B.K.K.B.K.K.,,FTR,9+,9.7
-awaken_in_ruins,Awaken In Ruins,,PST,3,3.5
-awaken_in_ruins,Awaken In Ruins,,PRS,7,7.5
-awaken_in_ruins,Awaken In Ruins,,FTR,9+,9.7
-astra_walkthrough,Astra walkthrough,,PST,4,4.5
-astra_walkthrough,Astra walkthrough,,PRS,7+,7.8
-astra_walkthrough,Astra walkthrough,,FTR,9+,9.9
-ascent,Ascent,,PST,3,3
-ascent,Ascent,,PRS,6,6
-ascent,Ascent,,FTR,9+,9.8
-arcahv,Arcahv,,PST,4,4.5
-arcahv,Arcahv,,PRS,7+,7.8
-arcahv,Arcahv,,FTR,9+,9.9
-antagonism,Antagonism,,PST,4,4.5
-antagonism,Antagonism,,PRS,7+,7.8
-antagonism,Antagonism,,FTR,9+,9.9
-amygdata,amygdata,,PST,4,4
-amygdata,amygdata,,PRS,7,7.5
-amygdata,amygdata,,FTR,9+,9.7
-song_1l52msi,雨神楽,,PST,4,4
-song_1l52msi,雨神楽,,PRS,7,7.5
-song_1l52msi,雨神楽,,FTR,9+,9.9
-alterale,AlterAle,,PST,3,3
-alterale,AlterAle,,PRS,6,6
-alterale,AlterAle,,FTR,9+,9.7
-ai_drew,Ai Drew,,PST,3,3.5
-ai_drew,Ai Drew,,PRS,6,6.5
-ai_drew,Ai Drew,,FTR,9+,9.8
-acheron,Acheron,,PST,3,3.5
-acheron,Acheron,,PRS,7,7.5
-acheron,Acheron,,FTR,9+,9.7
-7thsense,7thSense,,PST,3,3
-7thsense,7thSense,,PRS,7+,7.8
-7thsense,7thSense,,FTR,9+,9.9
-1_unknown_number,+1(UNKNOWN)-NUMBER,,PST,4,4
-1_unknown_number,+1(UNKNOWN)-NUMBER,,PRS,7,7
-1_unknown_number,+1(UNKNOWN)-NUMBER,,FTR,9+,9.7
-last,Last,,PST,4,4
-last,Last,,PRS,7,7
-last,Last,,FTR,9,9
-last_moment,Last | Moment,,BYD,9,9.6
-last_eternity,Last | Eternity,,BYD,9+,9.7
-axium_crisis,Axium Crisis,,PST,5,5.5
-axium_crisis,Axium Crisis,,PRS,8,8.5
-axium_crisis,Axium Crisis,,FTR,10,10.6
+infinite_strife,"Infinite Strife,",いんふぃにっとすとらいふ,PST,4,4.0
+infinite_strife,"Infinite Strife,",いんふぃにっとすとらいふ,PRS,7,7.5
+infinite_strife,"Infinite Strife,",いんふぃにっとすとらいふ,FTR,9+,9.9
+infinite_strife,"Infinite Strife,",いんふぃにっとすとらいふ,BYD,10+,10.9
+heavensdoor,Heavensdoor,へぶんずどあー,PST,4,4.5
+heavensdoor,Heavensdoor,へぶんずどあー,PRS,7,7.5
+heavensdoor,Heavensdoor,へぶんずどあー,FTR,9+,9.9
+heavensdoor,Heavensdoor,へぶんずどあー,BYD,10+,10.8
+heavenly_caress,Heavenly caress,へぶんりーかれす,PST,3,3.5
+heavenly_caress,Heavenly caress,へぶんりーかれす,PRS,7,7.5
+heavenly_caress,Heavenly caress,へぶんりーかれす,FTR,9+,9.8
+heavenly_caress,Heavenly caress,へぶんりーかれす,BYD,10+,10.9
+einherjar_joker,Einherjar Joker,えいんへりやるじょーかー,PST,4,4.0
+einherjar_joker,Einherjar Joker,えいんへりやるじょーかー,PRS,7,7.0
+einherjar_joker,Einherjar Joker,えいんへりやるじょーかー,FTR,9+,9.8
+einherjar_joker,Einherjar Joker,えいんへりやるじょーかー,BYD,10+,10.9
+breach_of_faith,Breach of Faith,ぶりーちおぶふぇいす,PST,5,5.5
+breach_of_faith,Breach of Faith,ぶりーちおぶふぇいす,PRS,8,8.4
+breach_of_faith,Breach of Faith,ぶりーちおぶふぇいす,FTR,10,10.3
+breach_of_faith,Breach of Faith,ぶりーちおぶふぇいす,BYD,10+,10.9
+xterfusion,Xterfusion,えくすたーふゅーじょん,PST,4,4.5
+xterfusion,Xterfusion,えくすたーふゅーじょん,PRS,8,8.3
+xterfusion,Xterfusion,えくすたーふゅーじょん,FTR,9+,9.8
+xterfusion,Xterfusion,えくすたーふゅーじょん,ETR,10+,10.7
+welcome_queen_of_fiction,"Welcome, Queen of Fiction.",うぇるかむくいーんおぶふぃくしょん,PST,5,5.0
+welcome_queen_of_fiction,"Welcome, Queen of Fiction.",うぇるかむくいーんおぶふぃくしょん,PRS,8,8.5
+welcome_queen_of_fiction,"Welcome, Queen of Fiction.",うぇるかむくいーんおぶふぃくしょん,FTR,10,10.1
+welcome_queen_of_fiction,"Welcome, Queen of Fiction.",うぇるかむくいーんおぶふぃくしょん,ETR,10+,10.9
+we_re_all_gonna_die,We're All Gonna Die,うぃーあーおーるごなだい,PST,5,5.5
+we_re_all_gonna_die,We're All Gonna Die,うぃーあーおーるごなだい,PRS,8,8.0
+we_re_all_gonna_die,We're All Gonna Die,うぃーあーおーるごなだい,FTR,10,10.1
+we_re_all_gonna_die,We're All Gonna Die,うぃーあーおーるごなだい,ETR,10+,10.9
+virtus,ViRTUS,うぃるとす,PST,5,5.5
+virtus,ViRTUS,うぃるとす,PRS,8,8.6
+virtus,ViRTUS,うぃるとす,FTR,9+,9.9
+virtus,ViRTUS,うぃるとす,ETR,10+,10.9
+signal,Signal,しぐなる,PST,4,4.0
+signal,Signal,しぐなる,PRS,7+,7.8
+signal,Signal,しぐなる,FTR,9+,9.8
+signal,Signal,しぐなる,ETR,10+,10.7
+nightmare,Nightmare,ないとめあ,PST,4,4.5
+nightmare,Nightmare,ないとめあ,PRS,7+,7.8
+nightmare,Nightmare,ないとめあ,FTR,9+,9.8
+nightmare,Nightmare,ないとめあ,ETR,10+,10.8
+megalovania_camellia_remix,MEGALOVANIA (Camellia Remix),めがろゔぁにあかめりありみっくす,PST,5,5.5
+megalovania_camellia_remix,MEGALOVANIA (Camellia Remix),めがろゔぁにあかめりありみっくす,PRS,8,8.4
+megalovania_camellia_remix,MEGALOVANIA (Camellia Remix),めがろゔぁにあかめりありみっくす,FTR,9+,9.8
+megalovania_camellia_remix,MEGALOVANIA (Camellia Remix),めがろゔぁにあかめりありみっくす,ETR,10+,10.9
+marenyx,MARENYX,まれにくす,PST,4,4.5
+marenyx,MARENYX,まれにくす,PRS,7+,7.8
+marenyx,MARENYX,まれにくす,FTR,9,9.5
+marenyx,MARENYX,まれにくす,ETR,10+,10.8
+lilly,Lilly,りりぃ,PST,5,5.0
+lilly,Lilly,りりぃ,PRS,8,8.4
+lilly,Lilly,りりぃ,FTR,9+,9.9
+lilly,Lilly,りりぃ,ETR,10+,10.8
+inverted_world,Inverted World,いんばーてっどわーるど,PST,3,3.0
+inverted_world,Inverted World,いんばーてっどわーるど,PRS,7,7.0
+inverted_world,Inverted World,いんばーてっどわーるど,FTR,9,9.5
+inverted_world,Inverted World,いんばーてっどわーるど,ETR,10+,10.7
+desive,Désive,でぃざいゔ / desive,PST,5,5.0
+desive,Désive,でぃざいゔ / desive,PRS,8,8.0
+desive,Désive,でぃざいゔ / desive,FTR,9+,9.9
+desive,Désive,でぃざいゔ / desive,ETR,10+,10.8
+don_t_fight_the_music,Don't Fight The Music,どんとふぁいとざみゅーじっく,PST,4,4.5
+don_t_fight_the_music,Don't Fight The Music,どんとふぁいとざみゅーじっく,PRS,7+,7.8
+don_t_fight_the_music,Don't Fight The Music,どんとふぁいとざみゅーじっく,FTR,9,9.3
+don_t_fight_the_music,Don't Fight The Music,どんとふぁいとざみゅーじっく,ETR,10+,10.7
+distorted_fate,Distorted Fate,でぃすとーてっどふぇいと,PST,4,4.5
+distorted_fate,Distorted Fate,でぃすとーてっどふぇいと,PRS,7+,7.8
+distorted_fate,Distorted Fate,でぃすとーてっどふぇいと,FTR,9,9.6
+distorted_fate,Distorted Fate,でぃすとーてっどふぇいと,ETR,10+,10.8
+code_oblivion,Code: Oblivion,こーどおぶりびおん,PST,5,5.5
+code_oblivion,Code: Oblivion,こーどおぶりびおん,PRS,8,8.3
+code_oblivion,Code: Oblivion,こーどおぶりびおん,FTR,9+,9.9
+code_oblivion,Code: Oblivion,こーどおぶりびおん,ETR,10+,10.9
+chronologia,chronologia,くろのろじあ,PST,4,4.5
+chronologia,chronologia,くろのろじあ,PRS,7+,7.8
+chronologia,chronologia,くろのろじあ,FTR,9+,9.8
+chronologia,chronologia,くろのろじあ,ETR,10+,10.8
+andorxor,ANDORXOR,えんどーさー,PST,4,4.5
+andorxor,ANDORXOR,えんどーさー,PRS,7+,7.8
+andorxor,ANDORXOR,えんどーさー,FTR,9+,9.9
+andorxor,ANDORXOR,えんどーさー,ETR,10+,10.8
+acid_god,Acid God,あしっどごっど,PST,4,4.5
+acid_god,Acid God,あしっどごっど,PRS,7+,7.8
+acid_god,Acid God,あしっどごっど,FTR,9+,9.9
+acid_god,Acid God,あしっどごっど,ETR,10+,10.9
+4,ω4,おめがふぉー / omega four,PST,3,3.5
+4,ω4,おめがふぉー / omega four,PRS,7+,7.8
+4,ω4,おめがふぉー / omega four,FTR,10+,10.8
+world_vanquisher,World Vanquisher,わーるどばんきっしゃー,PST,2,2.5
+world_vanquisher,World Vanquisher,わーるどばんきっしゃー,PRS,5,5.5
+world_vanquisher,World Vanquisher,わーるどばんきっしゃー,FTR,10+,10.7
+vulcanus,Vulcānus,うるかぬす,PST,5,5.5
+vulcanus,Vulcānus,うるかぬす,PRS,8,8.5
+vulcanus,Vulcānus,うるかぬす,FTR,10+,10.9
+teravolt,TeraVolt,てらぼると,PST,5,5.0
+teravolt,TeraVolt,てらぼると,PRS,8+,8.9
+teravolt,TeraVolt,てらぼると,FTR,10+,10.8
+temptation,TEmPTaTiON,てんぷてーしょん,PST,5,5.0
+temptation,TEmPTaTiON,てんぷてーしょん,PRS,8,8.2
+temptation,TEmPTaTiON,てんぷてーしょん,FTR,10+,10.9
+stasis,Stasis,すていしす,PST,4,4.5
+stasis,Stasis,すていしす,PRS,7,7.0
+stasis,Stasis,すていしす,FTR,10+,10.8
+song_gtzuea,蜘蛛の糸,くものいと / Spider's Thread,PST,4,4.5
+song_gtzuea,蜘蛛の糸,くものいと / Spider's Thread,PRS,7+,7.8
+song_gtzuea,蜘蛛の糸,くものいと / Spider's Thread,FTR,10+,10.8
+ringed_genesis,Ringed Genesis,りんぐどじぇねしす,PST,5,5.5
+ringed_genesis,Ringed Genesis,りんぐどじぇねしす,PRS,8,8.4
+ringed_genesis,Ringed Genesis,りんぐどじぇねしす,FTR,10+,10.8
+resonance,烈華RESONANCE,れっかれぞなんす / REKKA RESONANCE,PST,5,5.0
+resonance,烈華RESONANCE,れっかれぞなんす / REKKA RESONANCE,PRS,8+,8.9
+resonance,烈華RESONANCE,れっかれぞなんす / REKKA RESONANCE,FTR,10+,10.7
+primitive_lights,PRIMITIVE LIGHTS,ぷりみてぃぶらいつ,PST,5,5.5
+primitive_lights,PRIMITIVE LIGHTS,ぷりみてぃぶらいつ,PRS,8+,8.8
+primitive_lights,PRIMITIVE LIGHTS,ぷりみてぃぶらいつ,FTR,10+,10.8
+ouroboros_twin_stroke_of_the_end,ouroboros -twin stroke of the end-,うろぼろすついんすとろーくおぶじえんど,PST,4,4.5
+ouroboros_twin_stroke_of_the_end,ouroboros -twin stroke of the end-,うろぼろすついんすとろーくおぶじえんど,PRS,7,7.5
+ouroboros_twin_stroke_of_the_end,ouroboros -twin stroke of the end-,うろぼろすついんすとろーくおぶじえんど,FTR,10+,10.7
+null_apophenia,NULL APOPHENIA,ぬるあぽふぇにあ,PST,4,4.5
+null_apophenia,NULL APOPHENIA,ぬるあぽふぇにあ,PRS,8+,8.8
+null_apophenia,NULL APOPHENIA,ぬるあぽふぇにあ,FTR,10+,10.7
+song_1fg22iz,業 -善なる神とこの世の悪について-,ごうぜんなるかみとこのよのあくについて / Misdeed -la bonté de Dieu et l'origine du mal-,PST,5,5.5
+song_1fg22iz,業 -善なる神とこの世の悪について-,ごうぜんなるかみとこのよのあくについて / Misdeed -la bonté de Dieu et l'origine du mal-,PRS,8,8.5
+song_1fg22iz,業 -善なる神とこの世の悪について-,ごうぜんなるかみとこのよのあくについて / Misdeed -la bonté de Dieu et l'origine du mal-,FTR,10+,10.9
+meta_mysteria,Meta-Mysteria,めたみすてりあ,PST,5,5.0
+meta_mysteria,Meta-Mysteria,めたみすてりあ,PRS,7+,7.8
+meta_mysteria,Meta-Mysteria,めたみすてりあ,FTR,10+,10.8
+romance,狂恋ROMANCE,きょうれんろまんす / KYOREN ROMANCE,PST,4,4.0
+romance,狂恋ROMANCE,きょうれんろまんす / KYOREN ROMANCE,PRS,7+,7.8
+romance,狂恋ROMANCE,きょうれんろまんす / KYOREN ROMANCE,FTR,10+,10.7
+genocider,GENOCIDER,じぇのさいだー,PST,4,4.5
+genocider,GENOCIDER,じぇのさいだー,PRS,8+,8.9
+genocider,GENOCIDER,じぇのさいだー,FTR,10+,10.8
+divine_light_of_myriad,光速神授説 - Divine Light of Myriad -,こうそくしんじゅせつでぃばいんらいとおぶみりあど / Divine Light of Myriad,PST,4,4.5
+divine_light_of_myriad,光速神授説 - Divine Light of Myriad -,こうそくしんじゅせつでぃばいんらいとおぶみりあど / Divine Light of Myriad,PRS,7+,7.8
+divine_light_of_myriad,光速神授説 - Divine Light of Myriad -,こうそくしんじゅせつでぃばいんらいとおぶみりあど / Divine Light of Myriad,FTR,10+,10.8
+dantalion,Dantalion,だんたりおん,PST,5,5.0
+dantalion,Dantalion,だんたりおん,PRS,8,8.2
+dantalion,Dantalion,だんたりおん,FTR,10+,10.8
+da_at_the_first_seeker_of_souls,DA'AT -The First Seeker of Souls-,だぁとざふぁーすとしーかーおぶそうるず,PST,5,5.5
+da_at_the_first_seeker_of_souls,DA'AT -The First Seeker of Souls-,だぁとざふぁーすとしーかーおぶそうるず,PRS,8,8.4
+da_at_the_first_seeker_of_souls,DA'AT -The First Seeker of Souls-,だぁとざふぁーすとしーかーおぶそうるず,FTR,10+,10.9
+cyaegha,Cyaegha,しあえが,PST,5,5.5
+cyaegha,Cyaegha,しあえが,PRS,8,8.4
+cyaegha,Cyaegha,しあえが,FTR,10+,10.7
+chaos,CHAOS,かおす,PST,5,5.5
+chaos,CHAOS,かおす,PRS,7,7.5
+chaos,CHAOS,かおす,FTR,10+,10.9
+buchigire_berserker,BUCHiGiRE Berserker,ぶちぎればーさーかー,PST,5,5.0
+buchigire_berserker,BUCHiGiRE Berserker,ぶちぎればーさーかー,PRS,8,8.6
+buchigire_berserker,BUCHiGiRE Berserker,ぶちぎればーさーかー,FTR,10+,10.8
+black_mind,Black MInD,ぶらっくまいんど,PST,5,5.0
+black_mind,Black MInD,ぶらっくまいんど,PRS,8,8.0
+black_mind,Black MInD,ぶらっくまいんど,FTR,10+,10.8
+and_revive_the_melody,And Revive The Melody,あんどりばいぶざめろでぃ,PST,5,5.5
+and_revive_the_melody,And Revive The Melody,あんどりばいぶざめろでぃ,PRS,8,8.5
+and_revive_the_melody,And Revive The Melody,あんどりばいぶざめろでぃ,FTR,10+,10.9
+amazing_mightyyyy,AMAZING MIGHTYYYY!!!!,あめいじんぐまいてぃぃいい,PST,4,4.5
+amazing_mightyyyy,AMAZING MIGHTYYYY!!!!,あめいじんぐまいてぃぃいい,PRS,7+,7.8
+amazing_mightyyyy,AMAZING MIGHTYYYY!!!!,あめいじんぐまいてぃぃいい,FTR,10+,10.7
+altergate,AlterGate,あるたーげーと,PST,5,5.5
+altergate,AlterGate,あるたーげーと,PRS,8+,8.7
+altergate,AlterGate,あるたーげーと,FTR,10+,10.7
+ii,͟͝͞Ⅱ́̕,つー / ii,PST,5,5.0
+ii,͟͝͞Ⅱ́̕,つー / ii,PRS,8+,8.9
+ii,͟͝͞Ⅱ́̕,つー / ii,FTR,10+,10.8
+song_80lswp,最高の悪夢,ゆあべすとないとめあ / Your Best Nightmare,PST,3,3.5
+song_80lswp,最高の悪夢,ゆあべすとないとめあ / Your Best Nightmare,PRS,6,6.5
+song_80lswp,最高の悪夢,ゆあべすとないとめあ / Your Best Nightmare,FTR,8+,8.9
+song_80lswp,最高の悪夢,ゆあべすとないとめあ / Your Best Nightmare,BYD,10,10.2
+trappola_bewitching,妖艶魔女 -trappola bewitching-,ようえんまじょとらっぽらびーうぃっちんぐ / trappola bewitching,PST,3,3.0
+trappola_bewitching,妖艶魔女 -trappola bewitching-,ようえんまじょとらっぽらびーうぃっちんぐ / trappola bewitching,PRS,6,6.0
+trappola_bewitching,妖艶魔女 -trappola bewitching-,ようえんまじょとらっぽらびーうぃっちんぐ / trappola bewitching,FTR,9+,9.9
+trappola_bewitching,妖艶魔女 -trappola bewitching-,ようえんまじょとらっぽらびーうぃっちんぐ / trappola bewitching,BYD,10,10.6
+small_cloud_sugar_candy,Small Cloud Sugar Candy,すもーるくらうどしゅがーきゃんでぃ,PST,3,3.0
+small_cloud_sugar_candy,Small Cloud Sugar Candy,すもーるくらうどしゅがーきゃんでぃ,PRS,6,6.5
+small_cloud_sugar_candy,Small Cloud Sugar Candy,すもーるくらうどしゅがーきゃんでぃ,FTR,9,9.3
+small_cloud_sugar_candy,Small Cloud Sugar Candy,すもーるくらうどしゅがーきゃんでぃ,BYD,10,10.3
+saint_or_sinner,Saint or Sinner,せいんとおあしんなー,PST,3,3.0
+saint_or_sinner,Saint or Sinner,せいんとおあしんなー,PRS,6,6.0
+saint_or_sinner,Saint or Sinner,せいんとおあしんなー,FTR,8+,8.8
+saint_or_sinner,Saint or Sinner,せいんとおあしんなー,BYD,10,10.4
+renegade,Renegade (sky_delta),れねげーど,PST,4,4.5
+renegade,Renegade (sky_delta),れねげーど,PRS,7+,7.8
+renegade,Renegade (sky_delta),れねげーど,FTR,9,9.6
+renegade,Renegade (sky_delta),れねげーど,BYD,10,10.2
+rays_of_remnant,Rays of Remnant,れいずおぶれむなんと,PST,4,4.5
+rays_of_remnant,Rays of Remnant,れいずおぶれむなんと,PRS,7,7.5
+rays_of_remnant,Rays of Remnant,れいずおぶれむなんと,FTR,9+,9.7
+rays_of_remnant,Rays of Remnant,れいずおぶれむなんと,BYD,10,10.4
+quon,Quon (DJ Noriken),くおん,PST,2,2.5
+quon,Quon (DJ Noriken),くおん,PRS,6,6.0
+quon,Quon (DJ Noriken),くおん,FTR,8+,8.7
+quon,Quon (DJ Noriken),くおん,BYD,10,10.2
+purple_verse,Purple Verse,ぱーぷるばーす,PST,4,4.0
+purple_verse,Purple Verse,ぱーぷるばーす,PRS,7,7.5
+purple_verse,Purple Verse,ぱーぷるばーす,FTR,9,9.6
+purple_verse,Purple Verse,ぱーぷるばーす,BYD,10,10.6
+party_vinyl,Party Vinyl,ぱーてぃゔぁいなる,PST,4,4.0
+party_vinyl,Party Vinyl,ぱーてぃゔぁいなる,PRS,7+,7.8
+party_vinyl,Party Vinyl,ぱーてぃゔぁいなる,FTR,9,9.4
+party_vinyl,Party Vinyl,ぱーてぃゔぁいなる,BYD,10,10.3
+omakeno_stroke,OMAKENO Stroke,おまけのすとろーく,PST,3,3.0
+omakeno_stroke,OMAKENO Stroke,おまけのすとろーく,PRS,6,6.5
+omakeno_stroke,OMAKENO Stroke,おまけのすとろーく,FTR,9,9.5
+omakeno_stroke,OMAKENO Stroke,おまけのすとろーく,BYD,10,10.3
+libertas,Libertas,りべるたす,PST,3,3.5
+libertas,Libertas,りべるたす,PRS,5,5.5
+libertas,Libertas,りべるたす,FTR,9,9.2
+libertas,Libertas,りべるたす,BYD,10,10.5
+lastendconductor,lastendconductor,らすとえんどこんだくたー,PST,3,3.5
+lastendconductor,lastendconductor,らすとえんどこんだくたー,PRS,7,7.5
+lastendconductor,lastendconductor,らすとえんどこんだくたー,FTR,9,9.4
+lastendconductor,lastendconductor,らすとえんどこんだくたー,BYD,10,10.2
+la_qryma_of_the_wasteland,La'qryma of the Wasteland,らくりまおぶじうぇいすとらんど,PST,3,3.5
+la_qryma_of_the_wasteland,La'qryma of the Wasteland,らくりまおぶじうぇいすとらんど,PRS,6,6.5
+la_qryma_of_the_wasteland,La'qryma of the Wasteland,らくりまおぶじうぇいすとらんど,FTR,9,9.1
+la_qryma_of_the_wasteland,La'qryma of the Wasteland,らくりまおぶじうぇいすとらんど,BYD,10,10.0
+impact,IMPACT,いんぱくと,PST,3,3.5
+impact,IMPACT,いんぱくと,PRS,7+,7.8
+impact,IMPACT,いんぱくと,FTR,9,9.6
+impact,IMPACT,いんぱくと,BYD,10,10.4
+energy_synergy_matrix,ENERGY SYNERGY MATRIX,えなじーしなじーまとりくす,PST,3,3.5
+energy_synergy_matrix,ENERGY SYNERGY MATRIX,えなじーしなじーまとりくす,PRS,7,7.0
+energy_synergy_matrix,ENERGY SYNERGY MATRIX,えなじーしなじーまとりくす,FTR,9,9.6
+energy_synergy_matrix,ENERGY SYNERGY MATRIX,えなじーしなじーまとりくす,BYD,10,10.3
+be_there,Be There,びーぜあ,PST,4,4.0
+be_there,Be There,びーぜあ,PRS,7,7.5
+be_there,Be There,びーぜあ,FTR,9,9.4
+be_there,Be There,びーぜあ,BYD,10,10.5
+altale,Altale,あるてーる,PST,2,2.5
+altale,Altale,あるてーる,PRS,5,5.5
+altale,Altale,あるてーる,FTR,9+,9.8
+altale,Altale,あるてーる,BYD,10,10.0
+z_le,ΛZΛLEΛ,あざれあ / azalea,PST,4,4.0
+z_le,ΛZΛLEΛ,あざれあ / azalea,PRS,7,7.0
+z_le,ΛZΛLEΛ,あざれあ / azalea,FTR,9,9.4
+z_le,ΛZΛLEΛ,あざれあ / azalea,ETR,10,10.0
+zephyrlasting,zephyrlasting,ぜふぁーらーすてぃんぐ,PST,3,3.5
+zephyrlasting,zephyrlasting,ぜふぁーらーすてぃんぐ,PRS,7,7.5
+zephyrlasting,zephyrlasting,ぜふぁーらーすてぃんぐ,FTR,9,9.5
+zephyrlasting,zephyrlasting,ぜふぁーらーすてぃんぐ,ETR,10,10.3
+xxium_and_purple_haze,Xxium and Purple haze,あんどぱーぷるへいず,PST,2,2.5
+xxium_and_purple_haze,Xxium and Purple haze,あんどぱーぷるへいず,PRS,7+,7.8
+xxium_and_purple_haze,Xxium and Purple haze,あんどぱーぷるへいず,FTR,9+,9.9
+xxium_and_purple_haze,Xxium and Purple haze,あんどぱーぷるへいず,ETR,10,10.5
+song_169eyxf,黄昏の協奏曲,たそがれのきょうそうきょく / Twilight Concerto,PST,4,4.5
+song_169eyxf,黄昏の協奏曲,たそがれのきょうそうきょく / Twilight Concerto,PRS,7+,7.8
+song_169eyxf,黄昏の協奏曲,たそがれのきょうそうきょく / Twilight Concerto,FTR,9,9.5
+song_169eyxf,黄昏の協奏曲,たそがれのきょうそうきょく / Twilight Concerto,ETR,10,10.5
+third_sun,Third Sun,さーどさん,PST,3,3.5
+third_sun,Third Sun,さーどさん,PRS,7,7.0
+third_sun,Third Sun,さーどさん,FTR,9,9.4
+third_sun,Third Sun,さーどさん,ETR,10,10.0
+song_1xnvruw,［筏］は云う。幾ら漂流すれど不撓の心さえ有れば軈て行到ると。,いかだはいういくらひょうりゅうすれどふとうのこころさえあればやがてゆきいたると / The 'Raft' taught me: your heart will always find a way.,PST,4,4.5
+song_1xnvruw,［筏］は云う。幾ら漂流すれど不撓の心さえ有れば軈て行到ると。,いかだはいういくらひょうりゅうすれどふとうのこころさえあればやがてゆきいたると / The 'Raft' taught me: your heart will always find a way.,PRS,7,7.5
+song_1xnvruw,［筏］は云う。幾ら漂流すれど不撓の心さえ有れば軈て行到ると。,いかだはいういくらひょうりゅうすれどふとうのこころさえあればやがてゆきいたると / The 'Raft' taught me: your heart will always find a way.,FTR,9,9.5
+song_1xnvruw,［筏］は云う。幾ら漂流すれど不撓の心さえ有れば軈て行到ると。,いかだはいういくらひょうりゅうすれどふとうのこころさえあればやがてゆきいたると / The 'Raft' taught me: your heart will always find a way.,ETR,10,10.4
+song_1fz4hkn,テレパシ,Telepathy,PST,4,4.5
+song_1fz4hkn,テレパシ,Telepathy,PRS,7+,7.8
+song_1fz4hkn,テレパシ,Telepathy,FTR,9,9.6
+song_1fz4hkn,テレパシ,Telepathy,ETR,10,10.4
+synthesis,Synthesis.,しんせしす,PST,4,4.0
+synthesis,Synthesis.,しんせしす,PRS,8,8.2
+synthesis,Synthesis.,しんせしす,FTR,9+,9.7
+synthesis,Synthesis.,しんせしす,ETR,10,10.5
+song_1w9pm50,ザラメノキワミ,Sucromania,PST,3,3.0
+song_1w9pm50,ザラメノキワミ,Sucromania,PRS,6,6.5
+song_1w9pm50,ザラメノキワミ,Sucromania,FTR,9,9.1
+song_1w9pm50,ザラメノキワミ,Sucromania,ETR,10,10.1
+song_1f4so7w,羽化する亜球体,うかするあきゅうたい / Subsphere in Eclosion,PST,5,5.0
+song_1f4so7w,羽化する亜球体,うかするあきゅうたい / Subsphere in Eclosion,PRS,8,8.1
+song_1f4so7w,羽化する亜球体,うかするあきゅうたい / Subsphere in Eclosion,FTR,9,9.6
+song_1f4so7w,羽化する亜球体,うかするあきゅうたい / Subsphere in Eclosion,ETR,10,10.6
+straight_into_the_lights,Straight into the lights,すとれーといんとぅざらいつ,PST,4,4.0
+straight_into_the_lights,Straight into the lights,すとれーといんとぅざらいつ,PRS,7,7.5
+straight_into_the_lights,Straight into the lights,すとれーといんとぅざらいつ,FTR,9,9.5
+straight_into_the_lights,Straight into the lights,すとれーといんとぅざらいつ,ETR,10,10.5
+riot_in_the_system,Riot in the System,らいおっといんざしすてむ,PST,4,4.5
+riot_in_the_system,Riot in the System,らいおっといんざしすてむ,PRS,7,7.5
+riot_in_the_system,Riot in the System,らいおっといんざしすてむ,FTR,9,9.5
+riot_in_the_system,Riot in the System,らいおっといんざしすてむ,ETR,10,10.1
+rain_of_conflict_in_a_radiant_abyss,Rain of Conflict in a Radiant Abyss,れいんおぶこんふりくといんあれでぃあんとあびす,PST,5,5.0
+rain_of_conflict_in_a_radiant_abyss,Rain of Conflict in a Radiant Abyss,れいんおぶこんふりくといんあれでぃあんとあびす,PRS,7+,7.8
+rain_of_conflict_in_a_radiant_abyss,Rain of Conflict in a Radiant Abyss,れいんおぶこんふりくといんあれでぃあんとあびす,FTR,9,9.5
+rain_of_conflict_in_a_radiant_abyss,Rain of Conflict in a Radiant Abyss,れいんおぶこんふりくといんあれでぃあんとあびす,ETR,10,10.5
+paranoid_arc,Paranoid Arc,ぱらのいどあーく,PST,4,4.5
+paranoid_arc,Paranoid Arc,ぱらのいどあーく,PRS,7+,7.8
+paranoid_arc,Paranoid Arc,ぱらのいどあーく,FTR,9,9.6
+paranoid_arc,Paranoid Arc,ぱらのいどあーく,ETR,10,10.5
+song_h0m2p,オーバーライド,Override,PST,4,4.0
+song_h0m2p,オーバーライド,Override,PRS,7,7.5
+song_h0m2p,オーバーライド,Override,FTR,9,9.5
+song_h0m2p,オーバーライド,Override,ETR,10,10.2
+oblivion,OBLIVION,おぶりびおん,PST,4,4.0
+oblivion,OBLIVION,おぶりびおん,PRS,7,7.0
+oblivion,OBLIVION,おぶりびおん,FTR,9,9.5
+oblivion,OBLIVION,おぶりびおん,ETR,10,10.1
+no_way_back,No Way Back,のーうぇいばっく,PST,4,4.5
+no_way_back,No Way Back,のーうぇいばっく,PRS,7,7.5
+no_way_back,No Way Back,のーうぇいばっく,FTR,8+,8.9
+no_way_back,No Way Back,のーうぇいばっく,ETR,10,10.4
+my_life_is_mine_alone,My life is mine alone!,まいらいふいずまいんあろーん,PST,2,2.5
+my_life_is_mine_alone,My life is mine alone!,まいらいふいずまいんあろーん,PRS,5,5.5
+my_life_is_mine_alone,My life is mine alone!,まいらいふいずまいんあろーん,FTR,8+,8.8
+my_life_is_mine_alone,My life is mine alone!,まいらいふいずまいんあろーん,ETR,10,10.1
+song_1gsxsr9,メルティーラプソディー,Melty Rhapsody,PST,3,3.5
+song_1gsxsr9,メルティーラプソディー,Melty Rhapsody,PRS,7,7.5
+song_1gsxsr9,メルティーラプソディー,Melty Rhapsody,FTR,9,9.6
+song_1gsxsr9,メルティーラプソディー,Melty Rhapsody,ETR,10,10.4
+megalovania,MEGALOVANIA,めがろばにあ,PST,4,4.5
+megalovania,MEGALOVANIA,めがろばにあ,PRS,7,7.5
+megalovania,MEGALOVANIA,めがろばにあ,FTR,9,9.5
+megalovania,MEGALOVANIA,めがろばにあ,ETR,10,10.5
+song_tgow7r,愛して愛して愛して,"あいしてあいしてあいして / Love me, Love me, Love me",PST,3,3.5
+song_tgow7r,愛して愛して愛して,"あいしてあいしてあいして / Love me, Love me, Love me",PRS,6,6.5
+song_tgow7r,愛して愛して愛して,"あいしてあいしてあいして / Love me, Love me, Love me",FTR,8+,8.7
+song_tgow7r,愛して愛して愛して,"あいしてあいしてあいして / Love me, Love me, Love me",ETR,10,10.5
+infinite_dimension,INFINITE DIMENSION,いんふぃにっとでぃめんしょん,PST,2,2.5
+infinite_dimension,INFINITE DIMENSION,いんふぃにっとでぃめんしょん,PRS,6,6.0
+infinite_dimension,INFINITE DIMENSION,いんふぃにっとでぃめんしょん,FTR,8,8.6
+infinite_dimension,INFINITE DIMENSION,いんふぃにっとでぃめんしょん,ETR,10,10.1
+incarnator00,INCARNATOR₀₀,いんかーねーたーおりじん / incarnator origin,PST,3,3.5
+incarnator00,INCARNATOR₀₀,いんかーねーたーおりじん / incarnator origin,PRS,6,6.5
+incarnator00,INCARNATOR₀₀,いんかーねーたーおりじん / incarnator origin,FTR,8+,8.9
+incarnator00,INCARNATOR₀₀,いんかーねーたーおりじん / incarnator origin,ETR,10,10.4
+goodrage,GOODRAGE,ぐっどれいじ,PST,4,4.5
+goodrage,GOODRAGE,ぐっどれいじ,PRS,7+,7.8
+goodrage,GOODRAGE,ぐっどれいじ,FTR,9,9.3
+goodrage,GOODRAGE,ぐっどれいじ,ETR,10,10.2
+song_4b30wf,神っぽいな,かみっぽいな / God-ish,PST,3,3.5
+song_4b30wf,神っぽいな,かみっぽいな / God-ish,PRS,7,7.0
+song_4b30wf,神っぽいな,かみっぽいな / God-ish,FTR,9,9.3
+song_4b30wf,神っぽいな,かみっぽいな / God-ish,ETR,10,10.0
+song_f05b3b,幻想のサテライト,げんそうのさてらいと / Gensou no Satellite,PST,2,2.5
+song_f05b3b,幻想のサテライト,げんそうのさてらいと / Gensou no Satellite,PRS,6,6.5
+song_f05b3b,幻想のサテライト,げんそうのさてらいと / Gensou no Satellite,FTR,8+,8.7
+song_f05b3b,幻想のサテライト,げんそうのさてらいと / Gensou no Satellite,ETR,10,10.1
+eternity_break,Eternity Break,えたにてぃぶれいく,PST,3,3.5
+eternity_break,Eternity Break,えたにてぃぶれいく,PRS,7,7.5
+eternity_break,Eternity Break,えたにてぃぶれいく,FTR,9,9.6
+eternity_break,Eternity Break,えたにてぃぶれいく,ETR,10,10.4
+dual_doom_deathmatch,Dual Doom Deathmatch,でゅあるどぅーむですまっち,PST,3,3.5
+dual_doom_deathmatch,Dual Doom Deathmatch,でゅあるどぅーむですまっち,PRS,6,6.5
+dual_doom_deathmatch,Dual Doom Deathmatch,でゅあるどぅーむですまっち,FTR,8+,8.9
+dual_doom_deathmatch,Dual Doom Deathmatch,でゅあるどぅーむですまっち,ETR,10,10.3
+dual_dependency,Dual Dependency,でゅあるでぃぺんでんしー,PST,4,4.5
+dual_dependency,Dual Dependency,でゅあるでぃぺんでんしー,PRS,7+,7.8
+dual_dependency,Dual Dependency,でゅあるでぃぺんでんしー,FTR,9,9.5
+dual_dependency,Dual Dependency,でゅあるでぃぺんでんしー,ETR,10,10.4
+don_t_die,Don't Die,どんとだい,PST,3,3.5
+don_t_die,Don't Die,どんとだい,PRS,7,7.0
+don_t_die,Don't Die,どんとだい,FTR,9,9.4
+don_t_die,Don't Die,どんとだい,ETR,10,10.1
+dies_irae,Dies irae,でぃえすいれ,PST,4,4.5
+dies_irae,Dies irae,でぃえすいれ,PRS,7,7.5
+dies_irae,Dies irae,でぃえすいれ,FTR,9,9.5
+dies_irae,Dies irae,でぃえすいれ,ETR,10,10.6
+cryogenic,Cryogenic,くらいおじぇにっく,PST,5,5.0
+cryogenic,Cryogenic,くらいおじぇにっく,PRS,7,7.5
+cryogenic,Cryogenic,くらいおじぇにっく,FTR,9,9.2
+cryogenic,Cryogenic,くらいおじぇにっく,ETR,10,10.1
+chaosblast,CHAOSBLAST,かおすぶらすと,PST,4,4.5
+chaosblast,CHAOSBLAST,かおすぶらすと,PRS,7+,7.8
+chaosblast,CHAOSBLAST,かおすぶらすと,FTR,9,9.6
+chaosblast,CHAOSBLAST,かおすぶらすと,ETR,10,10.5
+c_s_q_n,c.s.q.n.,しーえすきゅーえぬ,PST,4,4.0
+c_s_q_n,c.s.q.n.,しーえすきゅーえぬ,PRS,7,7.5
+c_s_q_n,c.s.q.n.,しーえすきゅーえぬ,FTR,9,9.6
+c_s_q_n,c.s.q.n.,しーえすきゅーえぬ,ETR,10,10.3
+break_break_break,BREaK! BREaK! BREaK!,ぶれいくぶれいくぶれいく,PST,3,3.5
+break_break_break,BREaK! BREaK! BREaK!,ぶれいくぶれいくぶれいく,PRS,6,6.5
+break_break_break,BREaK! BREaK! BREaK!,ぶれいくぶれいくぶれいく,FTR,8+,8.8
+break_break_break,BREaK! BREaK! BREaK!,ぶれいくぶれいくぶれいく,ETR,10,10.3
+blythe,BlythE,ぶらいす,PST,3,3.0
+blythe,BlythE,ぶらいす,PRS,7,7.5
+blythe,BlythE,ぶらいす,FTR,9,9.4
+blythe,BlythE,ぶらいす,ETR,10,10.5
+blazing_air,BlazinG AIR,ぶれいじんぐえあー,PST,3,3.5
+blazing_air,BlazinG AIR,ぶれいじんぐえあー,PRS,6,6.5
+blazing_air,BlazinG AIR,ぶれいじんぐえあー,FTR,8+,8.9
+blazing_air,BlazinG AIR,ぶれいじんぐえあー,ETR,10,10.1
+song_6kvvob,アズゴア,ASGORE,PST,4,4.5
+song_6kvvob,アズゴア,ASGORE,PRS,7,7.5
+song_6kvvob,アズゴア,ASGORE,FTR,8+,8.8
+song_6kvvob,アズゴア,ASGORE,ETR,10,10.2
+8_em,8-EM,えいてぃーえむ,PST,4,4.5
+8_em,8-EM,えいてぃーえむ,PRS,7+,7.8
+8_em,8-EM,えいてぃーえむ,FTR,9,9.5
+8_em,8-EM,えいてぃーえむ,ETR,10,10.3
+10pt8ion,10pt8ion,てんぷてーしょん / temptation,PST,4,4.0
+10pt8ion,10pt8ion,てんぷてーしょん / temptation,PRS,7+,7.8
+10pt8ion,10pt8ion,てんぷてーしょん / temptation,FTR,9+,9.8
+10pt8ion,10pt8ion,てんぷてーしょん / temptation,ETR,10,10.5
+uar_ina,γuarδina,がーでぃな / guardina,PST,4,4.0
+uar_ina,γuarδina,がーでぃな / guardina,PRS,8,8.0
+uar_ina,γuarδina,がーでぃな / guardina,FTR,10,10.4
+terl_us,αterlβus,あーてるばす / aterlbus,PST,4,4.0
+terl_us,αterlβus,あーてるばす / aterlbus,PRS,7,7.5
+terl_us,αterlβus,あーてるばす / aterlbus,FTR,10,10.2
+xtreme,XTREME,えくすとりーむ,PST,4,4.5
+xtreme,XTREME,えくすとりーむ,PRS,7+,7.8
+xtreme,XTREME,えくすとりーむ,FTR,10,10.5
+xanatos,Xanatos,ざなとす,PST,4,4.0
+xanatos,Xanatos,ざなとす,PRS,7,7.5
+xanatos,Xanatos,ざなとす,FTR,10,10.0
+wish_upon_a_snow,Wish Upon a Snow,うぃっしゅあぽんあすのー,PST,4,4.5
+wish_upon_a_snow,Wish Upon a Snow,うぃっしゅあぽんあすのー,PRS,7,7.5
+wish_upon_a_snow,Wish Upon a Snow,うぃっしゅあぽんあすのー,FTR,10,10.5
+viyella_s_tears,Viyella's Tears,ゔぃえらずてぃあーず,PST,4,4.0
+viyella_s_tears,Viyella's Tears,ゔぃえらずてぃあーず,PRS,7+,7.8
+viyella_s_tears,Viyella's Tears,ゔぃえらずてぃあーず,FTR,10,10.3
+valhalla_0,Valhalla:0,ばるはらぜろ,PST,4,4.5
+valhalla_0,Valhalla:0,ばるはらぜろ,PRS,7,7.5
+valhalla_0,Valhalla:0,ばるはらぜろ,FTR,10,10.2
+unknown_levels,UNKNOWN LEVELS,あんのうんれべるす,PST,4,4.0
+unknown_levels,UNKNOWN LEVELS,あんのうんれべるす,PRS,8,8.1
+unknown_levels,UNKNOWN LEVELS,あんのうんれべるす,FTR,10,10.6
+ultradiaxon_n3,ultradiaxon-N3,うるとらでぃあくそんえぬすりー,PST,4,4.5
+ultradiaxon_n3,ultradiaxon-N3,うるとらでぃあくそんえぬすりー,PRS,8,8.5
+ultradiaxon_n3,ultradiaxon-N3,うるとらでぃあくそんえぬすりー,FTR,10,10.3
+trrricksters,Trrricksters!!,とりっくすたーず,PST,4,4.5
+trrricksters,Trrricksters!!,とりっくすたーず,PRS,7,7.5
+trrricksters,Trrricksters!!,とりっくすたーず,FTR,10,10.1
+trpno,TRPNO,てぃーあーるぴーえぬおー,PST,4,4.5
+trpno,TRPNO,てぃーあーるぴーえぬおー,PRS,7+,7.8
+trpno,TRPNO,てぃーあーるぴーえぬおー,FTR,10,10.0
+song_1y6w6xf,アリス・リデルに捧ぐ,ありすりでるにささぐ / To: Alice Liddell,PST,4,4.0
+song_1y6w6xf,アリス・リデルに捧ぐ,ありすりでるにささぐ / To: Alice Liddell,PRS,7,7.5
+song_1y6w6xf,アリス・リデルに捧ぐ,ありすりでるにささぐ / To: Alice Liddell,FTR,10,10.3
+to_the_milky_way,To the Milky Way,とぅーざみるきーうぇい,PST,5,5.0
+to_the_milky_way,To the Milky Way,とぅーざみるきーうぇい,PRS,8+,8.9
+to_the_milky_way,To the Milky Way,とぅーざみるきーうぇい,FTR,10,10.4
+tiferet,Tiferet,てぃふぁれと,PST,4,4.5
+tiferet,Tiferet,てぃふぁれと,PRS,7+,7.8
+tiferet,Tiferet,てぃふぁれと,FTR,10,10.3
+super_ambulance,SUPER AMBULANCE,すーぱーあんびゅらんす,PST,4,4.5
+super_ambulance,SUPER AMBULANCE,すーぱーあんびゅらんす,PRS,7,7.5
+super_ambulance,SUPER AMBULANCE,すーぱーあんびゅらんす,FTR,10,10.3
+spirit_of_the_dauntless,Spirit of the Dauntless,すぴりっとおぶざどーんとれす,PST,4,4.5
+spirit_of_the_dauntless,Spirit of the Dauntless,すぴりっとおぶざどーんとれす,PRS,7+,7.8
+spirit_of_the_dauntless,Spirit of the Dauntless,すぴりっとおぶざどーんとれす,FTR,10,10.5
+sheriruth_laur_remix,Sheriruth (Laur Remix),しぇりだーらうるりみっくす,PST,4,4.0
+sheriruth_laur_remix,Sheriruth (Laur Remix),しぇりだーらうるりみっくす,PRS,7+,7.8
+sheriruth_laur_remix,Sheriruth (Laur Remix),しぇりだーらうるりみっくす,FTR,10,10.5
+sheriruth,Sheriruth,しぇりだー,PST,5,5.5
+sheriruth,Sheriruth,しぇりだー,PRS,7,7.5
+sheriruth,Sheriruth,しぇりだー,FTR,10,10.0
+seclusion,Seclusion,せくりゅーじょん,PST,4,4.0
+seclusion,Seclusion,せくりゅーじょん,PRS,7,7.5
+seclusion,Seclusion,せくりゅーじょん,FTR,10,10.6
+scarlet_lance,Scarlet Lance,すかーれっとらんす,PST,4,4.0
+scarlet_lance,Scarlet Lance,すかーれっとらんす,PRS,7,7.0
+scarlet_lance,Scarlet Lance,すかーれっとらんす,FTR,10,10.0
+rost_page_gene,ROST PAGE GENE,ろすとぺーじじーん,PST,5,5.0
+rost_page_gene,ROST PAGE GENE,ろすとぺーじじーん,PRS,8,8.2
+rost_page_gene,ROST PAGE GENE,ろすとぺーじじーん,FTR,10,10.3
+rise_of_the_world,Rise of the World,らいずおぶざわーるど,PST,4,4.5
+rise_of_the_world,Rise of the World,らいずおぶざわーるど,PRS,8,8.1
+rise_of_the_world,Rise of the World,らいずおぶざわーるど,FTR,10,10.5
+redolent_shape,Redolent Shape,れどれんとしぇいぷ,PST,4,4.5
+redolent_shape,Redolent Shape,れどれんとしぇいぷ,PRS,7,7.5
+redolent_shape,Redolent Shape,れどれんとしぇいぷ,FTR,10,10.2
+qovat,Qovat,こばっと,PST,4,4.5
+qovat,Qovat,こばっと,PRS,8,8.2
+qovat,Qovat,こばっと,FTR,10,10.4
+pupa,PUPA,ぴゅーぱ,PST,4,4.0
+pupa,PUPA,ぴゅーぱ,PRS,7+,7.8
+pupa,PUPA,ぴゅーぱ,FTR,10,10.4
+song_qmah0,プラシイボ♥バトラー,Placebo♥Battler,PST,5,5.5
+song_qmah0,プラシイボ♥バトラー,Placebo♥Battler,PRS,8,8.3
+song_qmah0,プラシイボ♥バトラー,Placebo♥Battler,FTR,10,10.4
+overwhelm,Overwhelm,おーばーうぇるむ,PST,5,5.0
+overwhelm,Overwhelm,おーばーうぇるむ,PRS,8,8.5
+overwhelm,Overwhelm,おーばーうぇるむ,FTR,10,10.6
+oshama_scramble,Oshama Scramble!,おしゃますくらんぶる,PST,3,3.5
+oshama_scramble,Oshama Scramble!,おしゃますくらんぶる,PRS,6,6.5
+oshama_scramble,Oshama Scramble!,おしゃますくらんぶる,FTR,10,10.0
+nirv_luce,Nirv lucE,にるゔるーちぇ,PST,2,2.5
+nirv_luce,Nirv lucE,にるゔるーちぇ,PRS,7,7.0
+nirv_luce,Nirv lucE,にるゔるーちぇ,FTR,10,10.2
+neo_wings,NEO WINGS,ねおうぃんぐす,PST,4,4.0
+neo_wings,NEO WINGS,ねおうぃんぐす,PRS,7,7.5
+neo_wings,NEO WINGS,ねおうぃんぐす,FTR,10,10.2
+mvurbd,MVURBD,むーぶゆあぼでぃ,PST,4,4.5
+mvurbd,MVURBD,むーぶゆあぼでぃ,PRS,7+,7.8
+mvurbd,MVURBD,むーぶゆあぼでぃ,FTR,10,10.6
+mirinae,MIRINAE,みりね,PST,4,4.5
+mirinae,MIRINAE,みりね,PRS,8,8.3
+mirinae,MIRINAE,みりね,FTR,10,10.4
+metallic_punisher,Metallic Punisher,めたりっくぱにっしゃー,PST,3,3.0
+metallic_punisher,Metallic Punisher,めたりっくぱにっしゃー,PRS,7,7.0
+metallic_punisher,Metallic Punisher,めたりっくぱにっしゃー,FTR,10,10.3
+medusa,Medusa,めでゅーさ,PST,4,4.5
+medusa,Medusa,めでゅーさ,PRS,7,7.0
+medusa,Medusa,めでゅーさ,FTR,10,10.1
+masquerade_legion,Masquerade Legion,ますかれーどれぎおん,PST,3,3.5
+masquerade_legion,Masquerade Legion,ますかれーどれぎおん,PRS,6,6.5
+masquerade_legion,Masquerade Legion,ますかれーどれぎおん,FTR,10,10.0
+manic_jeer,Manic Jeer,まにっくじあー,PST,4,4.0
+manic_jeer,Manic Jeer,まにっくじあー,PRS,7+,7.8
+manic_jeer,Manic Jeer,まにっくじあー,FTR,10,10.6
+malicious_mischance,Malicious Mischance,まりしゃすみすちゃんす,PST,4,4.0
+malicious_mischance,Malicious Mischance,まりしゃすみすちゃんす,PRS,7+,7.8
+malicious_mischance,Malicious Mischance,まりしゃすみすちゃんす,FTR,10,10.2
+magnolia,Magnolia,まぐのりあ,PST,4,4.5
+magnolia,Magnolia,まぐのりあ,PRS,7+,7.8
+magnolia,Magnolia,まぐのりあ,FTR,10,10.2
+loschen,Löschen,れっしぇん / loschen,PST,3,3.5
+loschen,Löschen,れっしぇん / loschen,PRS,7,7.0
+loschen,Löschen,れっしぇん / loschen,FTR,10,10.2
+lucid_traveler,Lucid Traveler,るーしっどとらべらー,PST,4,4.5
+lucid_traveler,Lucid Traveler,るーしっどとらべらー,PRS,8+,8.9
+lucid_traveler,Lucid Traveler,るーしっどとらべらー,FTR,10,10.5
+logos,Logos,ろごす,PST,4,4.0
+logos,Logos,ろごす,PRS,7+,7.8
+logos,Logos,ろごす,FTR,10,10.2
+live_fast_die_young,Live Fast Die Young,りぶふぁすとだいやんぐ,PST,4,4.5
+live_fast_die_young,Live Fast Die Young,りぶふぁすとだいやんぐ,PRS,8,8.5
+live_fast_die_young,Live Fast Die Young,りぶふぁすとだいやんぐ,FTR,10,10.6
+lightning_screw,Lightning Screw,らいとにんぐすくりゅー,PST,4,4.5
+lightning_screw,Lightning Screw,らいとにんぐすくりゅー,PRS,7+,7.8
+lightning_screw,Lightning Screw,らいとにんぐすくりゅー,FTR,10,10.5
+liar,Liar,らいあー,PST,4,4.5
+liar,Liar,らいあー,PRS,7+,7.8
+liar,Liar,らいあー,FTR,10,10.0
+lethal_voltage,Lethal Voltage,りーさるぼるてーじ,PST,4,4.5
+lethal_voltage,Lethal Voltage,りーさるぼるてーじ,PRS,7+,7.8
+lethal_voltage,Lethal Voltage,りーさるぼるてーじ,FTR,10,10.4
+last_celebration,Last Celebration,らすとせれぶれーしょん,PST,3,3.5
+last_celebration,Last Celebration,らすとせれぶれーしょん,PRS,6,6.5
+last_celebration,Last Celebration,らすとせれぶれーしょん,FTR,10,10.4
+kissing_lucifer,Kissing Lucifer,きっしんぐるしふぁー,PST,4,4.5
+kissing_lucifer,Kissing Lucifer,きっしんぐるしふぁー,PRS,7+,7.8
+kissing_lucifer,Kissing Lucifer,きっしんぐるしふぁー,FTR,10,10.4
+song_1qyirc0,患部で止まってすぐ溶ける　〜 狂気の優曇華院,かんぶでとまってすぐとけるきょうきのうどんげいん / Kanbu de Tomatte Sugu Tokeru,PST,4,4.0
+song_1qyirc0,患部で止まってすぐ溶ける　〜 狂気の優曇華院,かんぶでとまってすぐとけるきょうきのうどんげいん / Kanbu de Tomatte Sugu Tokeru,PRS,7,7.5
+song_1qyirc0,患部で止まってすぐ溶ける　〜 狂気の優曇華院,かんぶでとまってすぐとけるきょうきのうどんげいん / Kanbu de Tomatte Sugu Tokeru,FTR,10,10.1
+judgement,Judgement,じゃっじめんと,PST,5,5.5
+judgement,Judgement,じゃっじめんと,PRS,8,8.6
+judgement,Judgement,じゃっじめんと,FTR,10,10.5
+izana,IZANA,いざな,PST,5,5.0
+izana,IZANA,いざな,PRS,8,8.3
+izana,IZANA,いざな,FTR,10,10.3
+internet_yamero,INTERNET YAMERO,いんたーねっとやめろ,PST,4,4.5
+internet_yamero,INTERNET YAMERO,いんたーねっとやめろ,PRS,7+,7.8
+internet_yamero,INTERNET YAMERO,いんたーねっとやめろ,FTR,10,10.0
+song_1um2kor,怒槌,いかずち / Ikazuchi,PST,3,3.5
+song_1um2kor,怒槌,いかずち / Ikazuchi,PRS,7,7.5
+song_1um2kor,怒槌,いかずち / Ikazuchi,FTR,10,10.3
+hivemind,HIVEMIND,はいぶまいんど,PST,4,4.0
+hivemind,HIVEMIND,はいぶまいんど,PRS,8,8.6
+hivemind,HIVEMIND,はいぶまいんど,FTR,10,10.0
+nayuta_2017_ver,緋色月下、狂咲ノ絶 (nayuta 2017 ver.),"ひいろげっかきょうしょうのぜつ / Hiiro Gekka, Kyoushou no Zetsu (nayuta 2017 ver.)",PST,3,3.5
+nayuta_2017_ver,緋色月下、狂咲ノ絶 (nayuta 2017 ver.),"ひいろげっかきょうしょうのぜつ / Hiiro Gekka, Kyoushou no Zetsu (nayuta 2017 ver.)",PRS,6,6.5
+nayuta_2017_ver,緋色月下、狂咲ノ絶 (nayuta 2017 ver.),"ひいろげっかきょうしょうのぜつ / Hiiro Gekka, Kyoushou no Zetsu (nayuta 2017 ver.)",FTR,10,10.3
+halcyon,Halcyon,はるしおん,PST,5,5.5
+halcyon,Halcyon,はるしおん,PRS,8,8.2
+halcyon,Halcyon,はるしおん,FTR,10,10.5
+grandspell,Grandspell,ぐらんどすぺる,PST,4,4.5
+grandspell,Grandspell,ぐらんどすぺる,PRS,8,8.4
+grandspell,Grandspell,ぐらんどすぺる,FTR,10,10.2
+good_bye_merry_go_round,"Good bye, Merry-Go-Round.",ぐっどばいめりーごーらんど,PST,4,4.5
+good_bye_merry_go_round,"Good bye, Merry-Go-Round.",ぐっどばいめりーごーらんど,PRS,7,7.5
+good_bye_merry_go_round,"Good bye, Merry-Go-Round.",ぐっどばいめりーごーらんど,FTR,10,10.6
+glory_road,GLORY：ROAD,ぐろーりーろーど,PST,4,4.5
+glory_road,GLORY：ROAD,ぐろーりーろーど,PRS,7,7.0
+glory_road,GLORY：ROAD,ぐろーりーろーど,FTR,10,10.5
+gimme_da_blood,GIMME DA BLOOD,ぎみだぶらっど,PST,3,3.5
+gimme_da_blood,GIMME DA BLOOD,ぎみだぶらっど,PRS,7,7.5
+gimme_da_blood,GIMME DA BLOOD,ぎみだぶらっど,FTR,10,10.5
+garakuta_doll_play,Garakuta Doll Play,がらくたどーるぷれい,PST,4,4.5
+garakuta_doll_play,Garakuta Doll Play,がらくたどーるぷれい,PRS,6,6.5
+garakuta_doll_play,Garakuta Doll Play,がらくたどーるぷれい,FTR,10,10.4
+g_e_n_g_a_o_z_o,G e n g a o z o,げんがおぞ,PST,4,4.0
+g_e_n_g_a_o_z_o,G e n g a o z o,げんがおぞ,PRS,8,8.1
+g_e_n_g_a_o_z_o,G e n g a o z o,げんがおぞ,FTR,10,10.1
+free_myself,Free Myself,ふりーまいせるふ,PST,4,4.5
+free_myself,Free Myself,ふりーまいせるふ,PRS,7,7.5
+free_myself,Free Myself,ふりーまいせるふ,FTR,10,10.0
+felis,Felis,ふぇりす,PST,4,4.0
+felis,Felis,ふぇりす,PRS,7,7.5
+felis,Felis,ふぇりす,FTR,10,10.4
+ether_strike,Ether Strike,えーてるすとらいく,PST,5,5.5
+ether_strike,Ether Strike,えーてるすとらいく,PRS,8,8.3
+ether_strike,Ether Strike,えーてるすとらいく,FTR,10,10.3
+ego_eimi,Ego Eimi,えごえいみ,PST,5,5.5
+ego_eimi,Ego Eimi,えごえいみ,PRS,8,8.6
+ego_eimi,Ego Eimi,えごえいみ,FTR,10,10.5
+eden,eden,えでん,PST,4,4.5
+eden,eden,えでん,PRS,8,8.2
+eden,eden,えでん,FTR,10,10.5
+dull_blade,Dull Blade,だるぶれーど,PST,4,4.5
+dull_blade,Dull Blade,だるぶれーど,PRS,8,8.0
+dull_blade,Dull Blade,だるぶれーど,FTR,10,10.5
+desertrealm,Desertrealm,でざーとれるむ,PST,4,4.5
+desertrealm,Desertrealm,でざーとれるむ,PRS,8,8.5
+desertrealm,Desertrealm,でざーとれるむ,FTR,10,10.6
+cyanine,cyanine,しあにん,PST,4,4.0
+cyanine,cyanine,しあにん,PRS,7+,7.8
+cyanine,cyanine,しあにん,FTR,10,10.6
+crimson_throne,Crimson Throne,くりむぞんすろーん,PST,4,4.0
+crimson_throne,Crimson Throne,くりむぞんすろーん,PRS,8,8.0
+crimson_throne,Crimson Throne,くりむぞんすろーん,FTR,10,10.6
+corps_sans_organes,corps-sans-organes,こーぷすさんずおーぎゃんず,PST,4,4.5
+corps_sans_organes,corps-sans-organes,こーぷすさんずおーぎゃんず,PRS,7+,7.8
+corps_sans_organes,corps-sans-organes,こーぷすさんずおーぎゃんず,FTR,10,10.6
+conflict,conflict,こんふりくと,PST,4,4.5
+conflict,conflict,こんふりくと,PRS,7,7.5
+conflict,conflict,こんふりくと,FTR,10,10.2
+climax,Climax,くらいまっくす,PST,4,4.5
+climax,Climax,くらいまっくす,PRS,7+,7.8
+climax,Climax,くらいまっくす,FTR,10,10.4
+chronicle,Chronicle,くろにくる,PST,5,5.0
+chronicle,Chronicle,くろにくる,PRS,8+,8.9
+chronicle,Chronicle,くろにくる,FTR,10,10.5
+chromafill,Chromafill,くろまふぃる,PST,4,4.0
+chromafill,Chromafill,くろまふぃる,PRS,7,7.0
+chromafill,Chromafill,くろまふぃる,FTR,10,10.0
+capella,Capella,かぺら,PST,4,4.5
+capella,Capella,かぺら,PRS,7+,7.8
+capella,Capella,かぺら,FTR,10,10.2
+song_yjlgtw,竹,たけ / Bamboo,PST,3,3.0
+song_yjlgtw,竹,たけ / Bamboo,PRS,6,6.5
+song_yjlgtw,竹,たけ / Bamboo,FTR,10,10.0
+back_to_basics,Back to Basics,ばっくとぅべーしっくす,PST,5,5.0
+back_to_basics,Back to Basics,ばっくとぅべーしっくす,PRS,8+,8.7
+back_to_basics,Back to Basics,ばっくとぅべーしっくす,FTR,10,10.6
+aurgelmir,Aurgelmir,あうるげるみる,PST,4,4.5
+aurgelmir,Aurgelmir,あうるげるみる,PRS,8,8.5
+aurgelmir,Aurgelmir,あうるげるみる,FTR,10,10.5
+attraqtia,AttraqtiA,あとらくてぃあ,PST,4,4.0
+attraqtia,AttraqtiA,あとらくてぃあ,PRS,8,8.3
+attraqtia,AttraqtiA,あとらくてぃあ,FTR,10,10.6
+astral_quantization,Astral Quantization,あすとらるくおんたいぜーしょん,PST,5,5.0
+astral_quantization,Astral Quantization,あすとらるくおんたいぜーしょん,PRS,8,8.1
+astral_quantization,Astral Quantization,あすとらるくおんたいぜーしょん,FTR,10,10.6
+angel_s_boundary,Angel's Boundary,えんじぇるずばうんだりー,PST,5,5.0
+angel_s_boundary,Angel's Boundary,えんじぇるずばうんだりー,PRS,8,8.5
+angel_s_boundary,Angel's Boundary,えんじぇるずばうんだりー,FTR,10,10.2
+alexandrite,Alexandrite,あれくさんどらいと,PST,4,4.5
+alexandrite,Alexandrite,あれくさんどらいと,PRS,7,7.5
+alexandrite,Alexandrite,あれくさんどらいと,FTR,10,10.0
+aleph_0,Aleph-0,あれふぜろ,PST,5,5.5
+aleph_0,Aleph-0,あれふぜろ,PRS,8+,8.8
+aleph_0,Aleph-0,あれふぜろ,FTR,10,10.5
+x,[X],いんふぃにてぃ,PST,4,4.5
+x,[X],いんふぃにてぃ,PRS,7+,7.8
+x,[X],いんふぃにてぃ,FTR,10,10.6
+99_glooms,99 Glooms,ないんてぃないんぐるーむ / ninetynine glooms,PST,4,4.0
+99_glooms,99 Glooms,ないんてぃないんぐるーむ / ninetynine glooms,PRS,7+,7.8
+99_glooms,99 Glooms,ないんてぃないんぐるーむ / ninetynine glooms,FTR,10,10.3
+teriqma,Teriqma,てりくま,PST,3,3.0
+teriqma,Teriqma,てりくま,PRS,6,6.5
+teriqma,Teriqma,てりくま,FTR,9,9.4
+teriqma,Teriqma,てりくま,BYD,9+,9.7
+moonheart,Moonheart,むーんはーと,PST,2,2.5
+moonheart,Moonheart,むーんはーと,PRS,5,5.5
+moonheart,Moonheart,むーんはーと,FTR,8,8.4
+moonheart,Moonheart,むーんはーと,BYD,9+,9.7
+song_je3qur,狂言綺語,きょうげんきご / False Embellishment,PST,3,3.5
+song_je3qur,狂言綺語,きょうげんきご / False Embellishment,PRS,6,6.5
+song_je3qur,狂言綺語,きょうげんきご / False Embellishment,FTR,9,9.3
+song_je3qur,狂言綺語,きょうげんきご / False Embellishment,BYD,9+,9.9
+eccentric_tale,Eccentric Tale,えきせんとりっくてーる,PST,2,2.0
+eccentric_tale,Eccentric Tale,えきせんとりっくてーる,PRS,5,5.5
+eccentric_tale,Eccentric Tale,えきせんとりっくてーる,FTR,8,8.4
+eccentric_tale,Eccentric Tale,えきせんとりっくてーる,BYD,9+,9.9
+waltz_for_lorelei,Waltz for Lorelei,わるつふぉーろーれらい,PST,2,2.5
+waltz_for_lorelei,Waltz for Lorelei,わるつふぉーろーれらい,PRS,5,5.5
+waltz_for_lorelei,Waltz for Lorelei,わるつふぉーろーれらい,FTR,8+,8.8
+waltz_for_lorelei,Waltz for Lorelei,わるつふぉーろーれらい,ETR,9+,9.8
+vainspire,Vainspire,ゔぇいんすぱいあ,PST,3,3.5
+vainspire,Vainspire,ゔぇいんすぱいあ,PRS,7,7.0
+vainspire,Vainspire,ゔぇいんすぱいあ,FTR,8,8.4
+vainspire,Vainspire,ゔぇいんすぱいあ,ETR,9+,9.9
+u_a_d,U.A.D,ゆーえーでぃー,PST,3,3.5
+u_a_d,U.A.D,ゆーえーでぃー,PRS,6,6.5
+u_a_d,U.A.D,ゆーえーでぃー,FTR,8+,8.7
+u_a_d,U.A.D,ゆーえーでぃー,ETR,9+,9.8
+tic_tac_toe,Tic! Tac! Toe!,てぃっくたっくとー,PST,3,3.5
+tic_tac_toe,Tic! Tac! Toe!,てぃっくたっくとー,PRS,7,7.5
+tic_tac_toe,Tic! Tac! Toe!,てぃっくたっくとー,FTR,8+,8.8
+tic_tac_toe,Tic! Tac! Toe!,てぃっくたっくとー,ETR,9+,9.9
+taboo_tears_you_up_2017,taboo tears you up 2017,たぶーてぃあーずゆーあっぷ,PST,3,3.0
+taboo_tears_you_up_2017,taboo tears you up 2017,たぶーてぃあーずゆーあっぷ,PRS,6,6.5
+taboo_tears_you_up_2017,taboo tears you up 2017,たぶーてぃあーずゆーあっぷ,FTR,8,8.4
+taboo_tears_you_up_2017,taboo tears you up 2017,たぶーてぃあーずゆーあっぷ,ETR,9+,9.8
+stargate_extreme,STARGATE EXTREME,すたーげーとえくすとりーむ,PST,4,4.0
+stargate_extreme,STARGATE EXTREME,すたーげーとえくすとりーむ,PRS,6,6.0
+stargate_extreme,STARGATE EXTREME,すたーげーとえくすとりーむ,FTR,9,9.3
+stargate_extreme,STARGATE EXTREME,すたーげーとえくすとりーむ,ETR,9+,9.9
+song_12h8ofk,正義の槍,せいぎのやり / Spear of Justice,PST,3,3.5
+song_12h8ofk,正義の槍,せいぎのやり / Spear of Justice,PRS,6,6.5
+song_12h8ofk,正義の槍,せいぎのやり / Spear of Justice,FTR,8,8.6
+song_12h8ofk,正義の槍,せいぎのやり / Spear of Justice,ETR,9+,9.9
+song_1ozseyr,進捗どうですか?,しんちょくどうですか / Shinchoku Doudesuka?,PST,3,3.5
+song_1ozseyr,進捗どうですか?,しんちょくどうですか / Shinchoku Doudesuka?,PRS,7,7.5
+song_1ozseyr,進捗どうですか?,しんちょくどうですか / Shinchoku Doudesuka?,FTR,8+,8.8
+song_1ozseyr,進捗どうですか?,しんちょくどうですか / Shinchoku Doudesuka?,ETR,9+,9.9
+particle,Particle,ぱーてぃくる,PST,3,3.5
+particle,Particle,ぱーてぃくる,PRS,6,6.0
+particle,Particle,ぱーてぃくる,FTR,9,9.5
+particle,Particle,ぱーてぃくる,ETR,9+,9.7
+paradox_palette,Paradox Palette,ぱらどっくすぱれっと,PST,4,4.0
+paradox_palette,Paradox Palette,ぱらどっくすぱれっと,PRS,7,7.5
+paradox_palette,Paradox Palette,ぱらどっくすぱれっと,FTR,8+,8.8
+paradox_palette,Paradox Palette,ぱらどっくすぱれっと,ETR,9+,9.9
+morningloom,MORNINGLOOM,もーにんぐるーむ,PST,3,3.0
+morningloom,MORNINGLOOM,もーにんぐるーむ,PRS,6,6.5
+morningloom,MORNINGLOOM,もーにんぐるーむ,FTR,8+,8.8
+morningloom,MORNINGLOOM,もーにんぐるーむ,ETR,9+,9.8
+miles,Miles,まいるす,PST,3,3.5
+miles,Miles,まいるす,PRS,6,6.5
+miles,Miles,まいるす,FTR,8,8.2
+miles,Miles,まいるす,ETR,9+,9.8
+liftoff,LiftOff,りふとおふ,PST,3,3.0
+liftoff,LiftOff,りふとおふ,PRS,6,6.5
+liftoff,LiftOff,りふとおふ,FTR,8,8.2
+liftoff,LiftOff,りふとおふ,ETR,9+,9.8
+song_1v3fkjt,ラヴィ,Lavie,PST,3,3.5
+song_1v3fkjt,ラヴィ,Lavie,PRS,6,6.0
+song_1v3fkjt,ラヴィ,Lavie,FTR,8+,8.8
+song_1v3fkjt,ラヴィ,Lavie,ETR,9+,9.9
+song_d6pdp4,これでホントにサヨナラ,らすとぐっばい / Last Goodbye,PST,2,2.5
+song_d6pdp4,これでホントにサヨナラ,らすとぐっばい / Last Goodbye,PRS,6,6.5
+song_d6pdp4,これでホントにサヨナラ,らすとぐっばい / Last Goodbye,FTR,8,8.2
+song_d6pdp4,これでホントにサヨナラ,らすとぐっばい / Last Goodbye,ETR,9+,9.7
+ionostream,IONOSTREAM,あいおのすとりーむ,PST,3,3.5
+ionostream,IONOSTREAM,あいおのすとりーむ,PRS,6,6.0
+ionostream,IONOSTREAM,あいおのすとりーむ,FTR,8+,8.7
+ionostream,IONOSTREAM,あいおのすとりーむ,ETR,9+,9.7
+innocence,Innocence,いのせんす,PST,3,3.0
+innocence,Innocence,いのせんす,PRS,6,6.5
+innocence,Innocence,いのせんす,FTR,8,8.5
+innocence,Innocence,いのせんす,ETR,9+,9.7
+incomplete_the_one,incomplete the one,いんこんぷりーとざわん,PST,3,3.5
+incomplete_the_one,incomplete the one,いんこんぷりーとざわん,PRS,7,7.5
+incomplete_the_one,incomplete the one,いんこんぷりーとざわん,FTR,8+,8.8
+incomplete_the_one,incomplete the one,いんこんぷりーとざわん,ETR,9+,9.9
+hypnotize,Hypnotize,ひぷのたいず,PST,3,3.5
+hypnotize,Hypnotize,ひぷのたいず,PRS,7,7.0
+hypnotize,Hypnotize,ひぷのたいず,FTR,8+,8.9
+hypnotize,Hypnotize,ひぷのたいず,ETR,9+,9.9
+disintegration,disintegration,でぃすいんてぐれーしょん,PST,4,4.0
+disintegration,disintegration,でぃすいんてぐれーしょん,PRS,6,6.5
+disintegration,disintegration,でぃすいんてぐれーしょん,FTR,8,8.3
+disintegration,disintegration,でぃすいんてぐれーしょん,ETR,9+,9.8
+crimson_quartz,Crimson Quartz,くりむぞんくぉーつ,PST,3,3.0
+crimson_quartz,Crimson Quartz,くりむぞんくぉーつ,PRS,6,6.0
+crimson_quartz,Crimson Quartz,くりむぞんくぉーつ,FTR,8+,8.8
+crimson_quartz,Crimson Quartz,くりむぞんくぉーつ,ETR,9+,9.8
+cosmogyral,Cosmogyral,こすもじゃいらる,PST,2,2.5
+cosmogyral,Cosmogyral,こすもじゃいらる,PRS,5,5.5
+cosmogyral,Cosmogyral,こすもじゃいらる,FTR,8,8.6
+cosmogyral,Cosmogyral,こすもじゃいらる,ETR,9+,9.8
+chain2nite,CHAIN2NITE,ちぇいんとぅないと,PST,4,4.0
+chain2nite,CHAIN2NITE,ちぇいんとぅないと,PRS,6,6.5
+chain2nite,CHAIN2NITE,ちぇいんとぅないと,FTR,8,8.6
+chain2nite,CHAIN2NITE,ちぇいんとぅないと,ETR,9+,9.9
+black_mirror_on_the_wall,Black Mirror on the Wall,ぶらっくみらーおんざうぉーる,PST,3,3.5
+black_mirror_on_the_wall,Black Mirror on the Wall,ぶらっくみらーおんざうぉーる,PRS,6,6.5
+black_mirror_on_the_wall,Black Mirror on the Wall,ぶらっくみらーおんざうぉーる,FTR,8,8.6
+black_mirror_on_the_wall,Black Mirror on the Wall,ぶらっくみらーおんざうぉーる,ETR,9+,9.7
+altersist,Altersist,おるたーしすと,PST,2,2.5
+altersist,Altersist,おるたーしすと,PRS,6,6.0
+altersist,Altersist,おるたーしすと,FTR,8,8.4
+altersist,Altersist,おるたーしすと,ETR,9+,9.8
+tau,τ (tau),たう,PST,4,4.5
+tau,τ (tau),たう,PRS,7+,7.8
+tau,τ (tau),たう,FTR,9+,9.7
+song_1fcfszf,μ,みゅー / mu,PST,3,3.5
+song_1fcfszf,μ,みゅー / mu,PRS,7,7.5
+song_1fcfszf,μ,みゅー / mu,FTR,9+,9.7
+song_1fpb7ab,~_+,ますく / mask,PST,4,4.5
+song_1fpb7ab,~_+,ますく / mask,PRS,8,8.0
+song_1fpb7ab,~_+,ますく / mask,FTR,9+,9.9
+song_oxdk47,ヨミビトシラズ,yomibito_shirazu,PST,4,4.5
+song_oxdk47,ヨミビトシラズ,yomibito_shirazu,PRS,8,8.0
+song_oxdk47,ヨミビトシラズ,yomibito_shirazu,FTR,9+,9.8
+xeraphinite,Xeraphinite,せらふぃないと,PST,3,3.0
+xeraphinite,Xeraphinite,せらふぃないと,PRS,7,7.5
+xeraphinite,Xeraphinite,せらふぃないと,FTR,9+,9.8
+world_fragments_iii_radio_edit,World Fragments III(radio edit),わーるどふらぐめんつすりー,PST,3,3.5
+world_fragments_iii_radio_edit,World Fragments III(radio edit),わーるどふらぐめんつすりー,PRS,7,7.0
+world_fragments_iii_radio_edit,World Fragments III(radio edit),わーるどふらぐめんつすりー,FTR,9+,9.8
+won_t_back_down,Won't Back Down,うぉんとばっくだうん,PST,3,3.5
+won_t_back_down,Won't Back Down,うぉんとばっくだうん,PRS,6,6.5
+won_t_back_down,Won't Back Down,うぉんとばっくだうん,FTR,9+,9.8
+vandalism,Vandalism,ばんだりずむ,PST,3,3.5
+vandalism,Vandalism,ばんだりずむ,PRS,7,7.0
+vandalism,Vandalism,ばんだりずむ,FTR,9+,9.7
+vallista,Vallista,ばりすた,PST,4,4.5
+vallista,Vallista,ばりすた,PRS,7+,7.8
+vallista,Vallista,ばりすた,FTR,9+,9.7
+ultimate_taste,Ultimate taste,あるてぃめっとていすと,PST,3,3.5
+ultimate_taste,Ultimate taste,あるてぃめっとていすと,PRS,6,6.5
+ultimate_taste,Ultimate taste,あるてぃめっとていすと,FTR,9+,9.9
+song_13kif4u,彼方の夢へと,かなたのゆめへと / To the Furthest Dream,PST,4,4.5
+song_13kif4u,彼方の夢へと,かなたのゆめへと / To the Furthest Dream,PRS,8,8.5
+song_13kif4u,彼方の夢へと,かなたのゆめへと / To the Furthest Dream,FTR,9+,9.8
+the_ultimacy,THE ULTIMACY,じうるてぃましー,PST,3,3.0
+the_ultimacy,THE ULTIMACY,じうるてぃましー,PRS,7,7.0
+the_ultimacy,THE ULTIMACY,じうるてぃましー,FTR,9+,9.8
+the_survivor_game_edit,The Survivor (Game Edit),ざさばいばー,PST,3,3.5
+the_survivor_game_edit,The Survivor (Game Edit),ざさばいばー,PRS,6,6.5
+the_survivor_game_edit,The Survivor (Game Edit),ざさばいばー,FTR,9+,9.9
+the_message,The Message,ざめっせーじ,PST,3,3.0
+the_message,The Message,ざめっせーじ,PRS,6,6.5
+the_message,The Message,ざめっせーじ,FTR,9+,9.7
+song_d6i6ix,森奥虚跡,しんおうきょせき / The Forgotten Forest Haven,PST,3,3.5
+song_d6i6ix,森奥虚跡,しんおうきょせき / The Forgotten Forest Haven,PRS,6,6.5
+song_d6i6ix,森奥虚跡,しんおうきょせき / The Forgotten Forest Haven,FTR,9+,9.7
+technicolour,Technicolour,てくにからー,PST,3,3.5
+technicolour,Technicolour,てくにからー,PRS,7,7.0
+technicolour,Technicolour,てくにからー,FTR,9+,9.8
+syriana,Syriana,しりあな,PST,4,4.5
+syriana,Syriana,しりあな,PRS,7,7.5
+syriana,Syriana,しりあな,FTR,9+,9.9
+swan_song,Swan Song,すわんそんぐ,PST,3,3.0
+swan_song,Swan Song,すわんそんぐ,PRS,7,7.5
+swan_song,Swan Song,すわんそんぐ,FTR,9+,9.9
+song_1qcosq1,彩る夏の恋花火,いろどるなつのこいはなび / Summer Fireworks of Love,PST,3,3.0
+song_1qcosq1,彩る夏の恋花火,いろどるなつのこいはなび / Summer Fireworks of Love,PRS,6,6.5
+song_1qcosq1,彩る夏の恋花火,いろどるなつのこいはなび / Summer Fireworks of Love,FTR,9+,9.9
+sulfur,Sulfur,さるふぁー,PST,4,4.0
+sulfur,Sulfur,さるふぁー,PRS,6,6.0
+sulfur,Sulfur,さるふぁー,FTR,9+,9.7
+soundwitch,SOUNDWiTCH,さうんどうぃっち,PST,3,3.5
+soundwitch,SOUNDWiTCH,さうんどうぃっち,PRS,6,6.5
+soundwitch,SOUNDWiTCH,さうんどうぃっち,FTR,9+,9.8
+shrink,shrink,しゅりんく,PST,3,3.5
+shrink,shrink,しゅりんく,PRS,7,7.0
+shrink,shrink,しゅりんく,FTR,9+,9.8
+song_19pxv53,朱月ノ姫,あかつきのひめ / Scarlet Lunar Empress,PST,3,3.5
+song_19pxv53,朱月ノ姫,あかつきのひめ / Scarlet Lunar Empress,PRS,7,7.0
+song_19pxv53,朱月ノ姫,あかつきのひめ / Scarlet Lunar Empress,FTR,9+,9.8
+scarlet_cage,Scarlet Cage,すかーれっとけーじ,PST,4,4.0
+scarlet_cage,Scarlet Cage,すかーれっとけーじ,PRS,7,7.5
+scarlet_cage,Scarlet Cage,すかーれっとけーじ,FTR,9+,9.8
+sacrifice_feat_ayame,SACRIFICE feat. ayame,さくりふぁいす,PST,3,3.5
+sacrifice_feat_ayame,SACRIFICE feat. ayame,さくりふぁいす,PRS,7,7.5
+sacrifice_feat_ayame,SACRIFICE feat. ayame,さくりふぁいす,FTR,9+,9.7
+rgb,RGB,あーるじーびー,PST,4,4.0
+rgb,RGB,あーるじーびー,PRS,7+,7.8
+rgb,RGB,あーるじーびー,FTR,9+,9.8
+protoflicker,Protoflicker,ぷろとふりっかー,PST,3,3.0
+protoflicker,Protoflicker,ぷろとふりっかー,PRS,7,7.0
+protoflicker,Protoflicker,ぷろとふりっかー,FTR,9+,9.8
+ouverture,Ouvertüre,おばーちゅあ / Ouverture,PST,2,2.5
+ouverture,Ouvertüre,おばーちゅあ / Ouverture,PRS,7,7.5
+ouverture,Ouvertüre,おばーちゅあ / Ouverture,FTR,9+,9.8
+old_school_salvage,Old School Salvage,おーるどすくーるさるべーじ,PST,4,4.0
+old_school_salvage,Old School Salvage,おーるどすくーるさるべーじ,PRS,7+,7.8
+old_school_salvage,Old School Salvage,おーるどすくーるさるべーじ,FTR,9+,9.8
+n_smo,nέο κόsmo,ねおこすも / neo kosmo,PST,4,4.0
+n_smo,nέο κόsmo,ねおこすも / neo kosmo,PRS,7+,7.8
+n_smo,nέο κόsmo,ねおこすも / neo kosmo,FTR,9+,9.7
+new_york_back_raise,New York Back Raise,にゅーよーくばっくれいず,PST,4,4.5
+new_york_back_raise,New York Back Raise,にゅーよーくばっくれいず,PRS,7,7.0
+new_york_back_raise,New York Back Raise,にゅーよーくばっくれいず,FTR,9+,9.9
+nameless_passion,Nameless Passion,ねーむれすぱっしょん,PST,3,3.0
+nameless_passion,Nameless Passion,ねーむれすぱっしょん,PRS,7,7.0
+nameless_passion,Nameless Passion,ねーむれすぱっしょん,FTR,9+,9.8
+modelista,Modelista,もでりすた,PST,3,3.5
+modelista,Modelista,もでりすた,PRS,7,7.5
+modelista,Modelista,もでりすた,FTR,9+,9.9
+mirzam,Mirzam,みるざむ,PST,4,4.0
+mirzam,Mirzam,みるざむ,PRS,7,7.5
+mirzam,Mirzam,みるざむ,FTR,9+,9.9
+mirror_kamome_sano_remix,MIRROR - kamome sano remix,みらーかもめさのりみっくす,PST,4,4.0
+mirror_kamome_sano_remix,MIRROR - kamome sano remix,みらーかもめさのりみっくす,PRS,7,7.0
+mirror_kamome_sano_remix,MIRROR - kamome sano remix,みらーかもめさのりみっくす,FTR,9+,9.9
+memory_forest,Memory Forest,めもりーふぉれすと,PST,3,3.5
+memory_forest,Memory Forest,めもりーふぉれすと,PRS,6,6.0
+memory_forest,Memory Forest,めもりーふぉれすと,FTR,9+,9.8
+mazy_metroplex,Mazy Metroplex,めいじーめとろぷれくす,PST,3,3.0
+mazy_metroplex,Mazy Metroplex,めいじーめとろぷれくす,PRS,7+,7.8
+mazy_metroplex,Mazy Metroplex,めいじーめとろぷれくす,FTR,9+,9.8
+maxrage,MAXRAGE,まっくすれいじ,PST,3,3.5
+maxrage,MAXRAGE,まっくすれいじ,PRS,6,6.5
+maxrage,MAXRAGE,まっくすれいじ,FTR,9+,9.9
+macrocosmic_modulation,Macrocosmic Modulation,まくろこずみっくもじゅれーしょん,PST,4,4.0
+macrocosmic_modulation,Macrocosmic Modulation,まくろこずみっくもじゅれーしょん,PRS,7+,7.8
+macrocosmic_modulation,Macrocosmic Modulation,まくろこずみっくもじゅれーしょん,FTR,9+,9.8
+luna_rossa,Luna Rossa,るなろっさ,PST,3,3.0
+luna_rossa,Luna Rossa,るなろっさ,PRS,6,6.0
+luna_rossa,Luna Rossa,るなろっさ,FTR,9+,9.7
+loveless_dress,Loveless Dress,らぶれすどれす,PST,3,3.5
+loveless_dress,Loveless Dress,らぶれすどれす,PRS,6,6.5
+loveless_dress,Loveless Dress,らぶれすどれす,FTR,9+,9.7
+lost_in_the_abyss,Lost in the Abyss,ろすといんじあびす,PST,3,3.5
+lost_in_the_abyss,Lost in the Abyss,ろすといんじあびす,PRS,6,6.5
+lost_in_the_abyss,Lost in the Abyss,ろすといんじあびす,FTR,9+,9.7
+lost_desire,Lost Desire,ろすとでざいあ,PST,4,4.0
+lost_desire,Lost Desire,ろすとでざいあ,PRS,7+,7.8
+lost_desire,Lost Desire,ろすとでざいあ,FTR,9+,9.8
+livht_my_w_y,LIVHT MY WΔY,らいとまいうぇい / light my way,PST,4,4.5
+livht_my_w_y,LIVHT MY WΔY,らいとまいうぇい / light my way,PRS,7,7.5
+livht_my_w_y,LIVHT MY WΔY,らいとまいうぇい / light my way,FTR,9+,9.8
+linear_accelerator,Linear Accelerator,りにああくせれれーたー,PST,2,2.5
+linear_accelerator,Linear Accelerator,りにああくせれれーたー,PRS,6,6.5
+linear_accelerator,Linear Accelerator,りにああくせれれーたー,FTR,9+,9.8
+lethaeus,Lethaeus,れーてうす,PST,3,3.5
+lethaeus,Lethaeus,れーてうす,PRS,6,6.5
+lethaeus,Lethaeus,れーてうす,FTR,9+,9.7
+let_s_rock_arcaea_mix,Let's Rock (Arcaea mix),れっつろっく,PST,3,3.0
+let_s_rock_arcaea_mix,Let's Rock (Arcaea mix),れっつろっく,PRS,7,7.0
+let_s_rock_arcaea_mix,Let's Rock (Arcaea mix),れっつろっく,FTR,9+,9.7
+arr_demetori,感情の摩天楼 ～Arr.Demetori,かんじょうのまてんろうあれんじ / Kanjou no Matenrou ～Arr.Demetori,PST,3,3.5
+arr_demetori,感情の摩天楼 ～Arr.Demetori,かんじょうのまてんろうあれんじ / Kanjou no Matenrou ～Arr.Demetori,PRS,6,6.5
+arr_demetori,感情の摩天楼 ～Arr.Demetori,かんじょうのまてんろうあれんじ / Kanjou no Matenrou ～Arr.Demetori,FTR,9+,9.8
+init,init(),いにっと,PST,4,4.0
+init,init(),いにっと,PRS,7,7.5
+init,init(),いにっと,FTR,9+,9.8
+ignition,Ignition,いぐにしょん,PST,3,3.5
+ignition,Ignition,いぐにしょん,PRS,6,6.0
+ignition,Ignition,いぐにしょん,FTR,9+,9.8
+hyper_vision,HYPER VISION,はいぱーびじょん,PST,4,4.5
+hyper_vision,HYPER VISION,はいぱーびじょん,PRS,7,7.5
+hyper_vision,HYPER VISION,はいぱーびじょん,FTR,9+,9.8
+song_18ah544,ヒュブリスの頂に聳えるのは,ひゅぶりすのいただきにそびえるのは / Hybris (The one who shattered),PST,4,4.5
+song_18ah544,ヒュブリスの頂に聳えるのは,ひゅぶりすのいただきにそびえるのは / Hybris (The one who shattered),PRS,7+,7.8
+song_18ah544,ヒュブリスの頂に聳えるのは,ひゅぶりすのいただきにそびえるのは / Hybris (The one who shattered),FTR,9+,9.8
+song_12z331,蛍火の雪,ほたるびのゆき / Hotarubi no Yuki,PST,3,3.5
+song_12z331,蛍火の雪,ほたるびのゆき / Hotarubi no Yuki,PRS,7,7.0
+song_12z331,蛍火の雪,ほたるびのゆき / Hotarubi no Yuki,FTR,9+,9.7
+heart_jackin,Heart Jackin',はーとじゃっきん,PST,3,3.0
+heart_jackin,Heart Jackin',はーとじゃっきん,PRS,5,5.5
+heart_jackin,Heart Jackin',はーとじゃっきん,FTR,9+,9.7
+song_1hsrupj,秋の陽炎,あきのかげろう / Haze of Autumn,PST,3,3.5
+song_1hsrupj,秋の陽炎,あきのかげろう / Haze of Autumn,PRS,7,7.0
+song_1hsrupj,秋の陽炎,あきのかげろう / Haze of Autumn,FTR,9+,9.8
+hailstone,Hailstone,へいるすとーん,PST,3,3.5
+hailstone,Hailstone,へいるすとーん,PRS,7,7.0
+hailstone,Hailstone,へいるすとーん,FTR,9+,9.7
+got_hive_of_ra,Got hive of Ra,ごっとはいぶおぶらー,PST,3,3.0
+got_hive_of_ra,Got hive of Ra,ごっとはいぶおぶらー,PRS,6,6.5
+got_hive_of_ra,Got hive of Ra,ごっとはいぶおぶらー,FTR,9+,9.8
+goldenslaughterer,goldenslaughterer,ごーるでんすろーたらー,PST,4,4.0
+goldenslaughterer,goldenslaughterer,ごーるでんすろーたらー,PRS,6,6.5
+goldenslaughterer,goldenslaughterer,ごーるでんすろーたらー,FTR,9+,9.7
+genesis,Genesis (Morrigan feat.Lily),じぇねしす,PST,4,4.0
+genesis,Genesis (Morrigan feat.Lily),じぇねしす,PRS,7,7.0
+genesis,Genesis (Morrigan feat.Lily),じぇねしす,FTR,9+,9.8
+galaxy_friends,Galaxy Friends,ぎゃらくしーふれんず,PST,3,3.5
+galaxy_friends,Galaxy Friends,ぎゃらくしーふれんず,PRS,6,6.0
+galaxy_friends,Galaxy Friends,ぎゃらくしーふれんず,FTR,9+,9.9
+fluffy_flash,FLUFFY FLASH,ふらっふぃーふらっしゅ,PST,3,3.5
+fluffy_flash,FLUFFY FLASH,ふらっふぃーふらっしゅ,PRS,6,6.5
+fluffy_flash,FLUFFY FLASH,ふらっふぃーふらっしゅ,FTR,9+,9.8
+flexidefine,flexidefine,ふれきしでぃふぁいん,PST,2,2.0
+flexidefine,flexidefine,ふれきしでぃふぁいん,PRS,6,6.0
+flexidefine,flexidefine,ふれきしでぃふぁいん,FTR,9+,9.9
+filament,Filament,ふぃらめんと,PST,4,4.5
+filament,Filament,ふぃらめんと,PRS,7+,7.8
+filament,Filament,ふぃらめんと,FTR,9+,9.7
+far_away_light,Far Away Light,ふぁーあうぇいらいと,PST,4,4.5
+far_away_light,Far Away Light,ふぁーあうぇいらいと,PRS,7+,7.8
+far_away_light,Far Away Light,ふぁーあうぇいらいと,FTR,9+,9.8
+fallensquare,Fallensquare,ふぉーるんすくえあ,PST,3,3.0
+fallensquare,Fallensquare,ふぉーるんすくえあ,PRS,7,7.5
+fallensquare,Fallensquare,ふぉーるんすくえあ,FTR,9+,9.7
+dx,DX超性能フルメタル少女,でらっくすちょうせいのうふるめたるしょうじょ / DX Choseinou Full Metal Shojo,PST,3,3.0
+dx,DX超性能フルメタル少女,でらっくすちょうせいのうふるめたるしょうじょ / DX Choseinou Full Metal Shojo,PRS,6,6.0
+dx,DX超性能フルメタル少女,でらっくすちょうせいのうふるめたるしょうじょ / DX Choseinou Full Metal Shojo,FTR,9+,9.7
+dreadnought,Dreadnought,どれっどのーと,PST,4,4.0
+dreadnought,Dreadnought,どれっどのーと,PRS,7,7.0
+dreadnought,Dreadnought,どれっどのーと,FTR,9+,9.7
+song_1o2bn07,ディストーション・ニンゲン,Distortion Human,PST,3,3.0
+song_1o2bn07,ディストーション・ニンゲン,Distortion Human,PRS,6,6.5
+song_1o2bn07,ディストーション・ニンゲン,Distortion Human,FTR,9+,9.9
+devillic_sphere,Devillic Sphere,でびりっくすふぃあ,PST,4,4.0
+devillic_sphere,Devillic Sphere,でびりっくすふぃあ,PRS,7+,7.8
+devillic_sphere,Devillic Sphere,でびりっくすふぃあ,FTR,9+,9.9
+defection,Defection,でぃふぇくしょん,PST,3,3.5
+defection,Defection,でぃふぇくしょん,PRS,6,6.5
+defection,Defection,でぃふぇくしょん,FTR,9+,9.8
+dazzle_hop,Dazzle hop,だずるほっぷ,PST,3,3.5
+dazzle_hop,Dazzle hop,だずるほっぷ,PRS,6,6.5
+dazzle_hop,Dazzle hop,だずるほっぷ,FTR,9+,9.7
+corruption,Corruption,こらぷしょん,PST,3,3.0
+corruption,Corruption,こらぷしょん,PRS,6,6.5
+corruption,Corruption,こらぷしょん,FTR,9+,9.8
+callima_karma,Callima Karma,かりまかるま,PST,3,3.5
+callima_karma,Callima Karma,かりまかるま,PRS,7,7.5
+callima_karma,Callima Karma,かりまかるま,FTR,9+,9.8
+blrink,BLRINK,ぶりんくぶりんく,PST,3,3.5
+blrink,BLRINK,ぶりんくぶりんく,PRS,7+,7.8
+blrink,BLRINK,ぶりんくぶりんく,FTR,9+,9.7
+black_territory,Black Territory,ぶらっくてりとりー,PST,3,3.0
+black_territory,Black Territory,ぶらっくてりとりー,PRS,7,7.5
+black_territory,Black Territory,ぶらっくてりとりー,FTR,9+,9.8
+black_lotus,Black Lotus,ぶらっくろーたす,PST,3,3.0
+black_lotus,Black Lotus,ぶらっくろーたす,PRS,6,6.5
+black_lotus,Black Lotus,ぶらっくろーたす,FTR,9+,9.7
+beautiful_dreamer,Beautiful Dreamer,びゅーてぃふるどりーまー,PST,4,4.0
+beautiful_dreamer,Beautiful Dreamer,びゅーてぃふるどりーまー,PRS,7+,7.8
+beautiful_dreamer,Beautiful Dreamer,びゅーてぃふるどりーまー,FTR,9+,9.9
+battle_no_1,BATTLE NO.1,ばとるなんばーわん,PST,3,3.5
+battle_no_1,BATTLE NO.1,ばとるなんばーわん,PRS,6,6.5
+battle_no_1,BATTLE NO.1,ばとるなんばーわん,FTR,9+,9.7
+badtek,BADTEK,ばっどてっく,PST,4,4.0
+badtek,BADTEK,ばっどてっく,PRS,7,7.0
+badtek,BADTEK,ばっどてっく,FTR,9+,9.7
+b_b_k_k_b_k_k,B.B.K.K.B.K.K.,びーびーけーけーびーけーけー / bbkkbkk,PST,4,4.5
+b_b_k_k_b_k_k,B.B.K.K.B.K.K.,びーびーけーけーびーけーけー / bbkkbkk,PRS,7,7.0
+b_b_k_k_b_k_k,B.B.K.K.B.K.K.,びーびーけーけーびーけーけー / bbkkbkk,FTR,9+,9.7
+awaken_in_ruins,Awaken In Ruins,あうぇーくんいんるいんず,PST,3,3.5
+awaken_in_ruins,Awaken In Ruins,あうぇーくんいんるいんず,PRS,7,7.5
+awaken_in_ruins,Awaken In Ruins,あうぇーくんいんるいんず,FTR,9+,9.7
+astra_walkthrough,Astra walkthrough,あすとらうぉーくするー,PST,4,4.5
+astra_walkthrough,Astra walkthrough,あすとらうぉーくするー,PRS,7+,7.8
+astra_walkthrough,Astra walkthrough,あすとらうぉーくするー,FTR,9+,9.9
+ascent,Ascent,あせんと,PST,3,3.0
+ascent,Ascent,あせんと,PRS,6,6.0
+ascent,Ascent,あせんと,FTR,9+,9.8
+arcahv,Arcahv,あーかゔ,PST,4,4.5
+arcahv,Arcahv,あーかゔ,PRS,7+,7.8
+arcahv,Arcahv,あーかゔ,FTR,9+,9.9
+antagonism,Antagonism,あんたごにずむ,PST,4,4.5
+antagonism,Antagonism,あんたごにずむ,PRS,7+,7.8
+antagonism,Antagonism,あんたごにずむ,FTR,9+,9.9
+amygdata,amygdata,あみぐでーた,PST,4,4.0
+amygdata,amygdata,あみぐでーた,PRS,7,7.5
+amygdata,amygdata,あみぐでーた,FTR,9+,9.7
+song_1l52msi,雨神楽,あめかぐら / Amekagura,PST,4,4.0
+song_1l52msi,雨神楽,あめかぐら / Amekagura,PRS,7,7.5
+song_1l52msi,雨神楽,あめかぐら / Amekagura,FTR,9+,9.9
+alterale,AlterAle,あるたーえーる,PST,3,3.0
+alterale,AlterAle,あるたーえーる,PRS,6,6.0
+alterale,AlterAle,あるたーえーる,FTR,9+,9.7
+ai_drew,Ai Drew,あいでゅれい,PST,3,3.5
+ai_drew,Ai Drew,あいでゅれい,PRS,6,6.5
+ai_drew,Ai Drew,あいでゅれい,FTR,9+,9.8
+acheron,Acheron,あけろん,PST,3,3.5
+acheron,Acheron,あけろん,PRS,7,7.5
+acheron,Acheron,あけろん,FTR,9+,9.7
+7thsense,7thSense,せぶんすせんす,PST,3,3.0
+7thsense,7thSense,せぶんすせんす,PRS,7+,7.8
+7thsense,7thSense,せぶんすせんす,FTR,9+,9.9
+1_unknown_number,+1(UNKNOWN)-NUMBER,あんのうんなんばー / unknown number,PST,4,4.0
+1_unknown_number,+1(UNKNOWN)-NUMBER,あんのうんなんばー / unknown number,PRS,7,7.0
+1_unknown_number,+1(UNKNOWN)-NUMBER,あんのうんなんばー / unknown number,FTR,9+,9.7
+last,Last,らすと,PST,4,4.0
+last,Last,らすと,PRS,7,7.0
+last,Last,らすと,FTR,9,9.0
+last_moment,Last | Moment,らすともーめんと,BYD,9,9.6
+last_eternity,Last | Eternity,らすとえたにてぃー,BYD,9+,9.7
+axium_crisis,Axium Crisis,あくしうむくらいしす,PST,5,5.5
+axium_crisis,Axium Crisis,あくしうむくらいしす,PRS,8,8.5
+axium_crisis,Axium Crisis,あくしうむくらいしす,FTR,10,10.6
 axium_divergence,Axium Divergence,,BYD,11,11.3
-dropdead,dropdead.,,PST,1,1.5
-dropdead,dropdead.,,PRS,9,9.5
-dropdead,dropdead.,,FTR,8+,9.1
-overdead,overdead.,,BYD,10,10.5
-ignotus,Ignotus,,PST,3,3.5
-ignotus,Ignotus,,PRS,6,6.5
-ignotus,Ignotus,,FTR,9,9.3
-ignotus_afterburn,Ignotus Afterburn,,BYD,9+,9.9
-pragmatism,PRAGMATISM,,PST,4,4.5
-pragmatism,PRAGMATISM,,PRS,8,8.6
-pragmatism,PRAGMATISM,,FTR,10,10.1
-pragmatism_resurrection,PRAGMATISM -RESURRECTION-,,BYD,11,11.2
-red_and_blue,Red and Blue,,PST,4,4
-red_and_blue,Red and Blue,,PRS,7+,7.8
-red_and_blue,Red and Blue,,FTR,9,9.4
-red_and_blue_and_green,Red and Blue and Green,,BYD,10,10.2
-singularity,Singularity,,PST,4,4.5
-singularity,Singularity,,PRS,7+,7.8
-singularity,Singularity,,FTR,10,10.5
+dropdead,dropdead,どろっぷでっど,PST,1,1.5
+dropdead,dropdead,どろっぷでっど,PRS,9,9.5
+dropdead,dropdead,どろっぷでっど,FTR,8+,9.1
+overdead,overdead.,おーばーでっど,BYD,10,10.5
+ignotus,Ignotus,いぐのたす,PST,3,3.5
+ignotus,Ignotus,いぐのたす,PRS,6,6.5
+ignotus,Ignotus,いぐのたす,FTR,9,9.3
+ignotus_afterburn,Ignotus Afterburn,いぐのたすあふたーばーん,BYD,9+,9.9
+pragmatism,PRAGMATISM,ぷらぐまてぃずむ,PST,4,4.5
+pragmatism,PRAGMATISM,ぷらぐまてぃずむ,PRS,8,8.6
+pragmatism,PRAGMATISM,ぷらぐまてぃずむ,FTR,10,10.1
+pragmatism_resurrection,PRAGMATISM -RESURRECTION-,ぷらぐまてぃずむりざれくしょん,BYD,11,11.2
+red_and_blue,Red and Blue,れっどあんどぶるー,PST,4,4.0
+red_and_blue,Red and Blue,れっどあんどぶるー,PRS,7+,7.8
+red_and_blue,Red and Blue,れっどあんどぶるー,FTR,9,9.4
+red_and_blue_and_green,Red and Blue and Green,れっどあんどぶるーあんどぐりーん,BYD,10,10.2
+singularity,Singularity,しんぎゅらりてぃ,PST,4,4.5
+singularity,Singularity,しんぎゅらりてぃ,PRS,7+,7.8
+singularity,Singularity,しんぎゅらりてぃ,FTR,10,10.5
 singularity_vvvip,Singularity VVVIP,,BYD,10,10.4
-vicious_heroism,Vicious Heroism,,PST,4,4
-vicious_heroism,Vicious Heroism,,PRS,7,7.5
-vicious_heroism,Vicious Heroism,,FTR,10,10
-vicious_anti_heroism,Vicious [ANTi] Heroism,,BYD,11,11.2
-balor,Balor,,PST,3,3.5
-balor,Balor,,PRS,6,7.5
-balor,Balor,,FTR,9,9.5
-balor,Balor,,ETR,10,10.1
-un,un,,PST,4,4.5
-un,un,,PRS,7,7.8
-un,un,,FTR,9+,9.9
-un,un,,ETR,10+,10.9
-dread_area,DREAD AREA,,PST,5,5.5
-dread_area,DREAD AREA,,PRS,8+,8.3
-dread_area,DREAD AREA,,FTR,10,10.3
-dread_area,DREAD AREA,,INS,11,11.4
-riven_pilgrimage,Riven Pilgrimage,,PST,5,5.5
-riven_pilgrimage,Riven Pilgrimage,,PRS,8,8.5
-riven_pilgrimage,Riven Pilgrimage,,FTR,10,10.4
-riven_pilgrimage,Riven Pilgrimage,,INS,11,11.5
-cataclysm_cry,Cataclysm Cry,,PST,6,6.5
-cataclysm_cry,Cataclysm Cry,,PRS,8+,8.8
-cataclysm_cry,Cataclysm Cry,,FTR,10,10.6
-cataclysm_cry,Cataclysm Cry,,INS,11+,11.8
-deinos_phainein,DEINOS PHAINEIN,,PST,7,7.5
-deinos_phainein,DEINOS PHAINEIN,,PRS,9,9.6
-deinos_phainein,DEINOS PHAINEIN,,FTR,10+,10.9
-deinos_phainein,DEINOS PHAINEIN,,INS,12,12.0
-ember,Ember,,PST,5,5.0
-ember,Ember,,PRS,8,8.1
-ember,Ember,,FTR,9+,9.9
-din_in,DIE IN,,PST,5,
-din_in,DIE IN,,PRS,8,
-din_in,DIE IN,,FTR,10,10.3
-din_in,DIE IN,,ETR,11,11.1
+vicious_heroism,Vicious Heroism,ゔぃしゃすひろいずむ,PST,4,4.0
+vicious_heroism,Vicious Heroism,ゔぃしゃすひろいずむ,PRS,7,7.5
+vicious_heroism,Vicious Heroism,ゔぃしゃすひろいずむ,FTR,10,10.0
+vicious_anti_heroism,Vicious [ANTi] Heroism,ゔぃしゃすあんちひろいずむ,BYD,11,11.2
+balor,Balor,ばろーる,PST,3,3.5
+balor,Balor,ばろーる,PRS,6,7.5
+balor,Balor,ばろーる,FTR,9,9.5
+balor,Balor,ばろーる,ETR,10,10.1
+un,un,あん,PST,4,4.5
+un,un,あん,PRS,7+,7.8
+un,un,あん,FTR,9+,9.9
+un,un,あん,ETR,10+,10.9
+dread_area,DREAD AREA,どれっどえりあ,PST,5,5.5
+dread_area,DREAD AREA,どれっどえりあ,PRS,8,8.3
+dread_area,DREAD AREA,どれっどえりあ,FTR,10,10.3
+dread_area,DREAD AREA,どれっどえりあ,INS,11,11.4
+riven_pilgrimage,Riven Pilgrimage,りぶんぴるぐりみっじ,PST,5,5.5
+riven_pilgrimage,Riven Pilgrimage,りぶんぴるぐりみっじ,PRS,8,8.5
+riven_pilgrimage,Riven Pilgrimage,りぶんぴるぐりみっじ,FTR,10,10.4
+riven_pilgrimage,Riven Pilgrimage,りぶんぴるぐりみっじ,INS,11,11.5
+cataclysm_cry,Cataclysm Cry,かたくりずむくらい,PST,6,6.5
+cataclysm_cry,Cataclysm Cry,かたくりずむくらい,PRS,8+,8.8
+cataclysm_cry,Cataclysm Cry,かたくりずむくらい,FTR,10,10.6
+cataclysm_cry,Cataclysm Cry,かたくりずむくらい,INS,11+,11.8
+deinos_phainein,DEINOS PHAINEIN,でいのすふぁいねいん,PST,7,7.5
+deinos_phainein,DEINOS PHAINEIN,でいのすふぁいねいん,PRS,9,9.6
+deinos_phainein,DEINOS PHAINEIN,でいのすふぁいねいん,FTR,10+,10.9
+deinos_phainein,DEINOS PHAINEIN,でいのすふぁいねいん,INS,12,12.0
+ember,Ember,えんばー,PST,5,5.0
+ember,Ember,えんばー,PRS,8,8.1
+ember,Ember,えんばー,FTR,9+,9.9
+din_in,DIE IN,だいいん,PST,5,5.0
+din_in,DIE IN,だいいん,PRS,8,8.3
+din_in,DIE IN,だいいん,FTR,10,10.3
+din_in,DIE IN,だいいん,ETR,11,11.1
+viyella,cry of viyella,くらいおぶゔぃえら,PST,3,3.5
+viyella,cry of viyella,くらいおぶゔぃえら,PRS,6,6.0
+viyella,cry of viyella,くらいおぶゔぃえら,FTR,8+,8.7
+hearditsaid,I've heard it said,あいゔはーどいっとせいど,PST,3,3.5
+hearditsaid,I've heard it said,あいゔはーどいっとせいど,PRS,6,6.0
+hearditsaid,I've heard it said,あいゔはーどいっとせいど,FTR,8,8.1
+memoryfactory,memoryfactory.lzh,めもりーふぁくとりー,PST,2,2.5
+memoryfactory,memoryfactory.lzh,めもりーふぁくとりー,PRS,5,5.5
+memoryfactory,memoryfactory.lzh,めもりーふぁくとりー,FTR,8+,8.9
+relentless,Relentless,りれんとれす,PST,4,4.5
+relentless,Relentless,りれんとれす,PRS,6,6.5
+relentless,Relentless,りれんとれす,FTR,8,8.0
+essenceoftwilight,Essence of Twilight,えっせんすおぶとわいらいと,PST,4,4.5
+essenceoftwilight,Essence of Twilight,えっせんすおぶとわいらいと,PRS,7,7.0
+essenceoftwilight,Essence of Twilight,えっせんすおぶとわいらいと,FTR,9,9.1
+lumia,Lumia,るみあ,PST,2,2.5
+lumia,Lumia,るみあ,PRS,5,5.5
+lumia,Lumia,るみあ,FTR,8,8.4
+lumia,Lumia,るみあ,BYD,9,9.5
+flashback,Flashback,ふらっしゅばっく,PST,2,2.0
+flashback,Flashback,ふらっしゅばっく,PRS,5,5.0
+flashback,Flashback,ふらっしゅばっく,FTR,8+,8.9
+flyburg,フライブルクとエンドロウル,Flyburg and Endroll,PST,3,3.0
+flyburg,フライブルクとエンドロウル,Flyburg and Endroll,PRS,6,6.0
+flyburg,フライブルクとエンドロウル,Flyburg and Endroll,FTR,9,9.0
+paradise,Paradise,ぱらだいす,PST,1,1.0
+paradise,Paradise,ぱらだいす,PRS,4,4.0
+paradise,Paradise,ぱらだいす,FTR,7+,7.8
+dataerror,DataErr0r,でーたえらー / dataerror,PST,3,3.0
+dataerror,DataErr0r,でーたえらー / dataerror,PRS,7,7.0
+dataerror,DataErr0r,でーたえらー / dataerror,FTR,9,9.5
+crosssoul,CROSS†SOUL,くろすそうる,PST,4,4.0
+crosssoul,CROSS†SOUL,くろすそうる,PRS,7,7.0
+crosssoul,CROSS†SOUL,くろすそうる,FTR,9,9.4
+yourvoiceso,Your voice so... feat. Such,ゆあぼいすそー,PST,3,3.5
+yourvoiceso,Your voice so... feat. Such,ゆあぼいすそー,PRS,6,6.5
+yourvoiceso,Your voice so... feat. Such,ゆあぼいすそー,FTR,9,9.4
+moonlightofsandcastle,Moonlight of Sand Castle,むーんらいとおぶさんどきゃっする,PST,1,1.5
+moonlightofsandcastle,Moonlight of Sand Castle,むーんらいとおぶさんどきゃっする,PRS,5,5.0
+moonlightofsandcastle,Moonlight of Sand Castle,むーんらいとおぶさんどきゃっする,FTR,7+,7.8
+reconstruction,REconstruction,りこんすとらくしょん,PST,2,2.5
+reconstruction,REconstruction,りこんすとらくしょん,PRS,6,6.0
+reconstruction,REconstruction,りこんすとらくしょん,FTR,8,8.4
+evoltex,Evoltex (poppi'n mix),えぼるてっくすぽっぴんみっくす,PST,2,2.0
+evoltex,Evoltex (poppi'n mix),えぼるてっくすぽっぴんみっくす,PRS,7,7.0
+evoltex,Evoltex (poppi'n mix),えぼるてっくすぽっぴんみっくす,FTR,8+,8.9
+oracle,Oracle,おらくる,PST,3,3.0
+oracle,Oracle,おらくる,PRS,5,5.5
+oracle,Oracle,おらくる,FTR,9,9.3
+impurebird,不浄な白い鳥,ふじょうなしろいとり / Impure Bird,PST,2,2.0
+impurebird,不浄な白い鳥,ふじょうなしろいとり / Impure Bird,PRS,5,5.5
+impurebird,不浄な白い鳥,ふじょうなしろいとり / Impure Bird,FTR,9,9.4
+romancewars,vsキミ戦争,ばーさすきみせんそう / Romance Wars,PST,1,1.0
+romancewars,vsキミ戦争,ばーさすきみせんそう / Romance Wars,PRS,4,4.0
+romancewars,vsキミ戦争,ばーさすきみせんそう / Romance Wars,FTR,7+,7.8
+blossoms,Blossoms,ぶろっさむず,PST,1,1.0
+blossoms,Blossoms,ぶろっさむず,PRS,4,4.0
+blossoms,Blossoms,ぶろっさむず,FTR,7,7.0
+genesis_iris,Genesis (Iris),じぇねしす,PST,2,2.0
+genesis_iris,Genesis (Iris),じぇねしす,PRS,5,5.5
+genesis_iris,Genesis (Iris),じぇねしす,FTR,8,8.2
+auxesia,Auxesia,あうくせしあ,PST,3,3.5
+auxesia,Auxesia,あうくせしあ,PRS,6,6.5
+auxesia,Auxesia,あうくせしあ,FTR,9,9.3
+iconoclast,Iconoclast,いこのくらすと,PST,4,4.0
+iconoclast,Iconoclast,いこのくらすと,PRS,7,7.0
+iconoclast,Iconoclast,いこのくらすと,FTR,9,9.1
+surrender,Surrender,されんだー,PST,3,3.0
+surrender,Surrender,されんだー,PRS,6,6.5
+surrender,Surrender,されんだー,FTR,8+,8.8
+yozakurafubuki,夜桜吹雪,よざくらふぶき / Yosakura Fubuki,PST,4,4.5
+yozakurafubuki,夜桜吹雪,よざくらふぶき / Yosakura Fubuki,PRS,7,7.0
+yozakurafubuki,夜桜吹雪,よざくらふぶき / Yosakura Fubuki,FTR,9,9.4
+dreamgoeson,Dream goes on,どりーむごーずおん,PST,1,1.5
+dreamgoeson,Dream goes on,どりーむごーずおん,PRS,5,5.0
+dreamgoeson,Dream goes on,どりーむごーずおん,FTR,7+,7.8
+journey,Journey,じゃーにー,PST,3,3.0
+journey,Journey,じゃーにー,PRS,6,6.0
+journey,Journey,じゃーにー,FTR,9,9.1
+specta,Specta,すぺくた,PST,3,3.5
+specta,Specta,すぺくた,PRS,6,6.5
+specta,Specta,すぺくた,FTR,9,9.4
+quon_feryquitous,Quon (Feryquitous),くおん,PST,4,4.0
+quon_feryquitous,Quon (Feryquitous),くおん,PRS,6,6.5
+quon_feryquitous,Quon (Feryquitous),くおん,FTR,9,9.6
+silentrush,Silent Rush,さいれんとらっしゅ,PST,2,2.5
+silentrush,Silent Rush,さいれんとらっしゅ,PRS,5,5.0
+silentrush,Silent Rush,さいれんとらっしゅ,FTR,8,8.6
+strongholds,Strongholds,すとろんぐほーるず,PST,2,2.5
+strongholds,Strongholds,すとろんぐほーるず,PRS,5,5.0
+strongholds,Strongholds,すとろんぐほーるず,FTR,9,9.2
+nexttoyou,next to you,ねくすととぅーゆー,PST,4,4.5
+nexttoyou,next to you,ねくすととぅーゆー,PRS,7,7.0
+nexttoyou,next to you,ねくすととぅーゆー,FTR,8+,8.8
+nexttoyou,next to you,ねくすととぅーゆー,BYD,9,9.6
+carminescythe,carmine:scythe,かーまいんさいず,PST,4,4.0
+carminescythe,carmine:scythe,かーまいんさいず,PRS,7+,7.8
+carminescythe,carmine:scythe,かーまいんさいず,FTR,9,9.6
+callmyname,Call My Name feat. Yukacco,こーるまいねーむ,PST,3,3.5
+callmyname,Call My Name feat. Yukacco,こーるまいねーむ,PRS,6,6.0
+callmyname,Call My Name feat. Yukacco,こーるまいねーむ,FTR,8+,8.7
+mazenine,九番目の迷路,きゅうばんめのめいろ / Maze No.9,PST,3,3.0
+mazenine,九番目の迷路,きゅうばんめのめいろ / Maze No.9,PRS,3,3.5
+mazenine,九番目の迷路,きゅうばんめのめいろ / Maze No.9,FTR,8+,8.9
+hikari,光,ひかり / Hikari,PST,2,2.5
+hikari,光,ひかり / Hikari,PRS,6,6.0
+hikari,光,ひかり / Hikari,FTR,8,8.1
+stager,STAGER (ALL STAGE CLEAR),すてーじゃーおーるすてーじくりあー,PST,3,3.0
+stager,STAGER (ALL STAGE CLEAR),すてーじゃーおーるすてーじくりあー,PRS,6,6.5
+stager,STAGER (ALL STAGE CLEAR),すてーじゃーおーるすてーじくりあー,FTR,9,9.5
+hallofmirrors,Hall of Mirrors,ほーるおぶみらーず,PST,3,3.0
+hallofmirrors,Hall of Mirrors,ほーるおぶみらーず,PRS,5,5.5
+hallofmirrors,Hall of Mirrors,ほーるおぶみらーず,FTR,8,8.2
+astraltale,Astral tale,あすとらるてーる,PST,4,4.5
+astraltale,Astral tale,あすとらるてーる,PRS,7,7.0
+astraltale,Astral tale,あすとらるてーる,FTR,9,9.6
+phantasia,Phantasia,ふぁんたじあ,PST,4,4.0
+phantasia,Phantasia,ふぁんたじあ,PRS,5,5.5
+phantasia,Phantasia,ふぁんたじあ,FTR,9,9.2
+empireofwinter,Empire of Winter,えんぱいあおぶうぃんたー,PST,3,3.5
+empireofwinter,Empire of Winter,えんぱいあおぶうぃんたー,PRS,6,6.5
+empireofwinter,Empire of Winter,えんぱいあおぶうぃんたー,FTR,9,9.1
+merlin,MERLIN,まーりん,PST,3,3.0
+merlin,MERLIN,まーりん,PRS,5,5.5
+merlin,MERLIN,まーりん,FTR,8+,8.9
+merlin,MERLIN,まーりん,BYD,9,9.4
+solitarydream,虚空の夢,こくうのゆめ / Solitary Dream,PST,4,4.0
+solitarydream,虚空の夢,こくうのゆめ / Solitary Dream,PRS,7,7.0
+solitarydream,虚空の夢,こくうのゆめ / Solitary Dream,FTR,8+,8.8
+antithese,Antithese,あんちてーぜ,PST,2,2.0
+antithese,Antithese,あんちてーぜ,PRS,5,5.0
+antithese,Antithese,あんちてーぜ,FTR,8+,8.8
+antithese,Antithese,あんちてーぜ,BYD,9,9.6
+dottodot,Dot to Dot feat. shully,どっととぅーどっと,PST,3,3.0
+dottodot,Dot to Dot feat. shully,どっととぅーどっと,PRS,6,6.0
+dottodot,Dot to Dot feat. shully,どっととぅーどっと,FTR,8,8.3
+vindication,Vindication,ゔぃんでぃけーしょん,PST,4,4.0
+vindication,Vindication,ゔぃんでぃけーしょん,PRS,6,6.5
+vindication,Vindication,ゔぃんでぃけーしょん,FTR,9,9.6
+chelsea,Chelsea,ちぇるしー,PST,3,3.0
+chelsea,Chelsea,ちぇるしー,PRS,6,6.0
+chelsea,Chelsea,ちぇるしー,FTR,8+,8.9
+aiueoon,AI[UE]OON,あいうえおーん,PST,3,3.5
+aiueoon,AI[UE]OON,あいうえおーん,PRS,6,6.5
+aiueoon,AI[UE]OON,あいうえおーん,FTR,9,9.4
+melodyoflove,迷える音色は恋の唄,まよえるねいろはこいのうた / A Wandering Melody of Love,PST,3,3.5
+melodyoflove,迷える音色は恋の唄,まよえるねいろはこいのうた / A Wandering Melody of Love,PRS,7,7.5
+melodyoflove,迷える音色は恋の唄,まよえるねいろはこいのうた / A Wandering Melody of Love,FTR,9,9.6
+tiemedowngently,Tie me down gently,たいみーだうんじぇんとりー,PST,3,3.0
+tiemedowngently,Tie me down gently,たいみーだうんじぇんとりー,PRS,5,5.5
+tiemedowngently,Tie me down gently,たいみーだうんじぇんとりー,FTR,8,8.3
+avantraze,Avant Raze,あばんとれいず,PST,3,3.5
+avantraze,Avant Raze,あばんとれいず,PRS,6,6.5
+avantraze,Avant Raze,あばんとれいず,FTR,9,9.6
+equilibrium,Equilibrium,えくりぶりうむ,PST,3,3.5
+equilibrium,Equilibrium,えくりぶりうむ,PRS,6,6.5
+equilibrium,Equilibrium,えくりぶりうむ,FTR,9,9.4
+givemeanightmare,Give Me a Nightmare,ぎぶみーあないとめあ,PST,3,3.5
+givemeanightmare,Give Me a Nightmare,ぎぶみーあないとめあ,PRS,5,5.5
+givemeanightmare,Give Me a Nightmare,ぎぶみーあないとめあ,FTR,8+,8.9
+gekka,Gekka (Short Version),げっか,PST,4,4.0
+gekka,Gekka (Short Version),げっか,PRS,6,6.5
+gekka,Gekka (Short Version),げっか,FTR,8,8.6
+vividtheory,Vivid Theory,びびっどせおりー,PST,2,2.0
+vividtheory,Vivid Theory,びびっどせおりー,PRS,5,5.0
+vividtheory,Vivid Theory,びびっどせおりー,FTR,8+,8.8
+onefr,1F√,いふるーと,PST,2,2.5
+onefr,1F√,いふるーと,PRS,6,6.5
+onefr,1F√,いふるーと,FTR,8,8.2
+faintlight,Faint Light (Arcaea Edit),ふぇいんとらいと,PST,3,3.0
+faintlight,Faint Light (Arcaea Edit),ふぇいんとらいと,PRS,6,6.0
+faintlight,Faint Light (Arcaea Edit),ふぇいんとらいと,FTR,9,9.1
+feelssoright,Feels So Right feat. Renko,ふぃーるずそーらいと,PST,3,3.5
+feelssoright,Feels So Right feat. Renko,ふぃーるずそーらいと,PRS,6,6.5
+feelssoright,Feels So Right feat. Renko,ふぃーるずそーらいと,FTR,9,9.3
+mahoroba,MAHOROBA,まほろば,PST,3,3.0
+mahoroba,MAHOROBA,まほろば,PRS,6,6.5
+mahoroba,MAHOROBA,まほろば,FTR,9,9.5
+crossover,CROSS†OVER,くろすおーばー,PST,4,4.0
+crossover,CROSS†OVER,くろすおーばー,PRS,6,6.5
+crossover,CROSS†OVER,くろすおーばー,FTR,9,9.4
+lapis,Lapis,らぴす,PST,2,2.0
+lapis,Lapis,らぴす,PRS,6,6.0
+lapis,Lapis,らぴす,FTR,9,9.4
+alicealamode,Alice à la mode,ありすあらもーど / alice a la mode,PST,2,2.5
+alicealamode,Alice à la mode,ありすあらもーど / alice a la mode,PRS,6,6.5
+alicealamode,Alice à la mode,ありすあらもーど / alice a la mode,FTR,9,9.2
+alicessuitcase,Alice's Suitcase,ありすずすーつけーす,PST,3,3.5
+alicessuitcase,Alice's Suitcase,ありすずすーつけーす,PRS,6,6.0
+alicessuitcase,Alice's Suitcase,ありすずすーつけーす,FTR,9,9.1
+jump,Jump,じゃんぷ,PST,4,4.0
+jump,Jump,じゃんぷ,PRS,6,6.0
+jump,Jump,じゃんぷ,FTR,9,9.0
+besideyou,Beside You,びさいどゆー,PST,2,2.5
+besideyou,Beside You,びさいどゆー,PRS,6,6.0
+besideyou,Beside You,びさいどゆー,FTR,8+,8.7
+lazyaddiction,Lazy Addiction,れいじーあでぃくしょん,PST,2,2.5
+lazyaddiction,Lazy Addiction,れいじーあでぃくしょん,PRS,6,6.0
+lazyaddiction,Lazy Addiction,れいじーあでぃくしょん,FTR,9,9.6
+aprilshowers,四月の雨,しがつのあめ / April showers,PST,2,2.0
+aprilshowers,四月の雨,しがつのあめ / April showers,PRS,5,5.5
+aprilshowers,四月の雨,しがつのあめ / April showers,FTR,8,8.6
+glow,Glow,ぐろー,PST,4,4.0
+glow,Glow,ぐろー,PRS,7,7.5
+glow,Glow,ぐろー,FTR,9,9.3
+enchantedlove,enchanted love,えんちゃんてっどらぶ,PST,2,2.0
+enchantedlove,enchanted love,えんちゃんてっどらぶ,PRS,4,4.5
+enchantedlove,enchanted love,えんちゃんてっどらぶ,FTR,8,8.6
+bassline,ベースラインやってる？ｗ,Can I Friend You on Bassbook? Lol,PST,3,3.0
+bassline,ベースラインやってる？ｗ,Can I Friend You on Bassbook? Lol,PRS,6,6.5
+bassline,ベースラインやってる？ｗ,Can I Friend You on Bassbook? Lol,FTR,9,9.3
+lifeispiano,Life is PIANO,らいふいずぴあの,PST,3,3.5
+lifeispiano,Life is PIANO,らいふいずぴあの,PRS,6,6.0
+lifeispiano,Life is PIANO,らいふいずぴあの,FTR,9,9.1
+paperwitch,Paper Witch,ぺーぱーうぃっち,PST,2,2.0
+paperwitch,Paper Witch,ぺーぱーうぃっち,PRS,5,5.0
+paperwitch,Paper Witch,ぺーぱーうぃっち,FTR,8+,8.7
+crystalgravity,Crystal Gravity,くりすたるぐらびてぃ,PST,3,3.5
+crystalgravity,Crystal Gravity,くりすたるぐらびてぃ,PRS,6,6.5
+crystalgravity,Crystal Gravity,くりすたるぐらびてぃ,FTR,9,9.4
+coastalhighway,Coastal Highway,こーすたるはいうぇい,PST,3,3.0
+coastalhighway,Coastal Highway,こーすたるはいうぇい,PRS,6,6.0
+coastalhighway,Coastal Highway,こーすたるはいうぇい,FTR,9,9.1
+odysseia,ΟΔΥΣΣΕΙΑ,おでゅっせいあ / odysseia,PST,4,4.0
+odysseia,ΟΔΥΣΣΕΙΑ,おでゅっせいあ / odysseia,PRS,7+,7.8
+odysseia,ΟΔΥΣΣΕΙΑ,おでゅっせいあ / odysseia,FTR,9,9.5
+turbocharger,Turbocharger,たーぼちゃーじゃー,PST,2,2.5
+turbocharger,Turbocharger,たーぼちゃーじゃー,PRS,6,6.0
+turbocharger,Turbocharger,たーぼちゃーじゃー,FTR,9,9.0
+withu,with U,うぃずゆー,PST,2,2.5
+withu,with U,うぃずゆー,PRS,6,6.5
+withu,with U,うぃずゆー,FTR,9,9.4
+letyoudivermx,Let you DIVE! (nitro rmx),れっとゆーだいぶないとろりみっくす,PST,3,3.0
+letyoudivermx,Let you DIVE! (nitro rmx),れっとゆーだいぶないとろりみっくす,PRS,6,6.5
+letyoudivermx,Let you DIVE! (nitro rmx),れっとゆーだいぶないとろりみっくす,FTR,9,9.4
+eveninginscarlet,緋纏いの宵,ひまといのよい / Evening in Scarlet,PST,4,4.0
+eveninginscarlet,緋纏いの宵,ひまといのよい / Evening in Scarlet,PRS,7,7.0
+eveninginscarlet,緋纏いの宵,ひまといのよい / Evening in Scarlet,FTR,9,9.5
+bluecomet,blue comet,ぶるーこめっと,PST,3,3.5
+bluecomet,blue comet,ぶるーこめっと,PRS,5,5.0
+bluecomet,blue comet,ぶるーこめっと,FTR,8,8.2
+cosmica,Cosmica,こすみか,PST,2,2.5
+cosmica,Cosmica,こすみか,PRS,5,5.0
+cosmica,Cosmica,こすみか,FTR,8+,8.8
+firstsnow,First Snow,ふぁーすとすのう,PST,2,2.5
+firstsnow,First Snow,ふぁーすとすのう,PRS,4,4.5
+firstsnow,First Snow,ふぁーすとすのう,FTR,7+,7.8
+bluerose,Blue Rose,ぶるーろーず,PST,2,2.0
+bluerose,Blue Rose,ぶるーろーず,PRS,6,6.0
+bluerose,Blue Rose,ぶるーろーず,FTR,9,9.1
+blockedlibrary,Blocked Library,ぶろっくどらいぶらりー,PST,3,3.5
+blockedlibrary,Blocked Library,ぶろっくどらいぶらりー,PRS,6,6.5
+blockedlibrary,Blocked Library,ぶろっくどらいぶらりー,FTR,9,9.3
+lightsofmuse,Lights of Muse,らいとおぶみゅーず,PST,2,2.5
+lightsofmuse,Lights of Muse,らいとおぶみゅーず,PRS,6,6.0
+lightsofmuse,Lights of Muse,らいとおぶみゅーず,FTR,8+,8.9
+finalstep,Final Step!,ふぁいなるすてっぷ,PST,3,3.5
+finalstep,Final Step!,ふぁいなるすてっぷ,PRS,6,6.5
+finalstep,Final Step!,ふぁいなるすてっぷ,FTR,9,9.4
+internetoverdose,INTERNET OVERDOSE,いんたーねっとおーばーどーず,PST,3,3.0
+internetoverdose,INTERNET OVERDOSE,いんたーねっとおーばーどーず,PRS,6,6.5
+internetoverdose,INTERNET OVERDOSE,いんたーねっとおーばーどーず,FTR,8,8.4
+headbonkache,Head BONK ache,へっどぼんくえいく,PST,4,4.0
+headbonkache,Head BONK ache,へっどぼんくえいく,PRS,7,7.0
+headbonkache,Head BONK ache,へっどぼんくえいく,FTR,9,9.4
+prism,Prism,ぷりずむ,PST,2,2.0
+prism,Prism,ぷりずむ,PRS,5,5.0
+prism,Prism,ぷりずむ,FTR,8,8.0
+picopicotranslation,ピコPico*とらんすれーしょんっ！,ぴこぴことらんすれーしょんっ / PICO-Pico-Translation!,PST,2,2.0
+picopicotranslation,ピコPico*とらんすれーしょんっ！,ぴこぴことらんすれーしょんっ / PICO-Pico-Translation!,PRS,6,6.0
+picopicotranslation,ピコPico*とらんすれーしょんっ！,ぴこぴことらんすれーしょんっ / PICO-Pico-Translation!,FTR,9,9.4
+kokoro,心,こころ / Heart,PST,1,1.0
+kokoro,心,こころ / Heart,PRS,5,5.0
+kokoro,心,こころ / Heart,FTR,9,9.6
+cocorocosmetic,cocoro*cosmetic,こころこすめてぃっく,PST,3,3.0
+cocorocosmetic,cocoro*cosmetic,こころこすめてぃっく,PRS,7,7.0
+cocorocosmetic,cocoro*cosmetic,こころこすめてぃっく,FTR,9,9.2
+tsukinimurakumo,月に叢雲華に風,"つきにむらくもはなにかぜ / Tsuki ni Murakumo, Hana ni Kaze",PST,3,3.0
+tsukinimurakumo,月に叢雲華に風,"つきにむらくもはなにかぜ / Tsuki ni Murakumo, Hana ni Kaze",PRS,6,6.0
+tsukinimurakumo,月に叢雲華に風,"つきにむらくもはなにかぜ / Tsuki ni Murakumo, Hana ni Kaze",FTR,8+,8.7
+mantis,MANTIS (Arcaea Ultra-Bloodrush VIP),まんてぃす,PST,3,3.0
+mantis,MANTIS (Arcaea Ultra-Bloodrush VIP),まんてぃす,PRS,7,7.0
+mantis,MANTIS (Arcaea Ultra-Bloodrush VIP),まんてぃす,FTR,9,9.4
+cycles,CYCLES,さいくるす,PST,2,2.0
+cycles,CYCLES,さいくるす,PRS,5,5.0
+cycles,CYCLES,さいくるす,FTR,8+,8.8
+cosmopop,コスモポップファンクラブ,Cosmo Pop Funclub,PST,2,2.5
+cosmopop,コスモポップファンクラブ,Cosmo Pop Funclub,PRS,6,6.0
+cosmopop,コスモポップファンクラブ,Cosmo Pop Funclub,FTR,8+,8.8
+lostemotion,Lost Emotion feat. nomico,ろすとえもーしょん,PST,3,3.5
+lostemotion,Lost Emotion feat. nomico,ろすとえもーしょん,PRS,7,7.0
+lostemotion,Lost Emotion feat. nomico,ろすとえもーしょん,FTR,9,9.3
+gimmick,GIMMICK,ぎみっく,PST,2,2.5
+gimmick,GIMMICK,ぎみっく,PRS,6,6.5
+gimmick,GIMMICK,ぎみっく,FTR,9,9.5
+galacticlove,Galactic Love,ぎゃらくてぃっくらぶ,PST,3,3.0
+galacticlove,Galactic Love,ぎゃらくてぃっくらぶ,PRS,6,6.5
+galacticlove,Galactic Love,ぎゃらくてぃっくらぶ,FTR,9,9.0
+lawlesspoint,無法地点,むほうちてん / Lawless Point,PST,3,3.0
+lawlesspoint,無法地点,むほうちてん / Lawless Point,PRS,6,6.0
+lawlesspoint,無法地点,むほうちてん / Lawless Point,FTR,9,9.0
+bulletwaiting,Bullet Waiting for Me (James Landino remix),ばれっとうぇいてぃんぐふぉーみーじぇーむずらんでぃーのりみっくす,PST,2,2.5
+bulletwaiting,Bullet Waiting for Me (James Landino remix),ばれっとうぇいてぃんぐふぉーみーじぇーむずらんでぃーのりみっくす,PRS,4,4.5
+bulletwaiting,Bullet Waiting for Me (James Landino remix),ばれっとうぇいてぃんぐふぉーみーじぇーむずらんでぃーのりみっくす,FTR,8,8.1
+usedtobe,Used to be,ゆーすどとぅーびー,PST,4,4.0
+usedtobe,Used to be,ゆーすどとぅーびー,PRS,6,6.5
+usedtobe,Used to be,ゆーすどとぅーびー,FTR,9,9.2
+syuten,syūten,しゅうてん / syuten,PST,2,2.0
+syuten,syūten,しゅうてん / syuten,PRS,5,5.0
+syuten,syūten,しゅうてん / syuten,FTR,8,8.5
+drg,DRG,でぃーあーるじー,PST,3,3.5
+drg,DRG,でぃーあーるじー,PRS,7,7.0
+drg,DRG,でぃーあーるじー,FTR,9,9.4
+waitfordawn,WAIT FOR DAWN,うぇいとふぉーどーん,PST,2,2.5
+waitfordawn,WAIT FOR DAWN,うぇいとふぉーどーん,PRS,7+,7.8
+waitfordawn,WAIT FOR DAWN,うぇいとふぉーどーん,FTR,8+,8.7
+ravenspride,レイヴンズ・プライド,Raven's Pride,PST,3,3.0
+ravenspride,レイヴンズ・プライド,Raven's Pride,PRS,7,7.0
+ravenspride,レイヴンズ・プライド,Raven's Pride,FTR,9,9.4
+dynitikos,Dynitikós,でぃにてぃこす / dynitikos,PST,4,4.0
+dynitikos,Dynitikós,でぃにてぃこす / dynitikos,PRS,7,7.5
+dynitikos,Dynitikós,でぃにてぃこす / dynitikos,FTR,9,9.5
+primevaltexture,Primeval Texture,ぷらいみーばるてくすちゃ,PST,3,3.0
+primevaltexture,Primeval Texture,ぷらいみーばるてくすちゃ,PRS,7,7.5
+primevaltexture,Primeval Texture,ぷらいみーばるてくすちゃ,FTR,9,9.0
+fantasy,FANTA5Y,ふぁんたじー / fantasy,PST,3,3.0
+fantasy,FANTA5Y,ふぁんたじー / fantasy,PRS,7,7.0
+fantasy,FANTA5Y,ふぁんたじー / fantasy,FTR,9,9.4
+transientspace,Transient Space,とらんしえんとすぺーす,PST,2,2.5
+transientspace,Transient Space,とらんしえんとすぺーす,PRS,7,7.0
+transientspace,Transient Space,とらんしえんとすぺーす,FTR,9,9.5
+stratoliner,Stratoliner,すとらとらいなー,PST,3,3.5
+stratoliner,Stratoliner,すとらとらいなー,PRS,6,6.5
+stratoliner,Stratoliner,すとらとらいなー,FTR,9,9.6
+aloneandlorn,アローンアンドローン,Alone & Lorn,PST,3,3.0
+aloneandlorn,アローンアンドローン,Alone & Lorn,PRS,6,6.5
+aloneandlorn,アローンアンドローン,Alone & Lorn,FTR,9,9.6
+felys,felys final remix,ふぇりすふぁいなるりみっくす,PST,3,3.0
+felys,felys final remix,ふぇりすふぁいなるりみっくす,PRS,6,6.5
+felys,felys final remix,ふぇりすふぁいなるりみっくす,FTR,9,9.5
+onandon,On And On!! feat. Jenga,おんあんどおん,PST,3,3.0
+onandon,On And On!! feat. Jenga,おんあんどおん,PRS,7,7.0
+onandon,On And On!! feat. Jenga,おんあんどおん,FTR,9,9.5
+hellohell,HELLOHELL,はろーへる,PST,2,2.5
+hellohell,HELLOHELL,はろーへる,PRS,5,5.0
+hellohell,HELLOHELL,はろーへる,FTR,7,7.5
+hellohell,HELLOHELL,はろーへる,ETR,9,9.3
+ichirin,〇、,いちりん / ichirin,PST,2,2.5
+ichirin,〇、,いちりん / ichirin,PRS,6,6.5
+ichirin,〇、,いちりん / ichirin,FTR,9,9.5
+leaveallbehind,Leave All Behind,りーぶおーるびはいんど,PST,2,2.0
+leaveallbehind,Leave All Behind,りーぶおーるびはいんど,PRS,5,5.5
+leaveallbehind,Leave All Behind,りーぶおーるびはいんど,FTR,9,9.2
+floatingworld,Floating World,ふろーてぃんぐわーるど,PST,3,3.0
+floatingworld,Floating World,ふろーてぃんぐわーるど,PRS,7,7.0
+floatingworld,Floating World,ふろーてぃんぐわーるど,FTR,9,9.3
+signof,"Sign of ""10.5km""",さいんおぶてんぽいんとふぁいぶきろめーとる,PST,3,3.0
+signof,"Sign of ""10.5km""",さいんおぶてんぽいんとふぁいぶきろめーとる,PRS,6,6.5
+signof,"Sign of ""10.5km""",さいんおぶてんぽいんとふぁいぶきろめーとる,FTR,9,9.2
+invain,In Vain,いんべいん,PST,3,3.5
+invain,In Vain,いんべいん,PRS,6,6.5
+invain,In Vain,いんべいん,FTR,9,9.5
+ashenboundary,Ashen 6oundary,あっしぇんばうんだりー / ashen boundary,PST,4,4.5
+ashenboundary,Ashen 6oundary,あっしぇんばうんだりー / ashen boundary,PRS,7+,7.8
+ashenboundary,Ashen 6oundary,あっしぇんばうんだりー / ashen boundary,FTR,9+,9.9
+epitaxy,epitaxy,えぴたくしー,PST,3,3.0
+epitaxy,epitaxy,えぴたくしー,PRS,6,6.0
+epitaxy,epitaxy,えぴたくしー,FTR,8,8.6
+epitaxy,epitaxy,えぴたくしー,ETR,9,9.6
+furetemitai,フレテミタイ,FURETE-MITAI,PST,2,2.5
+furetemitai,フレテミタイ,FURETE-MITAI,PRS,6,6.0
+furetemitai,フレテミタイ,FURETE-MITAI,FTR,8,8.4
+furetemitai,フレテミタイ,FURETE-MITAI,ETR,9,9.4
+prayer,プレヤ,Prayer,PST,2,2.5
+prayer,プレヤ,Prayer,PRS,5,5.5
+prayer,プレヤ,Prayer,FTR,8,8.2
+prayer,プレヤ,Prayer,ETR,9,9.1
+astralexe,astral.exe,あすとらるどっとえぐぜ,PST,3,3.0
+astralexe,astral.exe,あすとらるどっとえぐぜ,PRS,6,6.0
+astralexe,astral.exe,あすとらるどっとえぐぜ,FTR,9,9.5
+heartache,心の痛み,はーとえいく / Heartache,PST,1,1.5
+heartache,心の痛み,はーとえいく / Heartache,PRS,4,4.5
+heartache,心の痛み,はーとえいく / Heartache,FTR,7,7.5
+heartache,心の痛み,はーとえいく / Heartache,ETR,8+,8.7
+deathbyglamour,華麗なる死闘,Death By Glamour,PST,2,2.5
+deathbyglamour,華麗なる死闘,Death By Glamour,PRS,5,5.0
+deathbyglamour,華麗なる死闘,Death By Glamour,FTR,7+,7.8
+deathbyglamour,華麗なる死闘,Death By Glamour,ETR,9,9.4
+ladymadestar,Ladymade Star,れでぃーめいどすたー,PST,2,2.5
+ladymadestar,Ladymade Star,れでぃーめいどすたー,PRS,6,6.5
+ladymadestar,Ladymade Star,れでぃーめいどすたー,FTR,8,8.4
+ladymadestar,Ladymade Star,れでぃーめいどすたー,ETR,9,9.2
+endmoonlight,End of The Moonlight,えんどおぶざむーんらいと,PST,3,3.0
+endmoonlight,End of The Moonlight,えんどおぶざむーんらいと,PRS,5,5.5
+endmoonlight,End of The Moonlight,えんどおぶざむーんらいと,FTR,9,9.5
+someday,Someday,さむでい,PST,3,3.0
+someday,Someday,さむでい,PRS,6,6.0
+someday,Someday,さむでい,FTR,9,9.5
+iwantyou,I want You,あいうぉんとゆー,PST,3,3.0
+iwantyou,I want You,あいうぉんとゆー,PRS,5,5.5
+iwantyou,I want You,あいうぉんとゆー,FTR,8,8.3
+iwantyou,I want You,あいうぉんとゆー,ETR,9,9.4
+seethelights,See the Lights!,しーざらいつ,PST,3,3.5
+seethelights,See the Lights!,しーざらいつ,PRS,6,6.5
+seethelights,See the Lights!,しーざらいつ,FTR,8,8.6
+seethelights,See the Lights!,しーざらいつ,ETR,9,9.6
+factorder,Factorder,ふぁくとーだー,PST,2,2.5
+factorder,Factorder,ふぁくとーだー,PRS,6,6.5
+factorder,Factorder,ふぁくとーだー,FTR,8,8.6
+factorder,Factorder,ふぁくとーだー,ETR,9,9.6
+violaillyria,Viola Illyria,ゔぃおらいりゅりあ,PST,2,2.5
+violaillyria,Viola Illyria,ゔぃおらいりゅりあ,PRS,6,6.5
+violaillyria,Viola Illyria,ゔぃおらいりゅりあ,FTR,9,9.5
+awakening,始マリノ詩,はじまりのうた / Wake in Hour,PST,2,2.5
+awakening,始マリノ詩,はじまりのうた / Wake in Hour,PRS,5,5.5
+awakening,始マリノ詩,はじまりのうた / Wake in Hour,FTR,7,7.5
+awakening,始マリノ詩,はじまりのうた / Wake in Hour,ETR,8+,8.7
+mod,mod,もっど,PST,3,3.5
+mod,mod,もっど,PRS,6,6.5
+mod,mod,もっど,FTR,9,9.4
+undefined,undefined,あんでふぁいんど,PST,3,3.5
+undefined,undefined,あんでふぁいんど,PRS,6,6.0
+undefined,undefined,あんでふぁいんど,FTR,9,9.4
+omajinai,おまじない,OMAJINAI,PST,2,2.5
+omajinai,おまじない,OMAJINAI,PRS,7,7.0
+omajinai,おまじない,OMAJINAI,FTR,9,9.4
+onestepcloser,One Step Closer,わんすてっぷくろーさー,PST,3,3.5
+onestepcloser,One Step Closer,わんすてっぷくろーさー,PRS,7,7.0
+onestepcloser,One Step Closer,わんすてっぷくろーさー,FTR,9,9.5
+thirdavenue,3rd Avenue,さーどあべにゅー,PST,3,3.0
+thirdavenue,3rd Avenue,さーどあべにゅー,PRS,8,8.1
+thirdavenue,3rd Avenue,さーどあべにゅー,FTR,9,9.2
+spiderdance,スパイダーダンス,Spider Dance,PST,2,2.5
+spiderdance,スパイダーダンス,Spider Dance,PRS,5,5.5
+spiderdance,スパイダーダンス,Spider Dance,FTR,7+,7.8
+spiderdance,スパイダーダンス,Spider Dance,ETR,9,9.5
+sacrosanct,⊥⊬,さくろさんくと / sacrosanct,PST,6,6.5
+sacrosanct,⊥⊬,さくろさんくと / sacrosanct,PRS,9,9.6
+sacrosanct,⊥⊬,さくろさんくと / sacrosanct,FTR,10+,10.7
+chateaudecartes,Château de cartes,しゃとーどかると / Chateau,PST,4,4.5
+chateaudecartes,Château de cartes,しゃとーどかると / Chateau,PRS,7+,7.8
+chateaudecartes,Château de cartes,しゃとーどかると / Chateau,FTR,9,9.4
+chateaudecartes,Château de cartes,しゃとーどかると / Chateau,ETR,10,10.3
+voyagetofuture,Voyage to the Future,ぼやーじゅとぅざふゅーちゃー,PST,2,2.5
+voyagetofuture,Voyage to the Future,ぼやーじゅとぅざふゅーちゃー,PRS,5,5.5
+voyagetofuture,Voyage to the Future,ぼやーじゅとぅざふゅーちゃー,FTR,7+,7.8
+voyagetofuture,Voyage to the Future,ぼやーじゅとぅざふゅーちゃー,ETR,9,9.4
+ran,蘭,らん / Ran,PST,3,3.5
+ran,蘭,らん / Ran,PRS,6,6.5
+ran,蘭,らん / Ran,FTR,8+,8.9
+ran,蘭,らん / Ran,ETR,9+,9.8
+etherdrive,Ether Drive,いーさーどらいぶ,PST,3,3.5
+etherdrive,Ether Drive,いーさーどらいぶ,PRS,6,6.5
+etherdrive,Ether Drive,いーさーどらいぶ,FTR,8+,8.8
+etherdrive,Ether Drive,いーさーどらいぶ,ETR,10,10.3
+schrago,Schra Go (Uchina Time),しゅらごー,PST,4,4.5
+schrago,Schra Go (Uchina Time),しゅらごー,PRS,7,7.5
+schrago,Schra Go (Uchina Time),しゅらごー,FTR,9,9.4
+schrago,Schra Go (Uchina Time),しゅらごー,ETR,10,10.2
+fatality,Fatality,ふぇいたりてぃ,PST,4,4.5
+fatality,Fatality,ふぇいたりてぃ,PRS,7+,7.8
+fatality,Fatality,ふぇいたりてぃ,FTR,9,9.5
+fatality,Fatality,ふぇいたりてぃ,ETR,10,10.4
+parallax,Parallax,ぱららっくす,PST,5,5.5
+parallax,Parallax,ぱららっくす,PRS,8,8.4
+parallax,Parallax,ぱららっくす,FTR,9+,9.9
+parallax,Parallax,ぱららっくす,ETR,11,11.3
+trickmaster,Tr!cK Ma?tEr,とりっくますたー / trick master,PST,4,4.5
+trickmaster,Tr!cK Ma?tEr,とりっくますたー / trick master,PRS,7+,7.8
+trickmaster,Tr!cK Ma?tEr,とりっくますたー / trick master,FTR,9,9.6
+trickmaster,Tr!cK Ma?tEr,とりっくますたー / trick master,ETR,10,10.5
+renegade_arknights,Renegade (Arknights),れねげーど,PST,2,2.5
+renegade_arknights,Renegade (Arknights),れねげーど,PRS,5,5.0
+renegade_arknights,Renegade (Arknights),れねげーど,FTR,7+,7.8
+renegade_arknights,Renegade (Arknights),れねげーど,ETR,9,9.0
+missyou,Miss You,みすゆー,PST,2,2.0
+missyou,Miss You,みすゆー,PRS,5,5.5
+missyou,Miss You,みすゆー,FTR,8,8.4
+speedoflight,Speed of Light,すぴーどおぶらいと,PST,2,2.5
+speedoflight,Speed of Light,すぴーどおぶらいと,PRS,5,5.0
+speedoflight,Speed of Light,すぴーどおぶらいと,FTR,7+,7.8
+speedoflight,Speed of Light,すぴーどおぶらいと,ETR,9,9.3
+fadingsky,Fading Sky,ふぇいでぃんぐすかい,PST,3,3.5
+fadingsky,Fading Sky,ふぇいでぃんぐすかい,PRS,6,6.5
+fadingsky,Fading Sky,ふぇいでぃんぐすかい,FTR,8,8.5
+fadingsky,Fading Sky,ふぇいでぃんぐすかい,ETR,9+,9.8
+radiant,Radiant,れいでぃあんと,PST,3,3.5
+radiant,Radiant,れいでぃあんと,PRS,6,6.5
+radiant,Radiant,れいでぃあんと,FTR,8+,8.8
+radiant,Radiant,れいでぃあんと,ETR,10,10.0
+alive,ALIVE,あらいぶ,PST,4,4.5
+alive,ALIVE,あらいぶ,PRS,7+,7.8
+alive,ALIVE,あらいぶ,FTR,10,10.2
+hascome,......已至。,もうすでに,PST,4,4.0
+hascome,......已至。,もうすでに,PRS,7,7.5
+hascome,......已至。,もうすでに,FTR,9,9.2
+hascome,......已至。,もうすでに,ETR,10,10.1
+opspectheme,Operation Spectrum Battle Theme,おぺれーしょんすぺくとらむばとるてーま,PST,4,4.0
+opspectheme,Operation Spectrum Battle Theme,おぺれーしょんすぺくとらむばとるてーま,PRS,7,7.0
+opspectheme,Operation Spectrum Battle Theme,おぺれーしょんすぺくとらむばとるてーま,FTR,9,9.6
+opspectheme,Operation Spectrum Battle Theme,おぺれーしょんすぺくとらむばとるてーま,ETR,10+,10.8
+somniomancer,Somniomancer [null set],そむにおまんさーぬるせっと,PST,5,5.0
+somniomancer,Somniomancer [null set],そむにおまんさーぬるせっと,PRS,8,8.2
+somniomancer,Somniomancer [null set],そむにおまんさーぬるせっと,FTR,9+,9.9
+somniomancer,Somniomancer [null set],そむにおまんさーぬるせっと,ETR,10+,10.9

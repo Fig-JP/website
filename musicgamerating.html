@@ -1085,8 +1085,8 @@
 
     <div class="toast" id="toast"></div>
 
-    <script src="js/arcaea-csv.js"></script>
-    <script src="js/phigros-csv.js"></script>
+    <script src="js/arcaea-csv.js?v=20261223"></script>
+    <script src="js/phigros-csv.js?v=20261223"></script>
     <script>
     // =============================================
     //  ゲーム切替
@@ -1339,7 +1339,7 @@
 
     async function loadArcaeaSongDatabase() {
         try {
-            const response = await fetch('data/arcaea.csv', { cache: 'no-cache' });
+            const response = await fetch('data/arcaea.csv?v=20261223', { cache: 'no-cache' });
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
             const rows = ArcaeaCsv.parseDatabase(await response.text());
             const errors = ArcaeaCsv.validateRows(rows);
@@ -1551,7 +1551,7 @@
 
     async function loadPhigrosSongDatabase() {
         try {
-            const response = await fetch('data/phigros.csv', { cache: 'no-cache' });
+            const response = await fetch('data/phigros.csv?v=20261223', { cache: 'no-cache' });
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
             const rows = PhigrosCsv.parseDatabase(await response.text());
             const errors = PhigrosCsv.validateRows(rows);
@@ -1865,6 +1865,15 @@
         localStorage.setItem('fig_best_' + game, JSON.stringify(list));
     }
 
+    // 旧DBでETRと誤記されていたFTR譜面。保存済みスコアと旧CSVの両方を引き継ぐ。
+    function normalizeChartRef(game, chartId, diff, constant) {
+        if (game === 'arcaea' && chartId === 'shades_of_light_in_a_transcendent_realm:ETR' &&
+            Number(constant) === 8.3) {
+            return { chartId: 'shades_of_light_in_a_transcendent_realm:FTR', diff: 'FTR' };
+        }
+        return { chartId, diff };
+    }
+
     // Ver.7.0以前の保存形式は削除せず、TC未保存を「Track Complete」として補完する。
     // スコアと定数が残っている項目だけ新しい小数第3位の単曲PTへ再計算する。
     function migrateArcaeaBestToCurrentPotential() {
@@ -1872,8 +1881,9 @@
         let changed = false;
         const migrated = list.map(entry => {
             const tc = entry.tc !== false;
-            const next = { ...entry, tc };
-            if (entry.tc !== tc) changed = true;
+            const ref = normalizeChartRef('arcaea', entry.chartId, entry.diff, entry.constant);
+            const next = { ...entry, ...ref, tc };
+            if (entry.tc !== tc || entry.chartId !== ref.chartId) changed = true;
             if (entry.score != null && entry.constant != null) {
                 const rate = calcRateFromScore('arcaea', entry.score, entry.constant, tc);
                 if (rate !== null && rate !== entry.rate) {
@@ -2135,11 +2145,10 @@
                     // 対応カラム: name, diff, constant, score, flag
                     if (p.length < 4) continue;
                     const name     = (p[0] || '').trim();
-                    const diff     = (p[1] || '').trim();
                     const constant = p[2] !== '' ? parseFloat(p[2]) : null;
                     const score    = p[3] !== '' ? parseFloat(p[3]) : null;
                     const flag     = parseInt(p[4] ?? 0) || 0;
-                    const chartId  = (p[5] || '').trim();
+                    const { chartId, diff } = normalizeChartRef(game, (p[5] || '').trim(), (p[1] || '').trim(), constant);
                     const trackComplete = game === 'arcaea' ? (p[6] ?? '').trim() !== '0' : true;
                     if (!name || score == null || isNaN(score)) continue;
                     const rate = calcRateFromScore(game, score, constant, trackComplete);

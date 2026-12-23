@@ -113,7 +113,7 @@
             .filter(Boolean);
     }
 
-    function validateRows(rows) {
+    function validateRows(rows, difficulties = DIFFICULTIES) {
         const errors = [];
         const chartKeys = new Map();
         const songMetadata = new Map();
@@ -135,7 +135,7 @@
                 errors.push(`${prefix}: song_id「${songId}」は半角英小文字・数字・_・-で指定してください`);
             }
             if (!title.trim()) errors.push(`${prefix}: titleが空欄です`);
-            if (!DIFFICULTIES.includes(difficulty)) {
+            if (!difficulties.includes(difficulty)) {
                 errors.push(`${prefix}: difficulty「${difficulty || '(空欄)'}」が不正です`);
             }
             if (!hasLevel && hasConstant) {
@@ -222,7 +222,8 @@
     function matchesSearchText(value, query) {
         const target = compactSearchText(value);
         const needle = compactSearchText(query);
-        if (!needle) return true;
+        // 「⊥⊬」や「~_+」のように記号だけの曲名も検索できるようにする。
+        if (!needle) return normalizeSearchText(value).includes(normalizeSearchText(query).trim());
         if (target.includes(needle)) return true;
 
         let needleIndex = 0;
