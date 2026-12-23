@@ -530,7 +530,7 @@
         .diff-BYD { background: #991b1b; color: #fecaca; }
         .diff-INS { background: linear-gradient(135deg, #172554, #0f766e); color: #e0f2fe; }
 
-        /* 楽曲DB（Arcaea / Phigros） */
+        /* 3ゲーム共通の楽曲DB */
         .arcaea-source-card {
             margin-bottom: 20px;
             padding: 16px;
@@ -650,12 +650,18 @@
         .arcaea-chart-button span { color: var(--text-muted); font-size: 0.68rem; }
         .arcaea-manual-help { margin: 0; color: var(--text-muted); font-size: 0.78rem; line-height: 1.6; }
 
-        #arc-constant[readonly], #phi-constant[readonly] {
+        #arc-constant[readonly], #phi-constant[readonly], #tak-constant[readonly] {
             cursor: not-allowed;
             opacity: 0.8;
         }
 
         /* TAKUMI3 */
+        #tak-database-panel { overflow-wrap: anywhere; }
+        #tak-song-name { min-width: 0; }
+        #tak-chart-buttons .arcaea-chart-button { flex: 1 0 112px; }
+        #tak-chart-buttons .arcaea-chart-button.active { background: var(--accent-light); }
+        #tak-chart-buttons strong { font-size: 0.85rem; }
+        #tak-chart-buttons span { font-size: 0.74rem; }
         .diff-Normal   { background: #4ade80; color: #052e16; }
         .diff-Hard     { background: #60a5fa; color: #1e3a5f; }
         .diff-Master   { background: #a855f7; color: white; }
@@ -1008,10 +1014,35 @@
                     oninput="savePlayer('takumi3')">
             </div>
 
+            <div class="arcaea-source-card">
+                <div class="arcaea-source-heading">
+                    <span class="arcaea-source-title">楽曲と譜面を選択</span>
+                    <div class="arcaea-mode-toggle" role="group" aria-label="TAKUMI³譜面定数の入力方法">
+                        <button type="button" class="arcaea-mode-button" id="tak-mode-database"
+                            aria-pressed="false">曲DBから選択</button>
+                        <button type="button" class="arcaea-mode-button active" id="tak-mode-manual"
+                            aria-pressed="true">手動入力</button>
+                    </div>
+                </div>
+                <div id="tak-database-panel" hidden>
+                    <div class="arcaea-search-wrap" id="tak-search-wrap">
+                        <input class="score-input arcaea-search-input" type="search" id="tak-song-search"
+                            autocomplete="off" placeholder="曲名から検索" aria-label="TAKUMI³曲検索"
+                            aria-controls="tak-song-results">
+                        <div class="arcaea-search-results" id="tak-song-results" hidden></div>
+                    </div>
+                    <div class="arcaea-selection" id="tak-selection" hidden>
+                        <div class="arcaea-selected-title" id="tak-selected-title"></div>
+                        <div class="arcaea-chart-buttons" id="tak-chart-buttons" role="group" aria-label="収録譜面"></div>
+                    </div>
+                </div>
+                <div class="arcaea-db-status" id="tak-db-status" role="status">楽曲DBを読み込んでいます…</div>
+            </div>
+
             <div class="input-group">
-                <label class="input-label">譜面定数<span class="hint">例: 34</span></label>
+                <label class="input-label" for="tak-constant">譜面定数<span class="hint" id="tak-constant-hint">例: 15.5</span></label>
                 <input class="score-input" type="number" inputmode="decimal"
-                    id="tak-constant" placeholder="0" step="0.1" min="0" max="50"
+                    id="tak-constant" placeholder="0.0" step="0.1" min="0" max="50"
                     oninput="calcTakumi3()">
             </div>
             <div class="input-group">
@@ -1087,6 +1118,7 @@
 
     <script src="js/arcaea-csv.js?v=20261223"></script>
     <script src="js/phigros-csv.js?v=20261223"></script>
+    <script src="js/takumi3-csv.js?v=20261223"></script>
     <script>
     // =============================================
     //  ゲーム切替
@@ -1681,38 +1713,209 @@
         return               { label: 'F', cls: 'rank-C' };
     }
 
+    // TAKUMI³ 楽曲DB。手入力の記録は譜面定数更新の対象にしない。
+    const takumiChartsById = new Map();
+    let selectedTakumiChartId = null;
+
+    function takumiEntryMatches(entry, linked) {
+        return linked && entry.name === linked.song.title && entry.diff === linked.chart.difficulty &&
+            entry.constant === linked.chart.constant;
+    }
+
+    function refreshTakumiEntry(entry) {
+        const linked = takumiChartsById.get(entry.chartId);
+        if (!linked || entry.score == null) return entry;
+        const { song, chart } = linked;
+        const rate = calcRateFromScore('takumi3', entry.score, chart.constant);
+        if (rate == null || (entry.rate === rate && takumiEntryMatches(entry, linked))) return entry;
+        return { ...entry, name: song.title, diff: chart.difficulty, constant: chart.constant, rate };
+    }
+
+    function initTakumiDatabase() {
+        const field = id => document.getElementById('tak-' + id);
+        const input = field('song-search');
+        const results = field('song-results');
+        const buttons = field('chart-buttons');
+        const constant = field('constant');
+        const status = field('db-status');
+        let songs = [];
+
+        function clearSelection() {
+            selectedTakumiChartId = null;
+            field('selection').hidden = true;
+            field('selected-title').textContent = '';
+            buttons.replaceChildren();
+            field('song-name').value = '';
+            field('diff').value = 'Master';
+            constant.value = '';
+            calcTakumi3();
+        }
+
+        function setMode(database) {
+            field('database-panel').hidden = !database;
+            results.hidden = true;
+            for (const mode of ['database', 'manual']) {
+                const active = (mode === 'database') === database;
+                field('mode-' + mode).classList.toggle('active', active);
+                field('mode-' + mode).setAttribute('aria-pressed', String(active));
+            }
+            constant.readOnly = database;
+            field('song-name').readOnly = database;
+            field('diff').disabled = database;
+            field('constant-hint').textContent = database ? '選択した譜面から自動取得' : '例: 15.5';
+            if (database) {
+                const linked = takumiChartsById.get(selectedTakumiChartId);
+                if (linked) selectChart(linked.song, linked.chart);
+                else clearSelection();
+            } else {
+                selectedTakumiChartId = null;
+                input.value = '';
+                field('selection').hidden = true;
+            }
+        }
+
+        function selectChart(song, chart) {
+            selectedTakumiChartId = chart.chartId;
+            constant.value = chart.constant;
+            field('song-name').value = song.title;
+            field('diff').value = chart.difficulty;
+            for (const button of buttons.children) {
+                const active = button.dataset.chartId === chart.chartId;
+                button.classList.toggle('active', active);
+                button.setAttribute('aria-pressed', String(active));
+            }
+            calcTakumi3();
+        }
+
+        function selectSong(song) {
+            clearSelection();
+            results.hidden = true;
+            input.value = song.title;
+            field('selection').hidden = false;
+            field('selected-title').textContent = song.title;
+            field('song-name').value = song.title;
+            for (const difficulty of Takumi3Csv.DIFFICULTIES) {
+                const chart = song.charts[difficulty];
+                if (!chart) continue;
+                const button = document.createElement('button');
+                button.type = 'button';
+                button.className = 'arcaea-chart-button';
+                button.dataset.chartId = chart.chartId;
+                button.setAttribute('aria-pressed', 'false');
+                const label = document.createElement('strong');
+                label.textContent = difficulty;
+                const detail = document.createElement('span');
+                detail.textContent = `Lv ${chart.level} · 定数 ${chart.constant.toFixed(1)}`;
+                button.append(label, detail);
+                button.addEventListener('click', () => selectChart(song, chart));
+                buttons.appendChild(button);
+            }
+        }
+
+        function renderResults() {
+            results.replaceChildren();
+            for (const song of Takumi3Csv.search(songs, input.value)) {
+                const button = document.createElement('button');
+                button.type = 'button';
+                button.className = 'arcaea-song-result';
+                button.textContent = song.title;
+                button.addEventListener('click', () => selectSong(song));
+                results.appendChild(button);
+            }
+            if (!results.childElementCount) {
+                const empty = document.createElement('div');
+                empty.className = 'arcaea-no-results';
+                empty.textContent = '一致する曲がありません';
+                results.appendChild(empty);
+            }
+            results.hidden = false;
+        }
+
+        async function loadDatabase() {
+            field('mode-database').disabled = true;
+            setMode(true);
+            status.textContent = '楽曲DBを読み込んでいます…';
+            status.classList.remove('error');
+            try {
+                const response = await fetch('data/takumi3.csv?v=20261223', { cache: 'no-cache' });
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                const rows = Takumi3Csv.parseDatabase(await response.text());
+                const errors = Takumi3Csv.validateRows(rows);
+                if (errors.length) throw new Error(errors[0]);
+                songs = Takumi3Csv.groupSongs(rows);
+                for (const song of songs) {
+                    for (const chart of Object.values(song.charts)) {
+                        takumiChartsById.set(chart.chartId, { song, chart });
+                    }
+                }
+                status.textContent = `${songs.length}曲・${rows.length}譜面を読み込み済み`;
+                if (document.activeElement === input) renderResults();
+            } catch (error) {
+                setMode(false);
+                status.classList.add('error');
+                status.textContent = '楽曲DBを読み込めませんでした。手動入力か「曲DBから選択」で再試行できます。';
+                console.warn('TAKUMI³ 楽曲DB', error);
+                return;
+            } finally {
+                field('mode-database').disabled = false;
+            }
+
+            const previous = loadBest('takumi3');
+            const updated = previous.map(refreshTakumiEntry);
+            if (updated.some((entry, index) => entry !== previous[index])) {
+                updated.sort((a, b) => b.rate - a.rate);
+                saveBest('takumi3', enforceBestStorageLimit('takumi3', updated));
+                renderBest('takumi3');
+            }
+        }
+
+        field('mode-manual').addEventListener('click', () => setMode(false));
+        field('mode-database').addEventListener('click', () => songs.length ? setMode(true) : loadDatabase());
+        input.addEventListener('input', () => {
+            clearSelection();
+            if (songs.length) renderResults();
+        });
+        input.addEventListener('focus', () => { if (songs.length) renderResults(); });
+        field('search-wrap').addEventListener('keydown', event => {
+            if (event.key === 'Escape') results.hidden = true;
+            if (event.key === 'ArrowDown' && event.target === input && !results.hidden) {
+                event.preventDefault();
+                results.querySelector('button')?.focus();
+            }
+        });
+        document.addEventListener('click', event => {
+            if (!event.target.closest('#tak-search-wrap')) results.hidden = true;
+        });
+        loadDatabase();
+        return () => {
+            clearSelection();
+            input.value = '';
+            results.hidden = true;
+            field('score').value = '';
+            field('fc').checked = false;
+            field('aj').checked = false;
+        };
+    }
+
+    let resetTakumiCalculator;
+
     // --- TAKUMI3 ---
     function calcTakumi3() {
         const c = parseFloat(document.getElementById('tak-constant').value);
-        const s = parseInt(document.getElementById('tak-score').value);
+        const s = document.getElementById('tak-score').valueAsNumber;
         const display = document.getElementById('tak-display');
         const rateEl = document.getElementById('tak-rate');
         const rankEl = document.getElementById('tak-rank');
 
-        if (isNaN(c) || isNaN(s)) {
+        const rate = calcRateFromScore('takumi3', s, c);
+        if (rate == null) {
             rateEl.textContent = '--.---';
             rateEl.className = 'rate-value empty';
             rankEl.innerHTML = '';
             display.classList.remove('has-result');
+            if (s < 0 || s > 1000000) showToast('⚠️ スコアは0～1,000,000で入力してください', true);
             return;
         }
-        if (s > 1000000) { showToast('⚠️ スコアが理論値(1,000,000)を超えています', true); return; }
-
-        let rate = 0;
-        if (s <= 800000) {
-            rate = 0;
-        } else if (s < 970000) {
-            rate = (c * ((s - 800000) / 170000)) / 34;
-        } else if (s < 990000) {
-            rate = (c + (s - 970000) / 20000) / 34;
-        } else if (s < 995000) {
-            rate = (c + 1 + (s - 990000) / 10000) / 34;
-        } else if (s < 999000) {
-            rate = (c + 1.5 + (s - 995000) / 8000) / 34;
-        } else {
-            rate = (c + 2 + (s - 999000) / 10000) / 34;
-        }
-        rate = Math.round(rate * 1000) / 1000;
         rateEl.textContent = rate.toFixed(3);
         rateEl.className = 'rate-value';
         display.classList.add('has-result');
@@ -1933,23 +2136,24 @@
             const a = score, c = constant;
             rate = a < 70 ? 0 : Math.round(c * Math.pow((a - 55) / 45, 2) * 100) / 100;
         } else if (game === 'takumi3') {
-            const s = score, c = constant;
-            if (s < 700000)        rate = 0;
-            else if (s < 800000)   rate = (c + (s - 700000) / 200000) / 34;
-            else if (s < 900000)   rate = (c + 0.5 + (s - 800000) / 200000) / 34;
-            else if (s < 950000)   rate = (c + 1.0 + (s - 900000) / 100000) / 34;
-            else if (s < 975000)   rate = (c + 1.5 + (s - 950000) / 50000) / 34;
-            else if (s < 990000)   rate = (c + 1.5 + (s - 975000) / 30000) / 34;
-            else if (s < 995000)   rate = (c + 1.5 + (s - 990000) / 10000) / 34;
-            else if (s < 999000)   rate = (c + 1.5 + (s - 995000) / 8000)  / 34;
-            else                   rate = (c + 2   + (s - 999000) / 10000) / 34;
-            rate = Math.round(rate * 1000) / 1000;
+            // 画面入力、CSV、スコア編集、DB更新で同じ単曲の寄与分を計算する。
+            const s = Number(score), c = Number(constant);
+            if (!Number.isFinite(c) || !Number.isInteger(s) || c < 0 || s < 0 || s > 1000000) return null;
+            if (s <= 800000)      rate = 0;
+            else if (s < 970000) rate = (c * ((s - 800000) / 170000)) / 34;
+            else if (s < 990000) rate = (c + (s - 970000) / 20000) / 34;
+            else if (s < 995000) rate = (c + 1 + (s - 990000) / 10000) / 34;
+            else if (s < 999000) rate = (c + 1.5 + (s - 995000) / 8000) / 34;
+            else                 rate = (c + 2 + (s - 999000) / 10000) / 34;
         }
         return rate;
     }
 
     function addToBest(game) {
-        const rate = getCurrentRate(game);
+        // TAKUMI³は上位40譜面を合算するまで端数を保持する。
+        const rate = game === 'takumi3'
+            ? calcRateFromScore(game, getCurrentScore(game), getCurrentConstant(game))
+            : getCurrentRate(game);
         if (rate === null) { showToast('⚠️ 先にスコアを計算してください', true); return; }
 
         const nameId = { arcaea: 'arc-song-name', phigros: 'phi-song-name', takumi3: 'tak-song-name' }[game];
@@ -1978,7 +2182,9 @@
         const entryKey = name + '\x00' + diff;
         const chartId = game === 'arcaea'
             ? getCurrentArcaeaChartId()
-            : game === 'phigros' ? getCurrentPhigrosChartId() : null;
+            : game === 'phigros' ? getCurrentPhigrosChartId()
+            : takumiEntryMatches({ name, diff, constant }, takumiChartsById.get(selectedTakumiChartId))
+                ? selectedTakumiChartId : null;
 
         let list = loadBest(game);
         const existingIdx = list.findIndex(e =>
@@ -1999,13 +2205,12 @@
             entry.tc = tc;
             entry.fr = fr;
             entry.pm = pm;
-            if (chartId) entry.chartId = chartId;
         }
         if (game === 'phigros') {
             entry.fc = fc;
             entry.isPhi = isPhi;
-            if (chartId) entry.chartId = chartId;
         }
+        if (chartId) entry.chartId = chartId;
         if (game === 'takumi3') { entry.fc = fc; entry.aj = aj; }
 
         list.push(entry);
@@ -2019,11 +2224,7 @@
         } else if (game === 'phigros') {
             resetPhigrosCalculator();
         } else {
-            document.getElementById(nameId).value = '';
-            if (game === 'takumi3') {
-                document.getElementById('tak-fc').checked = false;
-                document.getElementById('tak-aj').checked = false;
-            }
+            resetTakumiCalculator();
         }
         showToast(`✅ 「${name} [${diff}]」を追加しました`);
     }
@@ -2056,25 +2257,6 @@
             : s;
     }
 
-    function parseCSVLine(line) {
-        const result = [];
-        let field = '';
-        let inQ = false;
-        for (let i = 0; i < line.length; i++) {
-            const c = line[i];
-            if (c === '"') {
-                if (inQ && line[i + 1] === '"') { field += '"'; i++; }
-                else inQ = !inQ;
-            } else if (c === ',' && !inQ) {
-                result.push(field); field = '';
-            } else {
-                field += c;
-            }
-        }
-        result.push(field);
-        return result;
-    }
-
     function exportCSV(game) {
         const GAME_LABEL = { arcaea: 'Arcaea', phigros: 'Phigros', takumi3: 'TAKUMI3' };
         const player = localStorage.getItem('fig_player_' + game) || 'Player';
@@ -2093,7 +2275,7 @@
                 e.score ?? '',   // スコア（旧エントリはスコア未保存のため空）
                 flag
             ];
-            if (game === 'arcaea' || game === 'phigros') columns.push(csvQuote(e.chartId ?? ''));
+            columns.push(csvQuote(e.chartId ?? ''));
             if (game === 'arcaea') columns.push(e.tc === false ? '0' : '1');
             rows.push(columns.join(','));
         });
@@ -2122,11 +2304,7 @@
                 try {
                 const text  = re.target.result.replace(/^\uFEFF/, ''); // strip BOM
                 // DB対応ゲームは曲名内の改行も扱えるようRFC 4180相当でレコードを解析する。
-                const records = game === 'arcaea'
-                    ? ArcaeaCsv.parseCsv(text).filter(row => row.some(value => value.trim()))
-                    : game === 'phigros'
-                        ? PhigrosCsv.parseCsv(text).filter(row => row.some(value => value.trim()))
-                        : text.split(/\r?\n/).filter(line => line.trim()).map(parseCSVLine);
+                const records = ArcaeaCsv.parseCsv(text).filter(row => row.some(value => value.trim()));
                 if (records.length < 2) { showToast('⚠️ CSVが空か形式が違います'); return; }
 
                 // 1行目: プレイヤー名,ゲーム名
@@ -2149,6 +2327,7 @@
                     const score    = p[3] !== '' ? parseFloat(p[3]) : null;
                     const flag     = parseInt(p[4] ?? 0) || 0;
                     const { chartId, diff } = normalizeChartRef(game, (p[5] || '').trim(), (p[1] || '').trim(), constant);
+                    if (game === 'takumi3' && diff && !DIFF_OPTIONS.takumi3.includes(diff)) continue;
                     const trackComplete = game === 'arcaea' ? (p[6] ?? '').trim() !== '0' : true;
                     if (!name || score == null || isNaN(score)) continue;
                     const rate = calcRateFromScore(game, score, constant, trackComplete);
@@ -2166,15 +2345,14 @@
                         entry.tc = trackComplete;
                         entry.fr = flag >= 1;
                         entry.pm = flag >= 2;
-                        if (chartId) entry.chartId = chartId;
                     }
                     if (game === 'phigros') {
                         entry.fc = flag >= 1;
                         entry.isPhi = flag >= 2;
-                        if (chartId) entry.chartId = chartId;
                     }
-                    if (game === 'takumi3') { entry.fc = flag >= 1; entry.aj  = flag >= 2; }
-                    list.push(entry);
+                    if (chartId) entry.chartId = chartId;
+                    if (game === 'takumi3') { entry.fc = flag >= 1; entry.aj = flag >= 2; }
+                    list.push(game === 'takumi3' ? refreshTakumiEntry(entry) : entry);
                     count++;
                 }
 
@@ -2659,6 +2837,7 @@
         loadArcaeaSongDatabase();
         setPhigrosInputMode('database');
         loadPhigrosSongDatabase();
+        resetTakumiCalculator = initTakumiDatabase();
         document.addEventListener('click', event => {
             if (!event.target.closest('#arc-database-panel .arcaea-search-wrap')) {
                 document.getElementById('arc-song-results').hidden = true;
@@ -2780,7 +2959,13 @@
         }
         if (game === 'arcaea')  { updated.tc = tc; updated.fr = fr; updated.pm = pm; }
         if (game === 'phigros') { updated.fc = fc; updated.isPhi = isPhi; }
-        if (game === 'takumi3') { updated.fc = fc; updated.aj = aj; }
+        if (game === 'takumi3') {
+            updated.fc = fc;
+            updated.aj = aj;
+            if (updated.chartId && !takumiEntryMatches(updated, takumiChartsById.get(updated.chartId))) {
+                delete updated.chartId;
+            }
+        }
 
         list[index] = updated;
         list.sort((a, b) => b.rate - a.rate);
