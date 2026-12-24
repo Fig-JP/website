@@ -13,7 +13,7 @@
 [7.3.10の配信](https://x.com/arcaea_jp/status/2135905081144799632) で5曲20譜面を追加した。全573曲と、別名で検索できるBYD譜面9件を登録している。
 
 - 曲名、検索用の読み、難易度とレベルは [SkyEye-FAST/arcaea_wiki_data の国際版 songlist](https://github.com/SkyEye-FAST/arcaea_wiki_data/blob/a82550d97284156950337e90769472c7e792585c/output/intl/songs/songlist) を参照した。同名曲は作曲者やコラボ名で区別した。
-- 7.3.10の新曲は、2026年12月24日に [Arcaea中文维基の定数速報](https://wiki.arcaea.cn/index.php?oldid=95657) と [譜面定数データ](https://wiki.arcaea.cn/index.php?oldid=95658) で5曲のFTR・ETRと「Everything」「Rαiden」のPST・PRSを確認した。「Rαiden」のETRは10.3から10.4に訂正した。残る6譜面の定数欄は未判明のため空欄。
+- 7.3.10の新曲は、2026年12月24日に [Arcaea中文维基の譜面定数データ](https://wiki.arcaea.cn/index.php?oldid=95700) で5曲全20譜面の定数を確認した。FTR・ETRは [定数速報](https://wiki.arcaea.cn/index.php?oldid=95691) とも一致した。「Rαiden」のETRは初報の10.3から10.4に訂正した。
 - 7.3.1までの譜面定数は [CuSO4Deposit/ArcaeaSongDatabase の arcsong.json](https://github.com/CuSO4Deposit/ArcaeaSongDatabase/blob/e8cd73d41217ccd3129fd5a7552f09f534dd1ec6/arcsong.json) の rating を10で割った値。[Arcaea Wiki](https://wikiwiki.jp/arcaea/譜面定数表) と個別曲ページで変更箇所を確認した。
 - 旧DBの曲IDは維持した。[Shades of Light in a Transcendent Realm](https://wikiwiki.jp/arcaea/Shades%20of%20Light%20in%20a%20Transcendent%20Realm) の定数8.3はFTRに修正した。旧DBのETR表記は、サイトが保存済みスコアとベスト枠CSVの読込時に変換する。
 

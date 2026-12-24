@@ -1371,7 +1371,7 @@
 
     async function loadArcaeaSongDatabase() {
         try {
-            const response = await fetch('data/arcaea.csv?v=2a9b476ff403', { cache: 'no-cache' });
+            const response = await fetch('data/arcaea.csv?v=989903bd4c6e', { cache: 'no-cache' });
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
             const rows = ArcaeaCsv.parseDatabase(await response.text());
             const errors = ArcaeaCsv.validateRows(rows);
